@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {"id":"agents","name":"Coding agents","color":"#8fd3c1"},
+    {"id":"local","name":"Local models and hardware","color":"#f2c14e"},
+    {"id":"models","name":"Models and tutorials","color":"#a9c1f5"},
+    {"id":"business","name":"Automation and AI business","color":"#f4a28c"},
+    {"id":"builders","name":"Builders","color":"#c9b3ee"}
+  ],
+  "interests": [
+    {"id":"harnesses","name":"Coding agent harnesses","about":"Pi, OMP, Claude Code, Codex and other coding agent harnesses: features, workflows, comparisons"},
+    {"id":"m1-max","name":"Local models on M1 Max 32 GB","about":"running local LLMs on Apple Silicon, MLX, models that fit in about 32 GB of unified memory"},
+    {"id":"gpu-16gb","name":"16 GB VRAM GPU on a 650 W supply","about":"consumer GPUs around 16 GB VRAM, their power draw, and models or quantizations that fit in 16 GB"},
+    {"id":"speech","name":"Speech-to-text models","about":"speech recognition and transcription models such as Whisper or Parakeet, dictation tools"}
+  ],
+  "creators": [
+    {"id":"indydevdan","name":"IndyDevDan","group":"agents","youtube":"UC_x36zCEGilGpB1m-V4gmjg"},
+    {"id":"matt-pocock","name":"Matt Pocock","group":"agents","youtube":"UCswG6FSbgZjbWtdf_hMLaow"},
+    {"id":"theo","name":"Theo (t3.gg)","group":"agents","youtube":"UCbRP3c757lWg9M-U7TyEkXA"},
+    {"id":"simon-willison","name":"Simon Willison","group":"agents","feed":"https://simonwillison.net/atom/everything/"},
+    {"id":"mario-zechner","name":"Mario Zechner","group":"agents","feed":"https://mariozechner.at/rss.xml"},
+    {"id":"armin-ronacher","name":"Armin Ronacher","group":"agents","feed":"https://lucumr.pocoo.org/feed.atom"},
+    {"id":"alex-ziskind","name":"Alex Ziskind","group":"local","youtube":"UCajiMK_CY9icRhLepS8_3ug"},
+    {"id":"digital-spaceport","name":"Digital Spaceport","group":"local","youtube":"UCiaQzXI5528Il6r2NNkrkJA"},
+    {"id":"data-slayer","name":"Data Slayer","group":"local","youtube":"UCiO0K2xt5irIN6x13FNzYTg"},
+    {"id":"karpathy","name":"Andrej Karpathy","group":"models","youtube":"UCXUPKJO5MZQN11PqgIvyuvQ"},
+    {"id":"sam-witteveen","name":"Sam Witteveen","group":"models","youtube":"UC55ODQSvARtgSyc8ThfiepQ"},
+    {"id":"prompt-engineering","name":"Prompt Engineering","group":"models","youtube":"UCDq7SjbgRKty5TgGafW8Clg"},
+    {"id":"neuralnine","name":"NeuralNine","group":"models","youtube":"UC8wZnXYK_CGKlBcZp-GxYPA"},
+    {"id":"dietcode","name":"Dietcode","group":"models","youtube":"UC8P8iTFFrqunaMV2-Cu3gGw"},
+    {"id":"nate-herk","name":"Nate Herk","group":"business","youtube":"UC2ojq-nuP8ceeHqiroeKhBA"},
+    {"id":"nick-saraev","name":"Nick Saraev","group":"business","youtube":"UCbo-KbSjJDG6JWQ_MTZ_rNA"},
+    {"id":"christian-johnston","name":"Christian Johnston","group":"business","youtube":"UCyWTXBTb4ZgwVgVroG1D8Kg"},
+    {"id":"jake-van-clief","name":"Jake Van Clief","group":"business","youtube":"UCPR4DV8qMQVs_YBa-CQZQBQ"},
+    {"id":"tim-chao","name":"Tim Chao","group":"business","youtube":"UCsdrzuaCvdI2hrtUfUtIAPA"},
+    {"id":"exit-node","name":"exit node","group":"builders","youtube":"UCASjrPJfHsvX-0AVz9eSfAQ"},
+    {"id":"your-average-tech-bro","name":"Your Average Tech Bro","group":"builders","youtube":"UCfQk5qGOEO5cPPDFlQe2lFQ"},
+    {"id":"wanderloots","name":"Wanderloots","group":"builders","youtube":"UCFiU1vIpPD3lQltke_18m3A"},
+    {"id":"ashabuilds","name":"ashabuilds","group":"builders","youtube":"UCC_ZrkCtCFfGhptVvkCXKhQ"},
+    {"id":"codrkai","name":"codrkai","group":"builders","youtube":"UCu41wRQETrb8IpumSzL4TkQ"},
+    {"id":"snackoverflowgeorge","name":"George Wang (snackoverflowgeorge)","group":"builders","youtube":"UCdEcstWVM6R0a48vt7zheSQ"}
+  ]
+}
