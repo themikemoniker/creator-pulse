@@ -56,5 +56,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-hYIymEMB9x4",
+  "kind": "video",
+  "title": "Fable 5.2 is CRACKED but THIS goes BEYOND THE MODEL",
+  "url": "https://www.youtube.com/watch?v=hYIymEMB9x4",
+  "published": "2026-11-16T14:00:02.000Z",
+  "source": "transcript",
+  "summary": "The creator argues that specialized engineering work is better handled by small teams of focused agents, each owning one kind of work, coordinated by a lead orchestrator, rather than by one generic agent or large swarms. He demonstrates this in a \"tiny software factory\" UI with a lead agent, per-agent settings and tools, and shared agent chat rooms with a communication contract. He also presents Fable 5.2 as a strong orchestrator model, citing a system card multi-agent result and Artificial Analysis pricing and scores.",
+  "points": [
+   "Small teams of specialists under an orchestrator are presented as a middle ground between single sub-agent delegation and costly agent swarms.",
+   "Each agent in the factory has its own model, context, prompt, and tools, and the lead agent manages the team without doing the work itself.",
+   "Agents share a conversation room and follow a prompt-defined rule: respond only when addressed, otherwise read and stay quiet.",
+   "Human-near-the-loop control comes from agents sending questionnaire-style decision requests that the user answers asynchronously."
+  ],
+  "opinion": "The model is not the edge; the system built around it, especially small specialized agent teams led by an orchestrator, is what gives an advantage.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

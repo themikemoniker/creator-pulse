@@ -1,0 +1,59 @@
+{
+ "overview": "Digital Spaceport focuses on running AI models locally and on the hardware that makes it possible. Their recent items strongly favor open, self-hosted AI and oppose identity-verification rules for downloading models or code. They also track GPU prices and share hands-on tips for squeezing more performance from existing cards.",
+ "opinions": [
+  {
+   "text": "Open-weight and locally run AI should stay freely accessible. KYC requirements for downloading models or code would be a harmful slippery slope that favors a few large companies.",
+   "ids": [
+    "yt-IGstfS_zynQ"
+   ]
+  },
+  {
+   "text": "Identity verification for AI downloads would not stop cyber attackers. It would mainly enable tracking, licensing, and corporate control over AI.",
+   "ids": [
+    "yt-IGstfS_zynQ"
+   ]
+  },
+  {
+   "text": "Viewers should contact their representatives about AI policy and keep building and running local AI.",
+   "ids": [
+    "yt-IGstfS_zynQ"
+   ]
+  },
+  {
+   "text": "Older GPUs are still worth using for local AI, and software optimizations that boost existing hardware are worth applying.",
+   "ids": [
+    "yt-opyJVz_T1GY"
+   ]
+  },
+  {
+   "text": "The local AI GPU market may be near its peak, based on the price shifts they track.",
+   "ids": [
+    "yt-CEkJbp6ujXU"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "A free GPU unlocker enables full-rate BF16 prefill on Nvidia 3090, 4090, and other Ampere or Ada cards. In a 27B BF16 vLLM benchmark, 2K-context prefill rose from about 1157 to 1840 tokens per second.",
+   "id": "yt-opyJVz_T1GY"
+  },
+  {
+   "text": "Some 2000-series cards reportedly also work with the unlocker, and the video walks through installing it on a Proxmox host.",
+   "id": "yt-opyJVz_T1GY"
+  },
+  {
+   "text": "In the tracked GPU chart, RTX Pro 6000 Max-Q, 5090, and 4090 prices fell, while 3090, CMP 170HX, and AMD discrete cards rose. All-in-one units like the 395 and DGX systems also fell.",
+   "id": "yt-CEkJbp6ujXU"
+  },
+  {
+   "text": "The creator says the TRACE Act and similar proposals would require KYC to download open-weight models or AI-related code.",
+   "id": "yt-IGstfS_zynQ"
+  },
+  {
+   "text": "The transcript includes many unsupported claims, such as that Anthropic is funding regulatory capture, so its factual assertions should be checked independently.",
+   "id": "yt-IGstfS_zynQ"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T15:23:47.168Z"
+}

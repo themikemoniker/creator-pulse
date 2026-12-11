@@ -1,0 +1,60 @@
+{
+ "overview": "Mario Zechner is skeptical of AI-generated code that goes unreviewed, arguing that coding agents produce brittle software in production when used without discipline. They still see agents as useful for scoped, boring, or exploratory work, and they enjoy building playful LLM projects. Their recent items cover a kid-friendly LLM robot, a slowdown essay on agent-built software, and their move to Earendil with the pi coding agent.",
+ "opinions": [
+  {
+   "text": "Unreviewed coding-agent output compounds small errors and duplicated code into complexity that agents cannot later search or fix, so it is brittle in production codebases.",
+   "ids": [
+    "web-e9b43800d94f"
+   ]
+  },
+  {
+   "text": "Agents work best for scoped tasks that come with a clear way to check the result. Humans should keep control of architecture and final quality, and write the system-defining parts themselves.",
+   "ids": [
+    "web-e9b43800d94f"
+   ]
+  },
+  {
+   "text": "Agent-generated contributions are currently flooding projects with low-effort 'slop', so they do not yet trust contributors who submit agent output without care.",
+   "ids": [
+    "web-8c1d96edd592"
+   ]
+  },
+  {
+   "text": "AI is most rewarding when it delights people. Building an LLM-powered robot for kids restored their enthusiasm, even though they are tired of the wider AI landscape.",
+   "ids": [
+    "web-30be0b1b4958"
+   ]
+  },
+  {
+   "text": "Agents are valuable for boring or exploratory work, but human judgment and agency must stay central when building with them.",
+   "ids": [
+    "web-e9b43800d94f",
+    "web-30be0b1b4958"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "A 10-euro toy robot was rebuilt as a kid-friendly LLM robot: a phone serves as display and sensor, a laptop server runs speech, LLM, and agent pipelines, and an FT232H drives the original motor. Six more robots were built for other families after a field test with kids.",
+   "id": "web-30be0b1b4958"
+  },
+  {
+   "text": "Agents struggle to fix their own messes because their local view and low-recall search miss existing code, so duplicated logic piles up unless humans review the output.",
+   "id": "web-e9b43800d94f"
+  },
+  {
+   "text": "A practical rule: give agents scoped tasks with a clear, automatable way to verify their work, and keep architecture decisions in human hands.",
+   "id": "web-e9b43800d94f"
+  },
+  {
+   "text": "Pi is moving to a three-tier licensing plan: an MIT-licensed core, Fair Source add-ons, and proprietary enterprise features.",
+   "id": "web-8c1d96edd592"
+  },
+  {
+   "text": "Mario Zechner has joined Earendil, which now owns the pi coding agent, and is bringing pi along. They chose this over running a VC-funded startup, mainly to spend more time with their young son.",
+   "id": "web-8c1d96edd592"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T15:23:27.627Z"
+}

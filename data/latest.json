@@ -1,7 +1,49 @@
 {
- "generatedAt": "2026-12-11T12:23:51.929Z",
+ "generatedAt": "2026-12-11T15:24:23.915Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-GmUQQ-BYD1s",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "Package your opinion as a plugin for their AI",
+   "url": "https://www.youtube.com/shorts/GmUQQ-BYD1s",
+   "published": "2026-12-11T15:10:44.000Z",
+   "summary": "The creator argues that personal opinions and tribal knowledge can be packaged as AI-readable skills or plugins that shape how someone else's AI works. He suggests selling these packages or giving them away as a lead magnet, comparing them to a WordPress plugin for your AI.",
+   "tags": []
+  },
+  {
+   "id": "yt-QYdUhuvvImk",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Why Beginners Should Burn Projects Down and Start Again",
+   "url": "https://www.youtube.com/shorts/QYdUhuvvImk",
+   "published": "2026-12-11T15:00:01.000Z",
+   "summary": "The creator recommends that beginners repeatedly tear down and restart their projects. His reasoning is that beginners don't yet know what a good final product looks like, so their job is to make mistakes quickly and iterate.",
+   "tags": []
+  },
+  {
+   "id": "yt-wa6q5Me_M5k",
+   "creator": "exit node",
+   "kind": "video",
+   "title": "Junior Engineers Deserve an Apology",
+   "url": "https://www.youtube.com/watch?v=wa6q5Me_M5k",
+   "published": "2026-12-11T14:30:13.000Z",
+   "summary": "A self-described principal software engineer with 15 years of experience apologizes to junior engineers for the hardships they face, including low pay, long hours, and unrealistic expectations. He argues companies are cutting junior hiring in favor of seniors, which is shortsighted because seniors need juniors to pass on knowledge and fresh perspective. He predicts a hiring rebound after a rough stretch around 2026 to 2027.",
+   "tags": []
+  },
+  {
+   "id": "yt-DaKNvTaKo6U",
+   "creator": "Prompt Engineering",
+   "kind": "video",
+   "title": "Google Just Solved AI Coding's Self-Review Problem?",
+   "url": "https://www.youtube.com/watch?v=DaKNvTaKo6U",
+   "published": "2026-12-11T14:15:13.000Z",
+   "summary": "The video presents Google's open-source \"elephant goldfish\" plugin for coding agents such as Antigravity, Codex, and Claude Code. It splits work between a long-running planning session (the elephant), which writes a design doc but no code, and fresh, memoryless review sessions (the goldfish), which check the doc against the source files. The creator tests this in Antigravity on a small order-service repo and reports that the fresh reviewer caught a false single-server claim more often than the same-chat reviewer.",
+   "tags": [
+    "harnesses"
+   ]
+  },
   {
    "id": "yt-5NzlUUIM_ZI",
    "creator": "exit node",
@@ -446,26 +488,6 @@
    "tags": [
     "harnesses"
    ]
-  },
-  {
-   "id": "yt-o-OjcmQGcbU",
-   "creator": "Jake Van Clief",
-   "kind": "short",
-   "title": "They are not paying for better AI. They pay for your opinion.",
-   "url": "https://www.youtube.com/shorts/o-OjcmQGcbU",
-   "published": "2026-12-09T15:08:23.000Z",
-   "summary": "The creator argues that people pay for someone's opinion on how and when to apply AI, not for a better AI system, since the underlying AI is mostly solved. He says differentiation comes from judgment about where and why to use tools like MCP.",
-   "tags": []
-  },
-  {
-   "id": "yt-fpjDwg-1ATA",
-   "creator": "Theo (t3.gg)",
-   "kind": "video",
-   "title": "I think I'm addicted to Neon",
-   "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
-   "published": "2026-12-09T13:00:35.000Z",
-   "summary": "Theo describes switching from skepticism to heavy daily use of the Gemini 4 Neon model, which now produces over half his merged T3 Code pull requests. He walks through its strengths in long-running performance and optimization work, including a bytes-over-the-wire reduction and a mobile speedup, and notes where it falls short, such as stopping early or getting distracted. The video also includes a sponsored segment for CodeRabbit's security scans.",
-   "tags": []
   }
  ]
 }

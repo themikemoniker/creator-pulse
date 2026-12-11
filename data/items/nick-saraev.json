@@ -74,5 +74,22 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-pdRDp3iULGk",
+  "kind": "video",
+  "title": "The CIA Hack Was a Test Run.. You're Next.",
+  "url": "https://www.youtube.com/watch?v=pdRDp3iULGk",
+  "published": "2026-11-24T22:00:43.000Z",
+  "source": "transcript",
+  "summary": "A commentator reacts to reports that the CIA and the Office of the Director of National Intelligence found a breach that exposed some unclassified information from an open source intelligence analysis system, with other agencies possibly affected. He speculates that AI-driven hacking will lead to widespread leaks of personal data, and that the open internet will shrink into smaller, more closed networks.",
+  "points": [
+   "Per the cited officials, the breach hit an open source intelligence system and exposed some unclassified data, and classified material was not believed to be compromised.",
+   "The host argues that a breach discovered now probably happened well before, so the true scope is likely larger than reported.",
+   "He predicts that AI-assisted hacking will expose personal data at scale, and that networks may become smaller and more locally contained.",
+   "He suggests that generative video will make real footage easier to dismiss as fake, which could blunt some reputational harm."
+  ],
+  "opinion": "He suspects AI agents are behind this kind of intrusion and expects AI-enabled hacking to expose far more private information, though he personally values keeping some secrets.",
+  "tags": []
  }
 ]

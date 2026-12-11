@@ -38,5 +38,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "web-e9b43800d94f",
+  "kind": "post",
+  "title": "Thoughts on slowing the fuck down",
+  "url": "https://mariozechner.at/posts/2026-03-25-thoughts-on-slowing-the-fuck-down",
+  "published": "2026-03-25T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author argues that coding agents, now able to build full projects, are producing brittle software when used without discipline in production codebases. Unreviewed agent output compounds small errors and duplicated code into complexity that agents cannot later search or fix, because their local view and low-recall search miss existing code. The author recommends using agents for scoped tasks with a clear way to check their work, while humans keep control of architecture and final quality.",
+  "points": [
+   "Agents make small errors that never get learned from, and with no human bottleneck, those errors compound quickly into an unmaintainable codebase.",
+   "Agentic search has low recall in large codebases, so agents duplicate code and miss existing abstractions they should reuse.",
+   "Good agent tasks are scoped, have a closed evaluation loop, and are not mission-critical, with a human as the final quality gate.",
+   "Write architecture and APIs by hand, cap how much generated code you accept per day to match your review capacity, and stay close to the code."
+  ],
+  "opinion": "Agents are useful for boring or exploratory work, but slowing down, writing the system-defining parts yourself, and keeping human judgment and agency are essential when building with them.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

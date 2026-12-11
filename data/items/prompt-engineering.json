@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-DaKNvTaKo6U",
+  "kind": "video",
+  "title": "Google Just Solved AI Coding's Self-Review Problem?",
+  "url": "https://www.youtube.com/watch?v=DaKNvTaKo6U",
+  "published": "2026-12-11T14:15:13.000Z",
+  "source": "transcript",
+  "summary": "The video presents Google's open-source \"elephant goldfish\" plugin for coding agents such as Antigravity, Codex, and Claude Code. It splits work between a long-running planning session (the elephant), which writes a design doc but no code, and fresh, memoryless review sessions (the goldfish), which check the doc against the source files. The creator tests this in Antigravity on a small order-service repo and reports that the fresh reviewer caught a false single-server claim more often than the same-chat reviewer.",
+  "points": [
+   "Agent reviewers that share a context with the author inherit its earlier decisions and mistakes, so they tend to agree with themselves.",
+   "The plugin's fresh-context goldfish reviewers check the design doc against the code, flagging facts that exist only in the chat.",
+   "In a three-run test on a six-file repo, fresh reviewers flagged about 70% of known issues versus about 55% for same-chat review, graded by an LLM judge; the creator calls this an early signal, not a benchmark.",
+   "Without the plugin, you can approximate the check by opening a new chat with only the plan document and the files it names, then asking it to verify every factual claim."
+  ],
+  "opinion": "The creator thinks keeping the agent that plans separate from the agent that verifies is a great design pattern and recommends trying it on a big feature.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-E8QSQ_rITKY",
   "kind": "short",
   "title": "Gemini Agent - Minis",

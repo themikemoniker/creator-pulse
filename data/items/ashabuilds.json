@@ -34,5 +34,25 @@
    "m1-max",
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-u0sZXWDCo8Q",
+  "kind": "short",
+  "title": "Your Measuring the Wrong Number.",
+  "url": "https://www.youtube.com/shorts/u0sZXWDCo8Q",
+  "published": "2026-09-19T17:11:46.000Z",
+  "source": "transcript",
+  "summary": "The creator argues that tokens-per-second decode speed, the usual benchmark number, misleads for modern use with long prompts such as agent harnesses loading around 18,000 or more tokens of context. He argues time to first token better reflects the user experience because the model must read the whole prompt before responding.",
+  "points": [
+   "Real use now involves prompts of 18,000 to 45,000 tokens before any response starts.",
+   "Decode speed matters little when the model has to read all that context first.",
+   "Time to first token is likely the most important metric to benchmark.",
+   "A follow-up video will compare the M3 Ultra with Strix Halo."
+  ],
+  "opinion": "Time to first token is probably the most important metric the field needs to benchmark against.",
+  "tags": [
+   "m1-max",
+   "harnesses"
+  ]
  }
 ]

@@ -34,5 +34,22 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-X0NW94-F8BE",
+  "kind": "video",
+  "title": "The Open-Source Internet Is Bigger Than I Thought",
+  "url": "https://www.youtube.com/watch?v=X0NW94-F8BE",
+  "published": "2026-10-04T10:17:57.000Z",
+  "source": "transcript",
+  "summary": "The creator drove a car-mounted LoRa rig running Meshtastic from Central Florida to New Hampshire and logged 458 nodes on the public long-fast channel. Messages were acknowledged across some bridges and during two local power outages. He argues that mesh infrastructure exists but is fragmented, and that Reticulum could help connect it.",
+  "points": [
+   "A 915 MHz car-mounted node on the public Meshtastic long-fast channel discovered 458 nodes over about 1,500 miles, likely an undercount.",
+   "Messages got acknowledgements about half the time when crossing large bridges, and the mesh stayed up during grid outages in two states.",
+   "Reticulum routes traffic along established paths and can bridge LoRa, Wi-Fi, TCP, and packet radio, unlike Meshtastic's managed flooding.",
+   "Meshtastic and other LoRa networks use separate radio settings and keys, so they don't interoperate automatically and the infrastructure is fragmented."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

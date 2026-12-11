@@ -37,5 +37,24 @@
   "tags": [
    "gpu-16gb"
   ]
+ },
+ {
+  "id": "yt-opyJVz_T1GY",
+  "kind": "video",
+  "title": "Nvidia GPU UNLOCK for Local AI - 3090's Prefill 62% FASTER!",
+  "url": "https://www.youtube.com/watch?v=opyJVz_T1GY",
+  "published": "2026-10-26T01:45:23.000Z",
+  "source": "transcript",
+  "summary": "The video presents a free GPU unlocker that enables full-rate BF16 for prefill on Nvidia 3090, 4090, and other Ampere or Ada cards, and reports that some 2000-series cards also work. The creator benchmarks a 27B BF16 model on vLLM before and after applying the patch, with prefill at 2K context rising from about 1157 to 1840 tokens per second. He walks through installing the patch on a Proxmox host.",
+  "points": [
+   "The unlocker sets a speed selector to 0x888888 to give the GPU its full BF16 rate.",
+   "In the creator's vLLM test on a 27B BF16 model, prefill at 2K context rose from about 1157 to 1840 tokens per second, and longer contexts also improved.",
+   "Installation requires root access on the host, a kernel command-line change, a boot tool refresh, and a reboot, and the creator used Proxmox.",
+   "Reports say it also works on RTX 3060s and on 2080 Ti cards modified to 22 GB, and the creator expects the 2080 Ti to be the next card to rise toward MSRP."
+  ],
+  "opinion": "Older GPUs are worth using for local AI, and this free prefill boost means anyone with a supported card should apply the unlocker.",
+  "tags": [
+   "gpu-16gb"
+  ]
  }
 ]

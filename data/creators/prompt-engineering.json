@@ -1,8 +1,26 @@
 {
- "overview": "The items from Prompt Engineering cover recent Google AI releases and research rather than broad personal reflection on AI. The creator is mostly reporting on what Google has shipped (Gemini agents, Nano Banana 3) and what a research paper claims. Their one explicit stance is measured skepticism about a memory-consolidation method that is still a proof of concept.",
+ "overview": "The Prompt Engineering creator covers recent AI tooling news and tutorials, mostly from Google, and shows a clear stance on agent workflows: they favor separating planning from verification and think humans should steer agents toward goals rather than approve every step. They are measured about research claims, calling one memory approach promising but unproven at scale. Most items are descriptive, so their opinions are limited to a few themes.",
  "opinions": [
   {
-   "text": "Skeptical about research claims that have only been shown at small scale. On the 'sleep' memory paper, they call the idea very interesting but say it remains a proof of concept, with no results shown for larger models or longer sleep cycles.",
+   "text": "Separating the agent that plans from the agent that verifies is a strong design pattern, and a fresh reviewer with no shared memory catches false claims better than a same-chat reviewer.",
+   "ids": [
+    "yt-DaKNvTaKo6U"
+   ]
+  },
+  {
+   "text": "Habits built for weaker models, such as huge instruction files and approving every command, now hold frontier models back. Controls should move into the model through hard rules, sandboxing, and automated verification.",
+   "ids": [
+    "yt-aMRrKa24V84"
+   ]
+  },
+  {
+   "text": "Humans should stop micromanaging agents. Their role is deciding what to build and reviewing the risky or important changes, not approving every action.",
+   "ids": [
+    "yt-aMRrKa24V84"
+   ]
+  },
+  {
+   "text": "A sleep-style consolidation approach for language models is a very interesting idea, but it is only a proof of concept until results on larger models and longer cycles are shown.",
    "ids": [
     "yt-X7_rbPb0Zpg"
    ]
@@ -10,26 +28,26 @@
  ],
  "highlights": [
   {
-   "text": "A Google paper proposes a 'sleep' phase for language models: consolidation copies new knowledge into reserved sparse expert capacity, and dreaming has the model generate its own practice examples and keep those that improve performance.",
+   "text": "Elephant-goldfish pattern: one long planning session writes a design doc with no code, then fresh memoryless reviewer sessions check the doc against source files, catching false claims more often than same-chat review.",
+   "id": "yt-DaKNvTaKo6U"
+  },
+  {
+   "text": "Google's sleep-phase research moves new knowledge from temporary memory into long-term weights via consolidation and self-generated 'dreaming' practice; accuracy on a new-facts test rose from about 32% to about 49%, mostly from dreaming.",
    "id": "yt-X7_rbPb0Zpg"
   },
   {
-   "text": "On the new-facts test, accuracy reportedly rose from about 32% to about 49%, with most of the gain attributed to the dreaming stage.",
-   "id": "yt-X7_rbPb0Zpg"
+   "text": "Proposed replacement for weak-model habits: hard rules and sandboxing, automated verification, and a main orchestrator session, so humans focus on what to build and what risky changes to review.",
+   "id": "yt-aMRrKa24V84"
   },
   {
-   "text": "Gemini Agent is expanding to businesses of all sizes. Personal minis work only for one user with the files they share, while team minis get their own email address and require approval before sensitive actions.",
+   "text": "Agent Substrate is an open-source runtime donated by Google to the Cloud Native Computing Foundation that freezes idle agents in isolated sandboxes and restores them in under 500 ms when a new message arrives.",
+   "id": "yt-UT_Isi9SWA8"
+  },
+  {
+   "text": "Gemini Agent minis are standing-task agents in preview: personal minis serve one user, while team minis get their own email address and need approval before sensitive actions.",
    "id": "yt-E8QSQ_rITKY"
-  },
-  {
-   "text": "Minis are still in preview, and the transcript's model names are garbled, so specific model details should be checked against official sources.",
-   "id": "yt-E8QSQ_rITKY"
-  },
-  {
-   "text": "Nano Banana 3 is described as an image model that can break a flat picture into editable layers, and it supports mask-based edits, spatial reasoning, text that follows surfaces, and exact brand colors.",
-   "id": "yt-R8wQNWGAOM0"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T06:37:24.978Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-11T15:24:11.432Z"
 }

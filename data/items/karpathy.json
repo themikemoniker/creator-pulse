@@ -32,5 +32,22 @@
   ],
   "opinion": "The speaker says he uses these models daily because they dramatically accelerate his work, but they should be used as tools whose output is checked and owned, not fully trusted.",
   "tags": []
+ },
+ {
+  "id": "yt-l8pRSuU81PU",
+  "kind": "video",
+  "title": "Let's reproduce GPT-2 (124M)",
+  "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+  "published": "2024-06-09T23:31:35.000Z",
+  "source": "transcript",
+  "summary": "Karpathy walks through reproducing the 124M-parameter GPT-2 model from scratch in PyTorch. He loads OpenAI's released weights through Hugging Face Transformers as a target, rebuilds the architecture as a custom class, and then trains it on a web text dataset. He says a cloud run of about an hour and roughly $10 can match the released model's quality, and he also compares his PyTorch code with a pure CUDA C implementation (llm.c).",
+  "points": [
+   "The reference model is the 124M GPT-2 from the released miniseries. Loading it via Hugging Face Transformers gives the target weights and a sanity check that the from-scratch class is correct.",
+   "Architecture changes from the original Transformer: decoder-only, pre-norm layer normalization inside the residual blocks, an extra final layer norm, and the GELU tanh approximation.",
+   "Training on a rented cloud GPU for about an hour or less, for around $10, can reach validation loss comparable to the released GPT-2 124M, per the video.",
+   "In a side-by-side run, the PyTorch and llm.c (CUDA C) implementations produce identical losses and norms, but llm.c runs faster and starts up more quickly."
+  ],
+  "opinion": "Building the model from scratch is worth doing because it gives full understanding of what is happening, rather than relying on complicated existing code.",
+  "tags": []
  }
 ]

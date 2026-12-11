@@ -1,0 +1,61 @@
+{
+ "overview": "Andrej Karpathy treats LLMs as powerful but fallible tools. He uses them daily because they speed up his work, and he advises using the most capable model you can afford, comparing models on important questions, and checking outputs yourself. He also values building models from scratch, since that is how you come to understand what they actually do. His recent items are educational: practical guides to chat apps, a general-audience explainer of how LLMs are built, and a hands-on GPT-2 reproduction.",
+ "opinions": [
+  {
+   "text": "LLMs are useful tools, but their output should be checked and owned rather than trusted blindly. He says he uses them daily because they greatly accelerate his work.",
+   "ids": [
+    "yt-7xTGNNLPyMI",
+    "yt-EWvNQjAaOHw"
+   ]
+  },
+  {
+   "text": "Good results come from choosing the most capable model you can afford, comparing several models on the same question, and verifying anything important yourself.",
+   "ids": [
+    "yt-EWvNQjAaOHw"
+   ]
+  },
+  {
+   "text": "Model capabilities are uneven, which he describes as 'Swiss cheese.' Model output is best understood as a simulation of a human data labeler, shaped by pre-training and fine-tuning.",
+   "ids": [
+    "yt-7xTGNNLPyMI"
+   ]
+  },
+  {
+   "text": "Understanding the mechanics helps you use models well. A model is a fixed, pre-trained snapshot with a knowledge cutoff, the context window acts as working memory, and pricing tiers and reasoning or tool features change what you get.",
+   "ids": [
+    "yt-EWvNQjAaOHw",
+    "yt-7xTGNNLPyMI"
+   ]
+  },
+  {
+   "text": "Building a model from scratch is worth the effort because it gives full understanding of what is happening, instead of relying on complicated existing code. He argues this kind of reproduction is affordable, citing about an hour and roughly $10 of cloud compute to match GPT-2 (124M) quality.",
+   "ids": [
+    "yt-l8pRSuU81PU"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Compare several LLMs on the same question, and check anything important yourself rather than relying on a single model's answer.",
+   "id": "yt-EWvNQjAaOHw"
+  },
+  {
+   "text": "A chat model is a fixed pre-trained snapshot with a knowledge cutoff, and the context window is its working memory. Knowing this explains many surprising behaviors.",
+   "id": "yt-EWvNQjAaOHw"
+  },
+  {
+   "text": "LLM training runs in stages: pre-training on web data such as FineWeb (from Common Crawl) to predict the next token, supervised fine-tuning on human-labeled conversations, then reinforcement learning for reasoning models.",
+   "id": "yt-7xTGNNLPyMI"
+  },
+  {
+   "text": "Model capabilities are uneven ('Swiss cheese'): they can excel at some tasks and fail unexpectedly at others, so output needs checking.",
+   "id": "yt-7xTGNNLPyMI"
+  },
+  {
+   "text": "Reproducing GPT-2 (124M) in PyTorch, using OpenAI's released weights as a target, can match the released model's quality in about an hour on the cloud for roughly $10.",
+   "id": "yt-l8pRSuU81PU"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T15:24:05.369Z"
+}

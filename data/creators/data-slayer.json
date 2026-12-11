@@ -1,0 +1,65 @@
+{
+ "overview": "Data Slayer sees AI as a major accelerator for hardware and software projects. They say it let them build things like the Haven mesh router before official support existed, and that one person can now prototype work that once needed a team. They also stress that a working prototype is not proof of demand, and they are open about the legal and security questions their projects raise. Their recent work centers on open-source, off-grid mesh networking.",
+ "opinions": [
+  {
+   "text": "AI, across programming, agentic operating systems, and CAD, has greatly accelerated their ability to build hardware and software, including projects that lacked official support.",
+   "ids": [
+    "yt-Klx1qc6Trac"
+   ]
+  },
+  {
+   "text": "AI lets one person prototype software that once required a small team, and using AI to earn money directly is a practical opportunity today.",
+   "ids": [
+    "yt-gTLcoVCa1cc"
+   ]
+  },
+  {
+   "text": "Working technology is not the same as a working market. Their paid hotspot test showed the system functioned, but the only paid session was their own, so demand remains unproven.",
+   "ids": [
+    "yt-gTLcoVCa1cc"
+   ]
+  },
+  {
+   "text": "Open-source, low-cost hardware can be a credible alternative to expensive military-grade radios, and self-healing mesh routing is a key part of that case.",
+   "ids": [
+    "yt-Klx1qc6Trac"
+   ]
+  },
+  {
+   "text": "Mesh infrastructure already exists but is fragmented across networks, and protocols like Reticulum could help connect it into a larger open internet.",
+   "ids": [
+    "yt-X0NW94-F8BE"
+   ]
+  },
+  {
+   "text": "Open mesh networks can keep working during real disruptions, since their test messages were acknowledged during local power outages and across bridges.",
+   "ids": [
+    "yt-X0NW94-F8BE"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Haven is an open-source mesh router built for about $240 from a Raspberry Pi 5, a Morse Micro Halo radio, OpenWrt, and BATMAN-adv, presented as a low-cost alternative to military MANET radios like the MPU5. It demonstrates self-healing routing when nodes are blocked.",
+   "id": "yt-Klx1qc6Trac"
+  },
+  {
+   "text": "MeshLink is a Raspberry Pi captive-portal system that lets a router owner sell internet access with tiered pricing via Stripe. It worked end-to-end at a Florida farmers market, but the only paid session was the creator's own $2 purchase.",
+   "id": "yt-gTLcoVCa1cc"
+  },
+  {
+   "text": "A car-mounted LoRa Meshtastic rig driven from Central Florida to New Hampshire logged 458 nodes on the public long-fast channel, showing how much open mesh infrastructure exists.",
+   "id": "yt-X0NW94-F8BE"
+  },
+  {
+   "text": "The creator is releasing public-domain extruded-aluminum enclosure designs for the Haven router, which others can build from without licensing constraints.",
+   "id": "yt-Klx1qc6Trac"
+  },
+  {
+   "text": "During two local power outages, mesh messages were still acknowledged, a concrete example of off-grid resilience.",
+   "id": "yt-X0NW94-F8BE"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T15:23:56.316Z"
+}

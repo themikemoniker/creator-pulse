@@ -74,5 +74,21 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-8AUUsY0-tRo",
+  "kind": "short",
+  "title": "Level Up Your AI Skills? 🧠 Chats, Agents & Self-Improvement Loops + ChatLLM examples #ai #agenticai",
+  "url": "https://www.youtube.com/shorts/8AUUsY0-tRo",
+  "published": "2026-11-19T15:32:27.000Z",
+  "source": "transcript",
+  "summary": "This is a beginner-friendly walkthrough that moves from basic AI chat to AI agents, agentic memory, and self-improvement loops. It uses Abacus AI's ChatLLM as the example tool.",
+  "points": [
+   "Covers chat, then agents, then self-improving automations, in that order.",
+   "Explains agentic memory as one of the core concepts.",
+   "Uses Abacus AI's ChatLLM as an all-in-one tool for learning AI at any level."
+  ],
+  "opinion": "AI is one of the most powerful tools ever invented, and using it to improve over time is one of the most interesting use cases possible.",
+  "tags": []
  }
 ]

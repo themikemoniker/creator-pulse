@@ -1,0 +1,57 @@
+{
+ "overview": "codrkai makes short hands-on videos about running AI tools locally, mainly on their own machine rather than through hosted services. They are openly enthusiastic about what these tools can do, calling a local voice clone \"pretty insane\" and saying an AI agent setup was \"pretty cool.\" Their recent items are practical walkthroughs, so their views come through in their reactions and setup choices more than in any broader argument about AI.",
+ "opinions": [
+  {
+   "text": "Believes capable AI tools can run locally on a personal computer, without relying on a cloud service. Voicebox runs voice cloning on the user's machine, and the Hermes agent is pointed at a local Ollama endpoint.",
+   "ids": [
+    "yt-4jhKTubc8pc",
+    "yt-MDThgu7vqZA"
+   ]
+  },
+  {
+   "text": "Is very enthusiastic about the Hermes agent, especially its desktop version, and considers it a standout AI agent tool.",
+   "ids": [
+    "yt-MDThgu7vqZA"
+   ]
+  },
+  {
+   "text": "Finds the quality of AI voice cloning impressive. After a 30-second sample, the generated speech sounded good to them.",
+   "ids": [
+    "yt-4jhKTubc8pc"
+   ]
+  },
+  {
+   "text": "Thinks setting up AI tools yourself is worthwhile, but acknowledges it takes real effort. Their Hermes walkthrough mentions that installing ComfyUI through the agent took about half an hour.",
+   "ids": [
+    "yt-MDThgu7vqZA",
+    "yt-BLMXjqRNZyE"
+   ]
+  },
+  {
+   "text": "Wants to make Python-based AI apps approachable for beginners, walking through each step from installing Python to deactivating the virtual environment.",
+   "ids": [
+    "yt-BLMXjqRNZyE"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Step-by-step Mac guide for running a Python app such as ComfyUI: install Python, create and activate a virtual environment, install requirements.txt, run main.py, then stop and deactivate.",
+   "id": "yt-BLMXjqRNZyE"
+  },
+  {
+   "text": "Voicebox is a free desktop app for cloning your voice locally. It needs a 30-second sample and uses the Qwen TTS 1.7B model to generate speech.",
+   "id": "yt-4jhKTubc8pc"
+  },
+  {
+   "text": "Hermes agent can be installed with a single curl command in the terminal, connected to a login, and pointed at a local Ollama endpoint.",
+   "id": "yt-MDThgu7vqZA"
+  },
+  {
+   "text": "Using Hermes to install ComfyUI took about half an hour, which gives a realistic sense of how long agent-driven setup can take.",
+   "id": "yt-MDThgu7vqZA"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T15:24:23.913Z"
+}

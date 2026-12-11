@@ -33,5 +33,24 @@
   "tags": [
    "m1-max"
   ]
+ },
+ {
+  "id": "yt-MDThgu7vqZA",
+  "kind": "short",
+  "title": "Hermes Agent Is EPIC, Let's Set It Up #hermesagent #hermesai #aiagents",
+  "url": "https://www.youtube.com/shorts/MDThgu7vqZA",
+  "published": "2026-07-03T20:04:40.000Z",
+  "source": "transcript",
+  "summary": "This walkthrough installs the Hermes desktop agent using a curl command in the terminal and connects it to a login. It then shows how to point Hermes at a local Ollama endpoint and has it install ComfyUI, which took about half an hour.",
+  "points": [
+   "Install the desktop version with the curl command from the install page, then launch it with the Hermes desktop command in the terminal.",
+   "You can skip the credit card prompt by going back and using the connect option.",
+   "Configure a custom endpoint in settings to use a local Ollama model.",
+   "Hermes installed ComfyUI on the free model, which was reasonably fast."
+  ],
+  "opinion": "The creator loves Hermes agent, especially the desktop version, and says the setup was pretty cool.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

@@ -1,0 +1,55 @@
+{
+ "overview": "ashabuilds makes videos about running AI locally and choosing hardware for it. Their recent items focus on local inference, hardware trade-offs, and benchmarking, with a clear preference for local, self-run models. They also take a position on AI regulation, arguing it should target frontier labs rather than small local models.",
+ "opinions": [
+  {
+   "text": "Local AI is worth getting more people to run on their own machines, and small local models should not be the target of regulation.",
+   "ids": [
+    "yt-ldLc7_ETHKE"
+   ]
+  },
+  {
+   "text": "Regulation should focus on large frontier labs, since AI accidents are a serious risk to people's lives, while small models people run themselves are a different category, like pocket knives versus ballistics.",
+   "ids": [
+    "yt-ldLc7_ETHKE"
+   ]
+  },
+  {
+   "text": "For agent and harness work, memory capacity matters more than raw speed, so a 128 GB Strix Halo machine is a better buy than a faster 96 GB Mac Studio because it can fit a larger mixture-of-experts model.",
+   "ids": [
+    "yt-Nt5j3x-59EU"
+   ]
+  },
+  {
+   "text": "Tokens-per-second decode speed is a misleading headline benchmark for long-prompt workloads; time to first token better reflects real user experience.",
+   "ids": [
+    "yt-u0sZXWDCo8Q"
+   ]
+  },
+  {
+   "text": "Time to first token is probably the most important metric the field needs to benchmark against.",
+   "ids": [
+    "yt-u0sZXWDCo8Q"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "With agent harnesses loading around 18,000 or more tokens of context, the model must read the whole prompt before responding, so time to first token matters more than decode tokens per second.",
+   "id": "yt-u0sZXWDCo8Q"
+  },
+  {
+   "text": "A head-to-head of a 96 GB M3 Ultra Mac Studio and a 128 GB Framework Desktop (Strix Halo) across decode speed, model fit, time to first token, output quality, and MLX/caching effects.",
+   "id": "yt-Nt5j3x-59EU"
+  },
+  {
+   "text": "The Strix Halo box is recommended for agent and harness work because its extra memory fits a larger mixture-of-experts model that runs faster despite lower memory bandwidth.",
+   "id": "yt-Nt5j3x-59EU"
+  },
+  {
+   "text": "Argues regulation should target large frontier labs rather than small models people run locally on their own computers.",
+   "id": "yt-ldLc7_ETHKE"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T15:24:16.382Z"
+}

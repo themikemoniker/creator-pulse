@@ -1,5 +1,34 @@
 [
  {
+  "id": "yt-QYdUhuvvImk",
+  "kind": "short",
+  "title": "Why Beginners Should Burn Projects Down and Start Again",
+  "url": "https://www.youtube.com/shorts/QYdUhuvvImk",
+  "published": "2026-12-11T15:00:01.000Z",
+  "source": "transcript",
+  "summary": "The creator recommends that beginners repeatedly tear down and restart their projects. His reasoning is that beginners don't yet know what a good final product looks like, so their job is to make mistakes quickly and iterate.",
+  "points": [],
+  "opinion": "",
+  "tags": []
+ },
+ {
+  "id": "yt-wa6q5Me_M5k",
+  "kind": "video",
+  "title": "Junior Engineers Deserve an Apology",
+  "url": "https://www.youtube.com/watch?v=wa6q5Me_M5k",
+  "published": "2026-12-11T14:30:13.000Z",
+  "source": "transcript",
+  "summary": "A self-described principal software engineer with 15 years of experience apologizes to junior engineers for the hardships they face, including low pay, long hours, and unrealistic expectations. He argues companies are cutting junior hiring in favor of seniors, which is shortsighted because seniors need juniors to pass on knowledge and fresh perspective. He predicts a hiring rebound after a rough stretch around 2026 to 2027.",
+  "points": [
+   "Seniors hold undocumented, company-specific experience that must be passed on through mentoring, and AI cannot replace that knowledge.",
+   "Companies that stop hiring juniors are undermining the pipeline that produces future seniors.",
+   "AI is being blamed for problems that are really about people still learning how to use new tools; it has not yet done much that is truly productive.",
+   "Juniors who are job hunting should not get discouraged, since he expects big hiring to return after the current slump."
+  ],
+  "opinion": "AI is not the real cause of the job market problems, the tools are still being figured out, and companies should keep hiring juniors and mentoring them.",
+  "tags": []
+ },
+ {
   "id": "yt-5NzlUUIM_ZI",
   "kind": "short",
   "title": "Job Hunting Is a Pain. I Built AI to Automate Most of It.",

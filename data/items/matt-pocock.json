@@ -53,5 +53,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-zyQxyNQZ8B4",
+  "kind": "short",
+  "title": "The Home Repo Pattern",
+  "url": "https://www.youtube.com/shorts/zyQxyNQZ8B4",
+  "published": "2026-11-12T12:46:57.000Z",
+  "source": "transcript",
+  "summary": "The creator describes the 'home repo' pattern: one repository holds all of a person's agent skills, steering files, wiki, and custom tooling. Agents always run from this home repo and reach other project repos through path pointers in agents.md, which avoids keeping copies synced across dozens of repos.",
+  "points": [
+   "Run the agent from one home repo so it can operate across many repos at once.",
+   "Keep skills, steering files, wiki, and tooling in that single repo instead of duplicating them.",
+   "Link to other repos with plain paths written in agents.md.",
+   "Avoids the sync burden of maintaining duplicated tooling across 30 to 40 repos."
+  ],
+  "opinion": "The home repo pattern seemed too basic to post about, but it solves problems people are actually having when working with agents across repos.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

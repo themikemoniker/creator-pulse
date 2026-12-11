@@ -32,5 +32,22 @@
   ],
   "opinion": "Poisoning should be removed from the default Mutex, with an opt-in Poison<T> wrapper for the rare cases that need it, and making lock() panic instead would be the worst option.",
   "tags": []
+ },
+ {
+  "id": "web-cfc8c46c5c2d",
+  "kind": "post",
+  "title": "AI and Irontown",
+  "url": "https://lucumr.pocoo.org/2026/11/9/irontown/",
+  "published": "2026-11-09T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author rewatches Princess Mononoke and reads its Irontown conflict as a parallel to AI: a tool that empowers its users while imposing costs on others. The film's competing factions, the emperor's pursuit of power, and the neutral figure Ashitaka map onto today's divided debate. The author asks for a conversation about AI that makes room for nuance, not hatred.",
+  "points": [
+   "AI, like the iron in the film, empowers people who were previously shut out, but it also creates negative externalities that fall on others.",
+   "The pursuit of overwhelming power, driven by fear of others getting there first, can be destructive without anyone understanding how to control its consequences.",
+   "The author models Ashitaka's stance: look at AI and one another with eyes unclouded by hate, and weigh real benefits against real damage.",
+   "The open question is not whether AI will be built but what kind of Irontown we build with it."
+  ],
+  "opinion": "The author finds AI genuinely empowering and uses it every day, but believes it carries significant moral costs, many borne by people who won't benefit from it, and that we should discuss it with nuance rather than sides.",
+  "tags": []
  }
 ]
