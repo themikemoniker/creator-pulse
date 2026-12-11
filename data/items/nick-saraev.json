@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-8ng0vpfJ1YU",
+  "kind": "video",
+  "title": "People Are Using Nano Banana 3 for Wild Things Now",
+  "url": "https://www.youtube.com/watch?v=8ng0vpfJ1YU",
+  "published": "2026-12-11T17:55:42.000Z",
+  "source": "transcript",
+  "summary": "A creator tours what people are doing with Nano Banana 3, Google's image model, including generating spectrograms that play back as sound, keeping faces and layouts stable across repeated edits, and turning images into depth or reflectivity maps for other tools. He notes that many showcase demos are actually apps built around the model, and he tests thumbnail and carousel generation on his own channel.",
+  "points": [
+   "Asking for a spectrogram of a sound can produce audio that plays back as a rough approximation of that sound, such as a honeybee waggle dance.",
+   "Repeated edits keep faces and layouts far more consistent than earlier image models, with less skin drift and texture buildup.",
+   "Impressive demos like the playable game or 3D-style scenes are wrappers that use the model to create images or depth maps, which are then fed into other software.",
+   "Generated images carry SynthID watermarks that platforms can detect."
+  ],
+  "opinion": "He thinks the main bottleneck for striking AI images is now human creativity rather than the model itself.",
+  "tags": []
+ },
+ {
   "id": "yt--CpzxgwgSQg",
   "kind": "video",
   "title": "The World's Shortest Course on Surviving the AI Economy",

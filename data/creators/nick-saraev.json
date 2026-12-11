@@ -1,61 +1,66 @@
 {
- "overview": "Nick Saraev sees AI as a force that will soon match humans at most paid work, roughly 2027 to 2030, and argues that people should adapt by building trust, taste, and owned assets. In their view, AI editing now beats manual editing, but creators should keep their own taste rather than copy others' AI styles. Their recent items also include a roundup of open-source projects and course promotion, which show enthusiasm for AI tools more than detailed technical opinions.",
+ "overview": "Nick Saraev's recent videos are mostly practical AI tooling: image models, AI video editing pipelines, and Claude features. They are optimistic about building with AI, and they argue that human taste and effort matter more as AI improves. Several items are about AI's wider economic and security effects, and one (the GitHub repo roundup) gives no clear view on AI.",
  "opinions": [
   {
-   "text": "AI will match humans at most paid work around 2027 to 2030, so people need to adapt now.",
+   "text": "AI will match humans at most paid work within a few years, so people should favor work that is hard to check against an answer key, build public trust and taste, and own assets rather than sell time.",
    "ids": [
     "yt--CpzxgwgSQg"
    ]
   },
   {
-   "text": "People should favor work that is hard to check against an answer key and build trust and taste in public, rather than only selling a skill.",
+   "text": "AI should be used to produce more work, not less, and creators should bring their own taste and effort rather than copy others' AI styles.",
    "ids": [
-    "yt--CpzxgwgSQg"
+    "yt--CpzxgwgSQg",
+    "yt-5C_l4yBFeq8"
    ]
   },
   {
-   "text": "The most valuable assets of the late 2020s and 2030s will be one-of-a-kind, human-made things, and owning such assets matters more than selling labor.",
+   "text": "The main limit on striking AI images is now human creativity rather than the model itself.",
    "ids": [
-    "yt--CpzxgwgSQg"
+    "yt-8ng0vpfJ1YU"
    ]
   },
   {
-   "text": "AI should be used to grow output and do more work, not to cut back on work.",
+   "text": "Turning Claude artifacts into installable desktop apps will become a dominant way to build software within months, and it could pressure SaaS and app stores. They are uneasy that this concentrates power in one company.",
    "ids": [
-    "yt--CpzxgwgSQg"
+    "yt-F7QcpCl0Lg4"
    ]
   },
   {
-   "text": "There is little reason to edit video manually anymore because AI does it better, but creators should bring their own taste and effort instead of copying others' AI styles.",
+   "text": "Manual video editing is no longer necessary because AI does it better, and automated pipelines using templates and an LLM are the way forward.",
    "ids": [
     "yt-5C_l4yBFeq8"
    ]
   },
   {
-   "text": "Subscriptions and big-tech monetization are criticized as annoying or even criminal, while clever open-source hardware and software hacks are praised.",
+   "text": "AI-driven hacking will likely expose far more private data and push the open internet toward smaller, more closed networks.",
    "ids": [
-    "yt-YGg5bBlA5bE"
+    "yt-pdRDp3iULGk"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Five survival rules for the AI economy: favor work that is hard to verify, build trust and taste publicly, lean into artisanal value, own assets rather than sell skills, and use AI to do more work.",
+   "text": "Claude Desktop's 'install as app' option turns artifacts into standalone apps, with three permission levels (default, app permissions, full computer access). HIPAA-ready organizations and hybrid deployments cannot use it.",
+   "id": "yt-F7QcpCl0Lg4"
+  },
+  {
+   "text": "An AI video editing pipeline: motion graphics templates plus an LLM cut talking-head footage, and a reference style can be cloned in Claude Code before adding your own taste.",
+   "id": "yt-5C_l4yBFeq8"
+  },
+  {
+   "text": "Five survival rules for the AI economy: favor work that is hard to verify, build trust and taste publicly, lean into human-made artisanal value, own assets, and use AI to do more work.",
    "id": "yt--CpzxgwgSQg"
   },
   {
-   "text": "An AI video pipeline that uses motion graphics templates and an LLM to cut talking-head footage, with a reference style cloned in Claude Code and then personalized with the creator's own taste.",
-   "id": "yt-5C_l4yBFeq8"
+   "text": "Many impressive image-model demos are actually apps built around the model. Stable faces and layouts across repeated edits, and image-to-depth or reflectivity maps for other tools, are practical techniques.",
+   "id": "yt-8ng0vpfJ1YU"
   },
   {
-   "text": "Four types of AI video edits (short or long, face or faceless), plus automating editing and publishing, with warnings about platform restrictions.",
-   "id": "yt-5C_l4yBFeq8"
-  },
-  {
-   "text": "A roundup of 17 open-source GitHub projects, including a Claude Code skill that builds family-history documentaries and a phone-plus-LiDAR room scanner.",
+   "text": "A list of 17 open-source GitHub projects, including a Claude Code skill that builds family-history documentaries and an iPad-as-second-monitor project, useful as a starting point for experiments.",
    "id": "yt-YGg5bBlA5bE"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T09:23:16.702Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-11T18:20:29.445Z"
 }

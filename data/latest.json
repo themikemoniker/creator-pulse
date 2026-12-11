@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-11T17:35:07.733Z",
+ "generatedAt": "2026-12-11T18:20:29.446Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-8ng0vpfJ1YU",
+   "creator": "Nick Saraev",
+   "kind": "video",
+   "title": "People Are Using Nano Banana 3 for Wild Things Now",
+   "url": "https://www.youtube.com/watch?v=8ng0vpfJ1YU",
+   "published": "2026-12-11T17:55:42.000Z",
+   "summary": "A creator tours what people are doing with Nano Banana 3, Google's image model, including generating spectrograms that play back as sound, keeping faces and layouts stable across repeated edits, and turning images into depth or reflectivity maps for other tools. He notes that many showcase demos are actually apps built around the model, and he tests thumbnail and carousel generation on his own channel.",
+   "tags": []
+  },
   {
    "id": "yt-4G--BNJoHeo",
    "creator": "Tim Chao",
@@ -493,26 +503,6 @@
    "url": "https://www.youtube.com/watch?v=K4dJZoO3Fr0",
    "published": "2026-12-09T19:03:13.000Z",
    "summary": "The video shows how to use a desktop NVIDIA GPU from a laptop for PyTorch work using the RGPU Python package. The desktop runs an RGPU server bound to all addresses, and the laptop runs its training script with a remote RGPU device while the code otherwise stays ordinary PyTorch. Connecting over a Tailscale IP lets the laptop use the GPU from other networks, and the speed gap versus local CPU training is clear.",
-   "tags": []
-  },
-  {
-   "id": "yt-sKZ2dFLcuWE",
-   "creator": "Dietcode",
-   "kind": "video",
-   "title": "Attention Is All You Need, Explained Simply | AI Terms Ep 03",
-   "url": "https://www.youtube.com/watch?v=sKZ2dFLcuWE",
-   "published": "2026-12-09T18:14:47.000Z",
-   "summary": "A beginner video explaining the 2017 paper \"Attention Is All You Need\" and its attention score. It uses the pronoun ambiguity in \"Aryan gave Irshad his laptop because his laptop was broken\" to show why a model needs to know which word influences which. It walks through query, key, and value matrices with a worked matrix example.",
-   "tags": []
-  },
-  {
-   "id": "yt-kgyrjT11OJc",
-   "creator": "George Wang (snackoverflowgeorge)",
-   "kind": "short",
-   "title": "Your API keys in .env?",
-   "url": "https://www.youtube.com/shorts/kgyrjT11OJc",
-   "published": "2026-12-09T17:57:04.000Z",
-   "summary": "The speaker says keeping API keys in a gitignored .env file is not enough when an AI agent needs access. They recommend Atomic Vault, a macOS CLI by Max Howell (creator of Homebrew), which requires the user to approve before the AI can use API keys.",
    "tags": []
   }
  ]
