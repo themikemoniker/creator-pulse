@@ -1,0 +1,36 @@
+[
+ {
+  "id": "yt-9S2flc6CQEY",
+  "kind": "video",
+  "title": "How Banned Nvidia Chips Actually Get Into China",
+  "url": "https://www.youtube.com/watch?v=9S2flc6CQEY",
+  "published": "2026-12-11T09:08:01.000Z",
+  "source": "transcript",
+  "summary": "The video covers how banned Nvidia AI chips reach China, including fake servers, relabeled GPUs, transshipment through third countries, and renting cloud GPUs abroad. It presents a fingerprint test on DeepSeek's open-weight models that it says points to data-center Blackwell chips, then examines what Nvidia and CEO Jensen Huang knew about the Megaspeed investigation and what they said under oath.",
+  "points": [
+   "Smuggling methods described include dummy servers and swapped serial stickers, relabeled GPU labels, transshipment via Indonesia, Japan, or Hong Kong, and renting Nvidia GPUs in other countries.",
+   "The creator says a random-number fingerprint check on DeepSeek V4 Flash matches data-center Blackwell chips. He says this shows access to export-restricted GPUs but not that they were smuggled.",
+   "Nvidia reportedly put Megaspeed on an internal no-sale list before Huang told Bloomberg in November 2025 that Nvidia had found no diversion. Nvidia's audit also found about 86,000 of the roughly 136,000 GPUs tied to Megaspeed.",
+   "Huang has admitted an affair with an executive, and Nvidia reported internal control weaknesses to the SEC. The video notes that neither Nvidia nor Huang has been charged."
+  ],
+  "opinion": "He personally thinks Jensen Huang is hiding something and may be ousted from Nvidia again, and he says the evidence shows DeepSeek had access to export-restricted Blackwell GPUs.",
+  "tags": []
+ },
+ {
+  "id": "yt-4qlDG61X2v0",
+  "kind": "short",
+  "title": "QWEN4 35B at 1500tok/s!!!! #ai #localai #tech #claude # nvidia",
+  "url": "https://www.youtube.com/shorts/4qlDG61X2v0",
+  "published": "2026-12-10T07:41:29.000Z",
+  "source": "transcript",
+  "summary": "The creator runs Qwen 4 35B on an RTX 5090 with the Ninfer inference engine, reaching about 1,500 tokens per second combined and over 200 per lane across five coding-agent sessions. That is more than double the roughly 630 tokens per second he got on vLLM at launch.",
+  "points": [
+   "Peak throughput was about 1,500 tokens per second combined across five lanes, and over 200 per lane.",
+   "On launch day, vLLM gave about 170 tokens per second on one lane and about 630 combined across five lanes.",
+   "Each lane ran a coding agent with over 100,000 tokens of context, with thinking and vision enabled.",
+   "The creator says the faster throughput comes from using a niche inference engine."
+  ],
+  "opinion": "The creator calls Qwen 4 35B a very intelligent model, based on his earlier benchmark against Sonnet 5.5 medium.",
+  "tags": []
+ }
+]

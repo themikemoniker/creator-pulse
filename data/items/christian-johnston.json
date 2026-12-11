@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-ACICVH_I0i4",
+  "kind": "short",
+  "title": "Comment TRADE and I'll send you the (FREE) skill.",
+  "url": "https://www.youtube.com/shorts/ACICVH_I0i4",
+  "published": "2026-12-11T17:04:24.000Z",
+  "source": "transcript",
+  "summary": "The creator gave Claude $500 to day trade for a month and compared the result to the S&P 500. Claude beat the index by only $6, and its trading journal showed it rejected some winning trades because of a long-term investing instruction.",
+  "points": [
+   "Claude beat the S&P 500 benchmark by only about $6 over the month.",
+   "Its decision journal showed it avoided some profitable short-term trades.",
+   "The cause was one instruction written for long-term stock holding, which conflicted with the short-term goal.",
+   "The creator is rewriting the instructions for the next month's test."
+  ],
+  "opinion": "If Claude can't beat an index fund at this, the creator considers it useless for the task.",
+  "tags": []
+ },
+ {
   "id": "yt-pSZLoGH0uWc",
   "kind": "short",
   "title": "Comment “Dashboard” for the free setup",

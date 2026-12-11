@@ -75,5 +75,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-GRlcm3wmOqs",
+  "kind": "video",
+  "title": "ZERO to RUNNING Software Factory In 16 Minutes (LIQUID Software)",
+  "url": "https://www.youtube.com/watch?v=GRlcm3wmOqs",
+  "published": "2026-11-09T14:00:16.000Z",
+  "source": "transcript",
+  "summary": "A lesson from the Tiny Software Factories series on turning a generic agent template into a specialized data-analyst factory for a sample image-generation app. It walks through the init and configure steps and demos level-two features: tool summaries, budgeted subagents, and agentic access parity, where the agent can change any setting the user can.",
+  "points": [
+   "Move the human from in-the-loop to near-the-loop, so agents keep working and surface only the decisions that need attention.",
+   "Set up a factory in three steps: init (copy the empty template into a codebase), configure (run a detailed plan), and specialize.",
+   "Tool summaries condense each agent tool call into a readable sentence, and the summary frequency and prompt are configurable.",
+   "Subagents can be given their own model tier, prompt, tools, and time and spend budgets, and their runs are logged for review."
+  ],
+  "opinion": "Specialization is the advantage, and moving the human near the loop instead of in it multiplies that advantage.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

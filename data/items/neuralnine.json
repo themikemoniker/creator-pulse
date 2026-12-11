@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-azOveTyqgME",
+  "kind": "video",
+  "title": "Build A Fully Automated AI Video Editor in Python",
+  "url": "https://www.youtube.com/watch?v=azOveTyqgME",
+  "published": "2026-12-11T17:00:05.000Z",
+  "source": "transcript",
+  "summary": "A tutorial that builds an automated AI video editor in Python. It transcribes a recording with faster-whisper, uses an Anthropic model to find retakes and clip candidates, and runs a headless Claude step for custom edits like fades and contrast. The project is deployed on Render with S3 storage, and the creator says he uses a version of it in his own system.",
+  "points": [
+   "Transcription uses faster-whisper with word-level timestamps; the VAD filter option keeps retakes instead of merging them.",
+   "Silence removal can be done deterministically with FFmpeg, and the timestamps from transcription are used to cut out retakes and pauses.",
+   "Clip extraction and metadata generation (title, description, tags) run on the transcript, and custom instructions go to a headless Claude agent in a sandbox that uses tools like FFmpeg.",
+   "Render provides durable tasks, scaling, and sandboxes, replacing Celery and Redis, with the code staying the same; S3 holds the uploaded and output files via pre-signed URLs."
+  ],
+  "opinion": "He says the automated editor saves him a lot of time, and that letting an agent handle custom edit requests avoids hard-coding every feature.",
+  "tags": [
+   "speech"
+  ]
+ },
+ {
   "id": "yt-Fd7MnS-TzPI",
   "kind": "short",
   "title": "What Are The Highest Paying ML Skills?",

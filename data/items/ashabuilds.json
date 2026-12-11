@@ -54,5 +54,21 @@
    "m1-max",
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-aDpy_Cj3fLM",
+  "kind": "short",
+  "title": "Same box. Same model. 3x faster. One number was lying to you.",
+  "url": "https://www.youtube.com/shorts/aDpy_Cj3fLM",
+  "published": "2026-09-19T16:21:15.000Z",
+  "source": "transcript",
+  "summary": "The creator reports that switching from Vulkan to HIP on AMD ROCm cut time to first token from about 55 seconds to 19.4 seconds on the same hardware. Prefill rose from 298 to 923 tokens per second, while decode speed stayed the same.",
+  "points": [
+   "Prefill speed rose from 298 to 923 tokens per second on the HIP backend.",
+   "Decode speed was unchanged between the two backends.",
+   "Benchmarking only decode speed would hide the prefill gain and the better user experience."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

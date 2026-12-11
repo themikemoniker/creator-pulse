@@ -49,5 +49,22 @@
   ],
   "opinion": "The author finds AI genuinely empowering and uses it every day, but believes it carries significant moral costs, many borne by people who won't benefit from it, and that we should discuss it with nuance rather than sides.",
   "tags": []
+ },
+ {
+  "id": "web-e2dff6563e91",
+  "kind": "post",
+  "title": "Custom Voices With Qwen3-TTS",
+  "url": "https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/",
+  "published": "2026-10-29T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author, building a dungeon crawler with their kids, explores Qwen3-TTS to create narrator and voice-over voices that don't sound like standard AI voices. The post explains how the model's voice-cloning variants work, how speaker embeddings can be blended or moved along a gender axis, and how instructions like \"sad\" can be applied to cloned voices by reusing a cloned embedding in the CustomVoice model.",
+  "points": [
+   "Qwen3-TTS's Base model clones voices from short reference audio but cannot take style instructions, while CustomVoice accepts instructions but only has built-in speakers.",
+   "A speaker embedding is a 2048-number vector, so voices can be blended by weighted averaging, and the result can be baked into a new reference clip.",
+   "Qwen3's speaker embeddings were poor at recognizing the author from a conference clip, while ECAPA and WavLM managed it, so the best speaker recognition tool depends on the model.",
+   "Feeding a Base-derived embedding into CustomVoice lets emotional instructions partly work on cloned voices, though less reliably than on built-in speakers."
+  ],
+  "opinion": "The author says the instructed cloned voices came out better than expected and are good enough for distinctive game voice-overs.",
+  "tags": []
  }
 ]

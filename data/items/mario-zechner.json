@@ -57,5 +57,25 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "web-cbb5c6d1b797",
+  "kind": "post",
+  "title": "Year in Review 2025",
+  "url": "https://mariozechner.at/posts/2025-12-22-year-in-review-2025",
+  "published": "2025-12-22T00:00:00.000Z",
+  "source": "article",
+  "summary": "A 2025 year-in-review post covering a mix of hardware, civic data, and AI projects, with most of the AI content about coding agents. It describes the move from Claude Code to the author's own minimal coding agent harness, pi, and the abandonment of MCP in favor of CLI tools. It also covers projects like Yakety (local Whisper dictation), VibeTunnel, Sitegeist, and workshops and talks. The text is partly truncated in the middle.",
+  "points": [
+   "The author built pi, a minimal coding agent with only read, write, edit, and bash tools, and extends it through extensions rather than built-in features.",
+   "After experimenting with MCP servers, the author found CLI tools easier to build and compose through bash, and abandoned MCP for most use cases.",
+   "Yakety is a fully local Whisper-based dictation app that records only while a hotkey is held, chosen over commercial tools that need intrusive macOS permissions. The author now uses it for writing rather than coding.",
+   "Sitegeist, a browser agent extension, raises prompt-injection risk because debugger access can expose cookies and secrets, and the author says the big labs' extensions have no solution for this."
+  ],
+  "opinion": "Nobody yet knows how to run coding agents properly, so anyone claiming a solved approach should not be trusted, and the field is largely vibes.",
+  "tags": [
+   "harnesses",
+   "speech"
+  ]
  }
 ]

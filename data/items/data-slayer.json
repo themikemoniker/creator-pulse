@@ -51,5 +51,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-5vbl5FL-nsI",
+  "kind": "video",
+  "title": "The Open Source Internet Is Here",
+  "url": "https://www.youtube.com/watch?v=5vbl5FL-nsI",
+  "published": "2026-09-20T10:38:05.000Z",
+  "source": "transcript",
+  "summary": "The creator builds a bridge between Reticulum, an open-source mesh network, and HF ham radio, aiming to link communities hundreds or thousands of miles apart without cell towers, satellites, or subscriptions. He decoded FT8 signals from Bogota (about 1,600 miles away), passed his technician license exam, and got a custom HF frame decoded over about 2 miles locally. The full long-distance test had not been completed when his self-imposed deadline arrived, so he shipped the partial progress.",
+  "points": [
+   "HF signals can skywave off the ionosphere and reach well beyond the horizon, so no intermediate relays are needed.",
+   "Reticulum is transport-agnostic, so an HF link can join existing networks without end users needing HF hardware.",
+   "Receiving on HF needs no license; transmitting required passing the technician exam.",
+   "A local 2-mile test succeeded, but the intended long-distance end-to-end test was still outstanding."
+  ],
+  "opinion": "AI lets one reasonably stubborn person work through problems that once required an entire engineering team.",
+  "tags": []
  }
 ]

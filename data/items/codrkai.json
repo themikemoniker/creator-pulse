@@ -52,5 +52,21 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-L_6IS_YhdJ0",
+  "kind": "short",
+  "title": "What is an MCP Server and Why You Should Use it with Claude and Obsidian",
+  "url": "https://www.youtube.com/shorts/L_6IS_YhdJ0",
+  "published": "2026-07-02T01:08:50.000Z",
+  "source": "transcript",
+  "summary": "A short explainer describes the Model Context Protocol (MCP) using Obsidian as an example. It says an Obsidian-specific MCP server limits Claude to a defined set of functions for reading and writing files, which keeps it safe and organized.",
+  "points": [
+   "An MCP server exposes a defined list of functions that Claude must call to act.",
+   "For Obsidian, those functions can read and create files and handle Obsidian-specific tasks.",
+   "The creator presents this as a way to keep Claude's access safe and organized."
+  ],
+  "opinion": "The creator recommends using an MCP server built for Obsidian when connecting Claude to it.",
+  "tags": []
  }
 ]

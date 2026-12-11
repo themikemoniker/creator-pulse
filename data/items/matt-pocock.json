@@ -72,5 +72,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-hWe-j78vNpc",
+  "kind": "video",
+  "title": "The Home Repo: The effortless multi-repo agent setup",
+  "url": "https://www.youtube.com/watch?v=hWe-j78vNpc",
+  "published": "2026-11-12T11:55:26.000Z",
+  "source": "transcript",
+  "summary": "The speaker describes the \"home repo\" pattern: a single private repo that holds all personal or business-sensitive skills, steering files, wiki, and tooling, and is always the place the agent runs from. From there the agent can reach other repos via paths listed in its agents.md, cloning them on demand and using worktrees for parallel agents. He presents it as a way to work across many repos without duplicating config or relying on the global user directory.",
+  "points": [
+   "Run agents from one private home repo that holds skills, steering files, a wiki, and custom tooling, so every session has the same context.",
+   "Link to other repos by plain paths in agents.md; the agent clones missing repos on a fresh machine and uses worktrees for parallel sessions.",
+   "Settings.json and skills in the home repo can be versioned and shared across an organization, while the user's global directory stays for personal tweaks.",
+   "It suits roughly 20 to 40 repos; beyond that, add progressive disclosure by grouping repos into categories. A monorepo is still preferred when possible."
+  ],
+  "opinion": "He thinks a home repo is the practical choice for multi-repo work when a monorepo isn't politically or technically possible, and that it lets him build more ambitious agent tooling.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

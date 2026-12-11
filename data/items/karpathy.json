@@ -49,5 +49,22 @@
   ],
   "opinion": "Building the model from scratch is worth doing because it gives full understanding of what is happening, rather than relying on complicated existing code.",
   "tags": []
+ },
+ {
+  "id": "yt-zduSFxRajkE",
+  "kind": "video",
+  "title": "Let's build the GPT Tokenizer",
+  "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+  "published": "2024-02-20T17:11:35.000Z",
+  "source": "transcript",
+  "summary": "Andrej Karpathy's video builds a GPT tokenizer from scratch, explaining why tokenization matters for LLMs and how byte pair encoding (BPE) turns UTF-8 bytes into a manageable vocabulary. It walks through tokenizer quirks such as uneven handling of spaces, case, arithmetic, non-English text, and Python indentation, then covers the undertrained \"SolidGoldMagikarp\" token problem. The transcript is cut off partway through the code walkthrough.",
+  "points": [
+   "Many odd LLM behaviors (spelling, arithmetic, non-English text, Python whitespace, trailing-space warnings) trace back to tokenization.",
+   "Raw UTF-8 bytes give a vocabulary of only 256, which makes sequences too long, so BPE merges frequent byte pairs into a larger vocabulary of tokens.",
+   "Tokens that appeared in tokenizer training data but not in model training data stay untrained, which causes erratic model behavior when they are prompted.",
+   "Denser tokenization (such as GPT-4's handling of whitespace, or YAML instead of JSON) lets a model attend to more content within the same context length."
+  ],
+  "opinion": "Tokenization is a hated but necessary, gnarly stage that causes many LLM failures, so it should not be brushed off, and tokenization-free models would be amazing if they can be proven at scale.",
+  "tags": []
  }
 ]

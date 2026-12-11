@@ -1,59 +1,59 @@
 {
- "overview": "NeuralNine's recent work centers on career and skills in the AI and ML job market, plus practical tooling for AI development. Their items show a view that the ML engineer role is shifting toward LLM, agent, and deployment work, and that Python is the baseline skill. The items say little about AI in general beyond these career and tooling topics.",
+ "overview": "NeuralNine's recent items focus on practical AI building and the job market for ML and AI skills. He presents AI as a tool for real projects, such as an automated video editor and local model inference on consumer GPUs. He also tracks how the ML engineer role is shifting toward LLM, agent, and deployment work.",
  "opinions": [
   {
-   "text": "The ML engineer role has shifted toward agentic AI engineering, with LLMs, agents, deployment, and evaluation now ranking above classical ML skills in job listings.",
+   "text": "The definition of a machine learning engineer is shifting toward agentic AI engineering, with LLMs, agents, deployment, and evaluation becoming central.",
    "ids": [
     "yt-uUGLSvWXkAA"
    ]
   },
   {
-   "text": "Python is the foundational skill for AI and ML work, appearing in most job listings they reviewed.",
+   "text": "Agents are useful for handling custom edit requests in an automated pipeline, since this avoids hard-coding every feature.",
    "ids": [
-    "yt-uUGLSvWXkAA"
+    "yt-azOveTyqgME"
    ]
   },
   {
-   "text": "Recommender systems are among the highest-paying ML specialties, and they consider this relevant to their own research focus.",
+   "text": "Running large mixture-of-experts models locally on consumer hardware is a practical alternative to data centers or paid APIs, though he would not use it for coding on his current GPU.",
    "ids": [
-    "yt-Fd7MnS-TzPI"
+    "yt-78fxldre6Zk"
    ]
   },
   {
-   "text": "DevOps, MLOps, cloud, Docker, and Terraform pay less than they expected, so infrastructure skills may not carry the premium people assume.",
-   "ids": [
-    "yt-Fd7MnS-TzPI"
-   ]
-  },
-  {
-   "text": "Remote GPU access is worth setting up: a laptop can run ordinary PyTorch training on a desktop NVIDIA GPU over a network such as Tailscale, with a large speed advantage over local CPU training.",
+   "text": "Remote GPU access lets a laptop run ordinary PyTorch training on a desktop GPU from other networks, with the code otherwise unchanged.",
    "ids": [
     "yt-K4dJZoO3Fr0"
+   ]
+  },
+  {
+   "text": "Recommendation systems are among the highest-paying ML skills, and he is surprised that DevOps and cloud skills pay less than expected.",
+   "ids": [
+    "yt-Fd7MnS-TzPI"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Python appears in 73% of AI and ML engineering job listings, making it the most requested skill.",
+   "text": "Python appears in 73% of AI/ML engineering job listings, making it the most requested skill in the aggregated data.",
    "id": "yt-uUGLSvWXkAA"
   },
   {
-   "text": "Recommendation systems pay the most of the ML skills in the dataset reviewed.",
-   "id": "yt-Fd7MnS-TzPI"
+   "text": "An automated video editor pipeline combines faster-whisper transcription, an Anthropic model for finding retakes and clips, and a headless Claude step for custom edits.",
+   "id": "yt-azOveTyqgME"
   },
   {
-   "text": "The RGPU package lets a laptop run PyTorch on a desktop GPU: start an RGPU server bound to all addresses on the desktop, then point the training script at the remote device.",
+   "text": "Strata places frequently used experts in VRAM, the rest in RAM, and the remainder on SSD, reporting about 2.9x to 4.7x faster generation than Ollama on an 8 GB GPU benchmark.",
+   "id": "yt-78fxldre6Zk"
+  },
+  {
+   "text": "The RGPU package lets a laptop use a remote desktop NVIDIA GPU in PyTorch, reachable over a Tailscale IP from other networks.",
    "id": "yt-K4dJZoO3Fr0"
   },
   {
-   "text": "Connecting over a Tailscale IP lets the laptop use the desktop GPU from other networks.",
-   "id": "yt-K4dJZoO3Fr0"
-  },
-  {
-   "text": "LLMs, AI agents, deployment, and evaluation dominate the top skills in current listings, more than classical ML.",
-   "id": "yt-uUGLSvWXkAA"
+   "text": "Solving any NP-complete problem in polynomial time would prove P equals NP, though a slow polynomial algorithm would still be impractical.",
+   "id": "yt-hXbFaA5ClyY"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T06:37:34.062Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-11T17:30:57.203Z"
 }

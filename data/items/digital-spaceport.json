@@ -56,5 +56,22 @@
   "tags": [
    "gpu-16gb"
   ]
+ },
+ {
+  "id": "yt-GLXGqbNBq9s",
+  "kind": "video",
+  "title": "Project Maya Deepseek V4.1 Flash 1017 + GLM 5.3 Local Ai Review",
+  "url": "https://www.youtube.com/watch?v=GLXGqbNBq9s",
+  "published": "2026-10-20T01:17:23.000Z",
+  "source": "transcript",
+  "summary": "The creator reviews Project Maya, a llama.cpp fork, which had just added support for the DeepSeek V4.1 Flash 1017 checkpoint. He runs it and GLM 5.3 Flash on a Dell T5810 with dual 3060s and 256 GB RAM, then shows a browser game he built with the tools and compares cat-on-a-fence SVG outputs.",
+  "points": [
+   "DeepSeek V4.1 Flash ran at about 9 to 11 tokens/s on the T5810, while GLM 5.3 Flash ran in the mid-50s tokens/s.",
+   "The creator built the game \"Turret Control\" over a couple of days, using about 350 million tokens across roughly 56 commits.",
+   "Prefill was about 1,100 to 1,500 tokens/s across a 1M-token context window.",
+   "In a cat-on-a-fence SVG test, the GLM 5.3 Flash output looked good, and the creator slightly preferred it to the DeepSeek output."
+  ],
+  "opinion": "He says the capabilities for people running models at home have changed substantially thanks to these efforts, and that Project Maya's quality is good enough for long-running work.",
+  "tags": []
  }
 ]
