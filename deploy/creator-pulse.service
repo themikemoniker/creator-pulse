@@ -1,0 +1,12 @@
+# DEUX user unit. Install: see README "Timer". Logs: journalctl --user -u creator-pulse
+[Unit]
+Description=Creator Pulse: summarize new creator content and publish
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projects/creator-pulse
+Environment=PATH=%h/.local/bin:%h/.volta/bin:/usr/local/bin:/usr/bin:/bin
+# Optional. Put CLAUDE_CODE_OAUTH_TOKEN=... here (from `claude setup-token`) to avoid login expiry.
+EnvironmentFile=-%h/.config/creator-pulse/claude.env
+ExecStart=%h/.volta/bin/node scripts/update.js
+TimeoutStartSec=1h
