@@ -1,61 +1,61 @@
 {
- "overview": "Nate Herk makes short videos about Anthropic's Claude products and how to use them well. Their recent work argues that Claude is more capable than many users assume, so older prompt habits and heavy scaffolding can waste tokens and money. They position Claude Duet, a proactive cloud assistant, for quick admin tasks away from the desk, while Claude Code stays their main work tool.",
+ "overview": "Nate Herk's recent videos focus on practical Claude and AI tooling, especially Claude Code, Anthropic's prompting guidance, and image models for web and marketing work. He is generally enthusiastic about what Claude can do, but he tests vendor claims himself and asks that AI output keep real product fidelity and the creator's own taste.",
  "opinions": [
   {
-   "text": "Claude Duet suits admin work done away from the desk, but Claude Code remains the creator's daily driver for serious work.",
+   "text": "Skeptical of vendor claims that a new model is smarter, faster, and cheaper at once; prefers judging models through his own hands-on testing over benchmarks.",
    "ids": [
-    "yt-tDE2FVehUw4"
+    "yt-5AqzDrkdgh0"
    ]
   },
   {
-   "text": "Agents should start on drafts and cheap, reversible actions, with approval gates for anything that spends money.",
-   "ids": [
-    "yt-tDE2FVehUw4"
-   ]
-  },
-  {
-   "text": "Common prompt rituals can make Claude more expensive without improving results, so users should revisit their setups as models improve.",
+   "text": "Believes Claude is more capable than people assume, so old prompt habits like heavy instructions, intermediate verification, and all-caps emphasis waste tokens; he is changing his own setup based on Anthropic's findings.",
    "ids": [
     "yt-epWzsTTrEBQ",
     "yt-QvQciQvf9Zo"
    ]
   },
   {
-   "text": "Heavy instructions, repeated intermediate verification, fixed sub-agent teams, and all-caps emphasis can over-constrain Claude. Better results come from raising effort and stating goals instead.",
+   "text": "Sees Claude Duet as best for quick admin tasks away from the desk, while Claude Code remains his main daily work tool; he would only let agents act on drafts and cheap, reversible actions.",
    "ids": [
-    "yt-QvQciQvf9Zo",
-    "yt-epWzsTTrEBQ"
+    "yt-tDE2FVehUw4"
    ]
   },
   {
-   "text": "Users should keep their own taste and quality standards on top of whatever Claude does by default.",
+   "text": "Thinks image models like Nano Banana 3 open big opportunities for creators and brands, but only if outputs still reflect the real product and the creator's taste so they do not look like slop.",
    "ids": [
-    "yt-QvQciQvf9Zo"
+    "yt-7DuqiSJj5kA",
+    "yt-P9YaRyvQHt0"
+   ]
+  },
+  {
+   "text": "Views Claude as able to act as a full marketing team when connected to a CRM, though this view appears in a sponsored segment.",
+   "ids": [
+    "yt-sFh7FKzYMlQ"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Claude Duet runs in the cloud across web, phone, and Mac, with Everything chat, Tasks, Make, Channels, and Sessions. A calendar-scheduler test and a cloud browser show what it can do unattended.",
-   "id": "yt-tDE2FVehUw4"
-  },
-  {
-   "text": "Purchases made through Link require approval, which is a practical safety pattern for letting an always-on agent spend money.",
-   "id": "yt-tDE2FVehUw4"
-  },
-  {
-   "text": "Four prompt changes from Anthropic's findings: verify once at the end, raise effort before adding instructions, give goals instead of scripts, and set time or token limits.",
+   "text": "Four prompt changes from Anthropic's guidance: verify once at the end, raise effort before adding instructions, give goals instead of scripts, and set time or token limits.",
    "id": "yt-epWzsTTrEBQ"
   },
   {
-   "text": "Anthropic's harness anti-patterns list covers heavy instructions, intermediate verification, fixed sub-agent teams, and all-caps emphasis, and the post includes free audit prompts for cleaning up a setup.",
+   "text": "Anthropic's blog flags harness anti-patterns (heavy instructions, intermediate verification, fixed sub-agent teams, all-caps emphasis) and includes free audit prompts for cleaning up a Claude setup.",
    "id": "yt-QvQciQvf9Zo"
   },
   {
-   "text": "The speaker treats these findings as significant enough to change their own Claude setup.",
-   "id": "yt-epWzsTTrEBQ"
+   "text": "Claude Duet walkthrough covering Everything chat, Tasks, Make, Channels, Sessions, a cloud browser, and approval-gated purchases, with advice on context, skills, routines, and rules.",
+   "id": "yt-tDE2FVehUw4"
+  },
+  {
+   "text": "The network hop for a Claude prompt takes a fraction of a second; most response time is spent on the model generating the answer.",
+   "id": "yt-2JkwwF5GUXo"
+  },
+  {
+   "text": "Splitting a photo into transparent depth layers, paired with Claude Code and a ScrollCraft skill, to build scroll-driven layered websites.",
+   "id": "yt-7DuqiSJj5kA"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T06:37:47.124Z"
+ "itemCount": 8,
+ "builtAt": "2026-12-11T21:22:32.587Z"
 }

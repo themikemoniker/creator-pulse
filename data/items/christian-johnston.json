@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-wVSwLl4J6v4",
+  "kind": "short",
+  "title": "Google's Nano Banana 3 Just Cooked Adobe and Canva",
+  "url": "https://www.youtube.com/shorts/wVSwLl4J6v4",
+  "published": "2026-12-11T20:02:30.000Z",
+  "source": "transcript",
+  "summary": "The video says Google's Nano Banana 3 image model enables precise single-object edits without redrawing the whole image, and can split a flat photo into editable layers that fill in hidden areas. The creator claims this threatens Adobe and Canva and includes a promotional call to action for a Claude skill.",
+  "points": [
+   "Edits change only the targeted element, such as a mug's color or a sign's font",
+   "Flat images can be separated into layers, including the background and objects",
+   "The model fills in content hidden behind removed objects",
+   "Promotes a free Claude skill for using the tool"
+  ],
+  "opinion": "Nano Banana 3 is strong enough to threaten Adobe and Canva.",
+  "tags": []
+ },
+ {
   "id": "yt-ACICVH_I0i4",
   "kind": "short",
   "title": "Comment TRADE and I'll send you the (FREE) skill.",

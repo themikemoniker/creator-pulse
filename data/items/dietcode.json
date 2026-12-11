@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-jUUFv_KzRy0",
+  "kind": "video",
+  "title": "Temperature, Softmax, Top-K, Top-P: LLM Decoding Explained Simply | AI Terms Ep 04",
+  "url": "https://www.youtube.com/watch?v=jUUFv_KzRy0",
+  "published": "2026-12-11T18:42:44.000Z",
+  "source": "transcript",
+  "summary": "A part-four explainer in an AI terms series that covers how LLMs pick the next token. It contrasts greedy decoding with stochastic sampling, explains softmax and temperature, and describes Top-K and Top-P filtering. It attributes output variation to probabilistic sampling plus autoregressive cascading, where one changed token alters everything after it.",
+  "points": [
+   "Greedy decoding always takes the highest-probability token, which the video says leads to repetitive, flat answers.",
+   "Stochastic sampling picks tokens according to their probabilities, but it can occasionally produce unlikely, nonsensical tokens.",
+   "Temperature divides the logits before softmax; the video's explanation of its direction is inconsistent, so check the standard behavior (lower temperature usually means less random output) before relying on it.",
+   "Top-K keeps a fixed number of top tokens, while Top-P keeps the smallest set whose probabilities sum to a threshold, so the cutoff adapts to the distribution. Even at temperature zero, floating-point rounding can make outputs vary."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-iVo-6Zs7DA0",
   "kind": "short",
   "title": "The 2017 Paper Behind ChatGPT: Attention Explained",

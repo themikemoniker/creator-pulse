@@ -1,7 +1,116 @@
 {
- "generatedAt": "2026-12-11T18:20:29.446Z",
+ "generatedAt": "2026-12-11T21:22:32.589Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-HtCq8qE1y4I",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Weekly videos are coming. Spend time with me #shorts",
+   "url": "https://www.youtube.com/shorts/HtCq8qE1y4I",
+   "published": "2026-12-11T21:10:14.000Z",
+   "summary": "A creator announces weekly videos with a videographer and talks about a lifestyle-focused channel alongside his business content of client interviews and AI courses. He reflects on moving back to Miami, past financial highs and losses, and wanting to share his daily life with viewers.",
+   "tags": []
+  },
+  {
+   "id": "yt-kG1zF420TvE",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "I Was Wrong About Not Reading AI-Generated Code",
+   "url": "https://www.youtube.com/shorts/kG1zF420TvE",
+   "published": "2026-12-11T21:00:25.000Z",
+   "summary": "The creator admits viewers were right that developers should read AI-generated code, after previously advising not to read it at all. He now wants to find a middle ground and understand his codebases better.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-UtNWeeW5OzM",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Babe, he does not do what I do #shorts",
+   "url": "https://www.youtube.com/shorts/UtNWeeW5OzM",
+   "published": "2026-12-11T20:38:57.000Z",
+   "summary": "The creator contrasts his own AI-related sales and marketing business with another person who also sells AI and runs an agency. He lists the marketing services his company offers and says his approach to fundamentals differs.",
+   "tags": []
+  },
+  {
+   "id": "yt-DmQOx8Hm9FA",
+   "creator": "Nick Saraev",
+   "kind": "video",
+   "title": "GPT‑6.3 Astra Might be The Most Powerful Model Ever Released",
+   "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA",
+   "published": "2026-12-11T20:16:32.000Z",
+   "summary": "A creator reviews the release of GPT-6.3 Astra, citing benchmark figures that put it ahead of Claude Opus 5.5 and other frontier models on several tests, at lower cost per task. He demos its output across a landing page, a 3D animated video, a physics sandbox, a Rube Goldberg simulation, and a simple game, and introduces its new persistent mode for long-running agent work.",
+   "tags": [
+    "harnesses",
+    "speech"
+   ]
+  },
+  {
+   "id": "yt-5AqzDrkdgh0",
+   "creator": "Nate Herk",
+   "kind": "short",
+   "title": "GPT-6.3 Astra Is Here!",
+   "url": "https://www.youtube.com/shorts/5AqzDrkdgh0",
+   "published": "2026-12-11T20:05:43.000Z",
+   "summary": "The creator presents OpenAI's new flagship model, which he calls GPT-6.3 Astra, as smarter, faster, and cheaper than competitors on coding and professional tasks. He says he will test it himself rather than rely on benchmarks, and he currently prefers Opus 5.5.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-wVSwLl4J6v4",
+   "creator": "Christian Johnston",
+   "kind": "short",
+   "title": "Google's Nano Banana 3 Just Cooked Adobe and Canva",
+   "url": "https://www.youtube.com/shorts/wVSwLl4J6v4",
+   "published": "2026-12-11T20:02:30.000Z",
+   "summary": "The video says Google's Nano Banana 3 image model enables precise single-object edits without redrawing the whole image, and can split a flat photo into editable layers that fill in hidden areas. The creator claims this threatens Adobe and Canva and includes a promotional call to action for a Claude skill.",
+   "tags": []
+  },
+  {
+   "id": "yt-yvVo3eq0UKE",
+   "creator": "Theo (t3.gg)",
+   "kind": "video",
+   "title": "holy sh*t, they're back",
+   "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE",
+   "published": "2026-12-11T19:21:30.000Z",
+   "summary": "The creator gives an early-access review of an OpenAI model he calls Astra (6.3), saying it has become his default for most coding threads and that it topped his updated eval. He shows game prototypes and engine ports built with it, and compares its cost, speed, and code-reduction results against Opus, Fable, and Gemini Neon.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-jUUFv_KzRy0",
+   "creator": "Dietcode",
+   "kind": "video",
+   "title": "Temperature, Softmax, Top-K, Top-P: LLM Decoding Explained Simply | AI Terms Ep 04",
+   "url": "https://www.youtube.com/watch?v=jUUFv_KzRy0",
+   "published": "2026-12-11T18:42:44.000Z",
+   "summary": "A part-four explainer in an AI terms series that covers how LLMs pick the next token. It contrasts greedy decoding with stochastic sampling, explains softmax and temperature, and describes Top-K and Top-P filtering. It attributes output variation to probabilistic sampling plus autoregressive cascading, where one changed token alters everything after it.",
+   "tags": []
+  },
+  {
+   "id": "yt-2JkwwF5GUXo",
+   "creator": "Nate Herk",
+   "kind": "short",
+   "title": "Where Do Your Claude Prompts Actually Go?",
+   "url": "https://www.youtube.com/shorts/2JkwwF5GUXo",
+   "published": "2026-12-11T18:32:32.000Z",
+   "summary": "The video traces the path of a Claude prompt from a laptop through Wi-Fi, fiber, many routers, and a data center, then streams the response back. It says the network trip takes only a fraction of a second and that most of the time is spent on the model writing the answer.",
+   "tags": []
+  },
+  {
+   "id": "yt-sFh7FKzYMlQ",
+   "creator": "Nate Herk",
+   "kind": "short",
+   "title": "Install A Full, Agentic Marketing Team",
+   "url": "https://www.youtube.com/shorts/sFh7FKzYMlQ",
+   "published": "2026-12-11T18:12:00.000Z",
+   "summary": "The creator promotes GoHighLevel's new MCP server, which lets Claude connect to a CRM so it can build landing pages, email follow-ups, automations, and social posts from plain-language instructions. The video is a sponsored segment with a free trial link.",
+   "tags": []
+  },
   {
    "id": "yt-8ng0vpfJ1YU",
    "creator": "Nick Saraev",
@@ -463,46 +572,6 @@
    "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
    "published": "2026-12-09T21:43:36.000Z",
    "summary": "The video describes Google expanding its Gemini agent to businesses of all sizes and introducing minis, specialized standing-task agents built on it. Personal minis work only for one user with the files they share, while team minis get their own email address and need approval before sensitive actions. Minis are in preview, and the transcript's model names are garbled.",
-   "tags": []
-  },
-  {
-   "id": "yt--I9jR9fKPwc",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "Your Homework Isn't a Personal Project",
-   "url": "https://www.youtube.com/shorts/-I9jR9fKPwc",
-   "published": "2026-12-09T21:00:26.000Z",
-   "summary": "The creator argues that assignments forced by a teacher or relative are not personal projects. A personal project is one you keep returning to and refining, like his video editor that he has iterated on for about two and a half months.",
-   "tags": []
-  },
-  {
-   "id": "yt-uUGLSvWXkAA",
-   "creator": "NeuralNine",
-   "kind": "short",
-   "title": "Most Important Skills For AI/ML Engineering Jobs",
-   "url": "https://www.youtube.com/shorts/uUGLSvWXkAA",
-   "published": "2026-12-09T20:57:15.000Z",
-   "summary": "The speaker aggregates AI and ML job listings and finds Python is the most requested skill, appearing in 73% of them. Many of the top skills relate to LLMs, AI agents, deployment, and evaluation rather than classical ML.",
-   "tags": []
-  },
-  {
-   "id": "yt-9KSv5gfvul8",
-   "creator": "Christian Johnston",
-   "kind": "short",
-   "title": "Set Up a $6,500 AI Receptionist in 20 Minutes With Claude",
-   "url": "https://www.youtube.com/shorts/9KSv5gfvul8",
-   "published": "2026-12-09T20:02:22.000Z",
-   "summary": "A promo video claims you can set up an AI receptionist in about 20 minutes using Claude plus a skill. The skill connects a Bland voice agent to your calendar so it can answer availability questions live or transfer the call to a human.",
-   "tags": []
-  },
-  {
-   "id": "yt-K4dJZoO3Fr0",
-   "creator": "NeuralNine",
-   "kind": "video",
-   "title": "Use Your Desktop GPU From Your Laptop in PyTorch",
-   "url": "https://www.youtube.com/watch?v=K4dJZoO3Fr0",
-   "published": "2026-12-09T19:03:13.000Z",
-   "summary": "The video shows how to use a desktop NVIDIA GPU from a laptop for PyTorch work using the RGPU Python package. The desktop runs an RGPU server bound to all addresses, and the laptop runs its training script with a remote RGPU device while the code otherwise stays ordinary PyTorch. Connecting over a Tailscale IP lets the laptop use the GPU from other networks, and the speed gap versus local CPU training is clear.",
    "tags": []
   }
  ]

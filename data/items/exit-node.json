@@ -1,5 +1,23 @@
 [
  {
+  "id": "yt-kG1zF420TvE",
+  "kind": "short",
+  "title": "I Was Wrong About Not Reading AI-Generated Code",
+  "url": "https://www.youtube.com/shorts/kG1zF420TvE",
+  "published": "2026-12-11T21:00:25.000Z",
+  "source": "transcript",
+  "summary": "The creator admits viewers were right that developers should read AI-generated code, after previously advising not to read it at all. He now wants to find a middle ground and understand his codebases better.",
+  "points": [
+   "Had previously advised not reading AI-generated code at all",
+   "Now feels more in control after reconsidering",
+   "Aims for a middle ground between reading everything and reading nothing"
+  ],
+  "opinion": "Developers should read and understand AI-generated code, though not necessarily every line.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-QYdUhuvvImk",
   "kind": "short",
   "title": "Why Beginners Should Burn Projects Down and Start Again",

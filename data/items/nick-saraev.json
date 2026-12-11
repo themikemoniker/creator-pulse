@@ -1,5 +1,25 @@
 [
  {
+  "id": "yt-DmQOx8Hm9FA",
+  "kind": "video",
+  "title": "GPT‑6.3 Astra Might be The Most Powerful Model Ever Released",
+  "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA",
+  "published": "2026-12-11T20:16:32.000Z",
+  "source": "transcript",
+  "summary": "A creator reviews the release of GPT-6.3 Astra, citing benchmark figures that put it ahead of Claude Opus 5.5 and other frontier models on several tests, at lower cost per task. He demos its output across a landing page, a 3D animated video, a physics sandbox, a Rube Goldberg simulation, and a simple game, and introduces its new persistent mode for long-running agent work.",
+  "points": [
+   "Claimed benchmark leads include agentic coding (Terminal Bench) and knowledge-work evals, while another comparison has it slightly behind a rival model; the figures are the creator's and were not independently checked.",
+   "Reported cost per task is roughly 40% lower than comparable frontier models, and the creator suggests the model offers a new cost-to-performance frontier.",
+   "Persistent mode lets the model work on one request for up to a day or more, trying and refining approaches without the user watching; in Codex it is selected with a model slider.",
+   "The model reportedly takes raw audio as input tokens instead of relying on a separate speech-to-text step before the model sees it."
+  ],
+  "opinion": "He thinks GPT-6.3 Astra is the best option right now for economically valuable work, and that frontier LLMs will soon become the gold standard for education.",
+  "tags": [
+   "harnesses",
+   "speech"
+  ]
+ },
+ {
   "id": "yt-8ng0vpfJ1YU",
   "kind": "video",
   "title": "People Are Using Nano Banana 3 for Wild Things Now",

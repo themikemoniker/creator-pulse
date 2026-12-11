@@ -1,5 +1,58 @@
 [
  {
+  "id": "yt-5AqzDrkdgh0",
+  "kind": "short",
+  "title": "GPT-6.3 Astra Is Here!",
+  "url": "https://www.youtube.com/shorts/5AqzDrkdgh0",
+  "published": "2026-12-11T20:05:43.000Z",
+  "source": "transcript",
+  "summary": "The creator presents OpenAI's new flagship model, which he calls GPT-6.3 Astra, as smarter, faster, and cheaper than competitors on coding and professional tasks. He says he will test it himself rather than rely on benchmarks, and he currently prefers Opus 5.5.",
+  "points": [
+   "Claims gains in agentic coding, visual design, and professional work",
+   "Cost per task is reported as lower than rivals and the prior version",
+   "Creator's current favorite model is Opus 5.5",
+   "Plans to test the model hands-on"
+  ],
+  "opinion": "He is skeptical of vendor claims that a new model is both smarter and cheaper, and wants to judge it by hands-on use.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
+  "id": "yt-2JkwwF5GUXo",
+  "kind": "short",
+  "title": "Where Do Your Claude Prompts Actually Go?",
+  "url": "https://www.youtube.com/shorts/2JkwwF5GUXo",
+  "published": "2026-12-11T18:32:32.000Z",
+  "source": "transcript",
+  "summary": "The video traces the path of a Claude prompt from a laptop through Wi-Fi, fiber, many routers, and a data center, then streams the response back. It says the network trip takes only a fraction of a second and that most of the time is spent on the model writing the answer.",
+  "points": [
+   "Messages are encrypted and split into packets that routers forward",
+   "Data travels as light through fiber optic cable across the country in milliseconds",
+   "The model's generation takes most of the response time",
+   "Fast mode is presented as making responses faster"
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
+  "id": "yt-sFh7FKzYMlQ",
+  "kind": "short",
+  "title": "Install A Full, Agentic Marketing Team",
+  "url": "https://www.youtube.com/shorts/sFh7FKzYMlQ",
+  "published": "2026-12-11T18:12:00.000Z",
+  "source": "transcript",
+  "summary": "The creator promotes GoHighLevel's new MCP server, which lets Claude connect to a CRM so it can build landing pages, email follow-ups, automations, and social posts from plain-language instructions. The video is a sponsored segment with a free trial link.",
+  "points": [
+   "One command connects Claude to the GoHighLevel CRM",
+   "Natural-language requests can build funnels, email sequences, and social calendars",
+   "The creator says his team uses it for over 500,000 contacts",
+   "Sponsored, with a 30-day free trial offer"
+  ],
+  "opinion": "Claude can serve as an entire marketing team when connected to a CRM.",
+  "tags": []
+ },
+ {
   "id": "yt-tDE2FVehUw4",
   "kind": "video",
   "title": "Master 97% of Claude Duet in Under 23 Minutes",

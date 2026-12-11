@@ -1,47 +1,63 @@
 {
- "overview": "Dietcode's recent work is educational explainer content about how modern AI models work, with no direct commentary on AI policy or the broader industry. The three items cover the attention mechanism from the 2017 Transformer paper and tokenization bias. The creator treats understanding of these internals as useful background for people who use LLMs.",
+ "overview": "Dietcode makes beginner-friendly explainers on how LLMs work internally, including the AI Terms series and the Inside LLMs series. The items say little about building products with AI. Their stance is that understanding the mechanics (attention, tokenization, decoding, memory) explains model behavior, and that these mechanisms have real consequences for fairness, cost, and output variation.",
  "opinions": [
   {
-   "text": "The 2017 \"Attention Is All You Need\" paper was a turning point, and attention is the core way LLMs learn to interpret a sentence's context.",
+   "text": "Attention is the key mechanism that lets LLMs understand context. The creator presents the 2017 Transformer paper's attention scores as how a model works out which words relate to which, such as resolving the pronoun 'his'.",
    "ids": [
     "yt-sKZ2dFLcuWE",
     "yt-iVo-6Zs7DA0"
    ]
   },
   {
-   "text": "Ambiguous pronouns such as \"his\" show why a model needs to learn which words influence which, and the creator uses them as the teaching example.",
+   "text": "Tokenization is not neutral. Tokenizers split languages unevenly, so the same meaning can cost more tokens in some languages, which raises cost and latency and can disadvantage underrepresented languages. Tokenizers can also be biased toward the language they were built on.",
+   "ids": [
+    "yt-5-bbdFnr4bM",
+    "yt-SWKBdgT4sjI"
+   ]
+  },
+  {
+   "text": "LLM output varies because of design choices, not randomness alone. Probabilistic sampling, along with autoregressive cascading, where one changed token alters everything after it, explains why outputs differ between runs.",
+   "ids": [
+    "yt-jUUFv_KzRy0"
+   ]
+  },
+  {
+   "text": "Memory limits are a practical constraint on long-context use. The KV cache can grow to rival the model weights at long context lengths, so the creator frames cache growth as something that needs deliberate limits and tradeoffs.",
+   "ids": [
+    "yt-W6MQ6VFTG6A"
+   ]
+  },
+  {
+   "text": "Complex AI concepts are best taught simply, with concrete examples and worked math. Their series relies on a single running example and step-by-step walkthroughs.",
    "ids": [
     "yt-sKZ2dFLcuWE",
-    "yt-iVo-6Zs7DA0"
-   ]
-  },
-  {
-   "text": "Tokenization is not neutral: the same meaning can cost more tokens in some languages, such as Hindi, which raises cost and latency.",
-   "ids": [
-    "yt-5-bbdFnr4bM"
-   ]
-  },
-  {
-   "text": "Tokenizer unevenness can disadvantage languages that are underrepresented in training data, so AI can be biased before it reads a prompt.",
-   "ids": [
-    "yt-5-bbdFnr4bM"
+    "yt-SWKBdgT4sjI",
+    "yt-W6MQ6VFTG6A"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Walks through query, key, and value matrices with a worked matrix example, which is a beginner-friendly route into how attention scores are computed.",
-   "id": "yt-sKZ2dFLcuWE"
+   "text": "Covers how LLMs pick the next token: greedy decoding versus stochastic sampling, plus softmax, temperature, Top-K, and Top-P filtering.",
+   "id": "yt-jUUFv_KzRy0"
   },
   {
-   "text": "Presents attention as a grid of scores showing how strongly each word relates to the others, a clear mental model for how context gets resolved.",
-   "id": "yt-iVo-6Zs7DA0"
+   "text": "For Llama 3.1 8B, a 128K-token conversation needs roughly 16 GB of KV cache on top of about 16 GB of FP16 weights.",
+   "id": "yt-W6MQ6VFTG6A"
   },
   {
-   "text": "Explains that tokenizers split languages unevenly, so the same meaning can cost more tokens in some languages, raising cost and latency.",
+   "text": "The same meaning can take more tokens in some languages, such as Hindi, which raises cost and latency for those users.",
    "id": "yt-5-bbdFnr4bM"
+  },
+  {
+   "text": "Byte Pair Encoding works by repeatedly merging frequent character pairs, illustrated with hug, hugs, bug, and bugs. Whitespace-only splitting gives an unmanageable vocabulary, and single characters lose context.",
+   "id": "yt-SWKBdgT4sjI"
+  },
+  {
+   "text": "Uses the sentence 'Aryan gave Irshad his laptop because his laptop was broken' to show why a model must know which word influences which, and walks through query, key, and value matrices with a worked example.",
+   "id": "yt-sKZ2dFLcuWE"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T06:37:38.741Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-11T21:22:25.536Z"
 }

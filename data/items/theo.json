@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-yvVo3eq0UKE",
+  "kind": "video",
+  "title": "holy sh*t, they're back",
+  "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE",
+  "published": "2026-12-11T19:21:30.000Z",
+  "source": "transcript",
+  "summary": "The creator gives an early-access review of an OpenAI model he calls Astra (6.3), saying it has become his default for most coding threads and that it topped his updated eval. He shows game prototypes and engine ports built with it, and compares its cost, speed, and code-reduction results against Opus, Fable, and Gemini Neon.",
+  "points": [
+   "Astra scored highest on his updated eval and was used for over half of his threads, and he says it is now his default model.",
+   "On a batch of real T3 Code tasks, it was barely more expensive per pass than Fable and Opus and cheaper than them on the first pass, and it finished the batch in about 1h27m, over twice as fast as the next fastest model.",
+   "It tends to report plausible but unnecessary issues, so he advises against using it as the sole reviewer of other models' work, and it can struggle on long runs.",
+   "Neon still beats it on performance work: when asked to cut code from T3 Code, Astra removed about 9.5% while Neon removed 35%."
+  ],
+  "opinion": "He calls Astra his new most trusted model and says it puts OpenAI back in first place, though he still recommends having another model check bigger changes.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-2cVnzx6ztJo",
   "kind": "video",
   "title": "Google Fixed Your Antigravity Sub (Kinda)",
