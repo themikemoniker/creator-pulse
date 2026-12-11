@@ -17,5 +17,25 @@
   "tags": [
    "m1-max"
   ]
+ },
+ {
+  "id": "yt-qZ2tkItN5Us",
+  "kind": "video",
+  "title": "My 2027 PLAN to Become KING of AGENTIC Engineering",
+  "url": "https://www.youtube.com/watch?v=qZ2tkItN5Us",
+  "published": "2026-11-30T14:00:24.000Z",
+  "source": "transcript",
+  "summary": "Andy Debdan lays out his 2027 predictions and planned bets for agentic engineering, framing the year as the \"year of scale,\" where the main limit is how much the human has to oversee. He predicts the big AI labs will reach recursive self-improvement, that a swarm-led cyberattack will take down a large company, that an Opus-class model will run on a single prosumer machine under about $25k, and that video-game-style environments will become the standard agent benchmark. He closes by promoting his paid courses and a coming Mac Studio video.",
+  "points": [
+   "The 2027 theme is scale: the bottleneck is the human operator, so the goal is agents that deliver valuable work without constant prompting.",
+   "He predicts a swarm-led attack will take down a Fortune 500-scale company, which would push teams toward always-on agent-based cyber defense.",
+   "He predicts a prosumer-class local model near Opus 5.5 level running on one machine under about $25k, and plans an M5 Ultra 512GB Mac Studio breakdown.",
+   "He argues that observability and scoring every agent trace are needed to scale, and that server-side IP is a lasting moat. Much of the video promotes his paid courses."
+  ],
+  "opinion": "You cannot scale or control what you do not understand, so observability into what your agents are doing is essential.",
+  "tags": [
+   "harnesses",
+   "m1-max"
+  ]
  }
 ]

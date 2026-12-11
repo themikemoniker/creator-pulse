@@ -32,5 +32,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-X7_rbPb0Zpg",
+  "kind": "video",
+  "title": "Google Just Solved AI's Biggest Memory Problem?",
+  "url": "https://www.youtube.com/watch?v=X7_rbPb0Zpg",
+  "published": "2026-12-08T14:00:11.000Z",
+  "source": "transcript",
+  "summary": "This video explains a Google research paper that gives language models a 'sleep' phase in which new knowledge moves from fast temporary memory into long-term weights, without overwriting existing knowledge. The sleep phase has two stages: consolidation, which copies knowledge into reserved sparse expert capacity, and dreaming, where the model writes its own practice examples and keeps the ones that improve its performance. On a new-facts test, accuracy rose from about 32% to about 49%, with most of the gain coming from dreaming.",
+  "points": [
+   "Consolidation adds a reserved low-rank expert, distills knowledge into it, and freezes the existing slow-memory weights to avoid catastrophic forgetting.",
+   "Dreaming generates self-written examples, scores them by gradient size, keeps high-scoring and a few random ones, and rewards those that improve a task score.",
+   "On the new-facts test, the full method reached about 49% versus about 47% for the earlier SEAL method, and removing dreaming dropped it to about 36%.",
+   "Limitations include small models (1B to 8B), a proof-of-concept scope, unknown limits on reserved capacity, the need for a task to check against, and roughly four times the cost of normal fine-tuning."
+  ],
+  "opinion": "The creator calls the approach a very interesting idea but says it is a proof of concept whose results on larger models and longer sleep cycles remain unshown.",
+  "tags": []
  }
 ]

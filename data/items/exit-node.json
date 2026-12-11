@@ -26,5 +26,40 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-tz--1ujOhGI",
+  "kind": "video",
+  "title": "Are You an AI Pioneer or a Useful Idiot?",
+  "url": "https://www.youtube.com/watch?v=tz--1ujOhGI",
+  "published": "2026-12-10T14:30:04.000Z",
+  "source": "transcript",
+  "summary": "A principal software engineer reflects on whether his heavy AI use is genuine innovation or laziness, and argues that output volume is a poor measure of success when LLMs can generate huge code changes. He says quality, careful investigation, and improving processes matter more, and he admits to personal doubts about his worth and direction.",
+  "points": [
+   "LLMs are additive machines: they readily add code but struggle to remove it, so raw change volume (for example, 100,000-line PRs) can bloat a codebase.",
+   "Companies still measure productivity with outdated metrics such as Jira tickets, and that doesn't capture AI-assisted work well.",
+   "Good results come from building a solid foundation, testing what does and doesn't work, and polishing each part before layering on more.",
+   "Some models feel opinionated and don't follow instructions well, so first impressions of a model can change after days of use."
+  ],
+  "opinion": "He believes the key question is whether you use AI to be lazy or to make a real difference, and that quality and deliberate process should be valued over quantity.",
+  "tags": []
+ },
+ {
+  "id": "yt-YVRjd5bpNHU",
+  "kind": "short",
+  "title": "Stop Borrowing Your AI Opinions From YouTubers",
+  "url": "https://www.youtube.com/shorts/YVRjd5bpNHU",
+  "published": "2026-12-10T09:00:35.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues people shouldn't adopt AI opinions from YouTubers because their own agentic engineering workflow differs from others', and those differences become clear the deeper you go into AI work.",
+  "points": [
+   "Workflows differ a lot between people doing agentic engineering and AI work.",
+   "Differences become apparent quickly the deeper you go into agentic work.",
+   "Viewers should not outsource their AI opinions to YouTubers."
+  ],
+  "opinion": "People should form their own AI opinions based on their own workflow rather than relying on YouTubers' opinions.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

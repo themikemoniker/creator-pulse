@@ -15,5 +15,23 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-4jhKTubc8pc",
+  "kind": "short",
+  "title": "This App Will Clone Your Voice #voiceclone #voicebox #aivoice",
+  "url": "https://www.youtube.com/shorts/4jhKTubc8pc",
+  "published": "2026-07-10T09:30:29.000Z",
+  "source": "transcript",
+  "summary": "The creator demos Voicebox, a free desktop app for cloning your voice locally. He records a 30-second sample, generates speech with the Qwen TTS 1.7B model, and says the output sounds good.",
+  "points": [
+   "The app is free and downloads from voicebox.sh.",
+   "A 30-second recording is needed to create a voice profile.",
+   "Generating the audio took about 10 minutes on a MacBook M2 Pro with 32 GB of memory."
+  ],
+  "opinion": "He finds the cloned voice output impressive and calls it pretty insane.",
+  "tags": [
+   "m1-max"
+  ]
  }
 ]

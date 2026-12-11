@@ -31,5 +31,22 @@
   ],
   "opinion": "The definition of a machine learning engineer has shifted to also mean an agentic AI engineer.",
   "tags": []
+ },
+ {
+  "id": "yt-K4dJZoO3Fr0",
+  "kind": "video",
+  "title": "Use Your Desktop GPU From Your Laptop in PyTorch",
+  "url": "https://www.youtube.com/watch?v=K4dJZoO3Fr0",
+  "published": "2026-12-09T19:03:13.000Z",
+  "source": "transcript",
+  "summary": "The video shows how to use a desktop NVIDIA GPU from a laptop for PyTorch work using the RGPU Python package. The desktop runs an RGPU server bound to all addresses, and the laptop runs its training script with a remote RGPU device while the code otherwise stays ordinary PyTorch. Connecting over a Tailscale IP lets the laptop use the GPU from other networks, and the speed gap versus local CPU training is clear.",
+  "points": [
+   "Start the server on the GPU desktop with `uv run --with numpy --with torch==2.15.x --with rgpu rgpu-server`, bound to 0.0.0.0 so it is reachable over LAN or Tailscale.",
+   "On the laptop, run `rgpu run --server <IP>` with the desktop's local or Tailscale IP (default port 9720), then run the script; the only code change is setting the device to RGPU.",
+   "Match the PyTorch version on both machines, and use `nvidia-smi` on the desktop to confirm VRAM is allocated when a session connects.",
+   "Tailscale lets the same setup work outside the home network, while without it the setup only works on the local network."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

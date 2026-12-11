@@ -18,5 +18,24 @@
    "m1-max",
    "gpu-16gb"
   ]
+ },
+ {
+  "id": "yt-CEkJbp6ujXU",
+  "kind": "video",
+  "title": "The Local AI GPU Bubble MIGHT Be Popping",
+  "url": "https://www.youtube.com/watch?v=CEkJbp6ujXU",
+  "published": "2026-11-14T05:43:14.000Z",
+  "source": "transcript",
+  "summary": "The host reports on price changes in his tracked local-AI GPU chart. High-end cards like the RTX Pro 6000 Max-Q, 5090, and 4090 dropped, while the 3090, CMP 170HX, and AMD discrete cards rose, and all-in-one units like the 395 and DGX systems fell. He suggests the market may be near its top.",
+  "points": [
+   "Pro 6000 Max-Q fell $615, the 5090 fell $500, and the 4090 fell $300.",
+   "The 3090 rose $90 and the CMP 170HX more than doubled.",
+   "The AMD discrete GPU line rose, while the Strix Halo-class 395 unit fell $400.",
+   "Prices may be nearing a peak, though the market is uncertain."
+  ],
+  "opinion": "",
+  "tags": [
+   "gpu-16gb"
+  ]
  }
 ]

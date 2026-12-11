@@ -1,0 +1,47 @@
+{
+ "overview": "Dietcode's recent work is educational explainer content about how modern AI models work, with no direct commentary on AI policy or the broader industry. The three items cover the attention mechanism from the 2017 Transformer paper and tokenization bias. The creator treats understanding of these internals as useful background for people who use LLMs.",
+ "opinions": [
+  {
+   "text": "The 2017 \"Attention Is All You Need\" paper was a turning point, and attention is the core way LLMs learn to interpret a sentence's context.",
+   "ids": [
+    "yt-sKZ2dFLcuWE",
+    "yt-iVo-6Zs7DA0"
+   ]
+  },
+  {
+   "text": "Ambiguous pronouns such as \"his\" show why a model needs to learn which words influence which, and the creator uses them as the teaching example.",
+   "ids": [
+    "yt-sKZ2dFLcuWE",
+    "yt-iVo-6Zs7DA0"
+   ]
+  },
+  {
+   "text": "Tokenization is not neutral: the same meaning can cost more tokens in some languages, such as Hindi, which raises cost and latency.",
+   "ids": [
+    "yt-5-bbdFnr4bM"
+   ]
+  },
+  {
+   "text": "Tokenizer unevenness can disadvantage languages that are underrepresented in training data, so AI can be biased before it reads a prompt.",
+   "ids": [
+    "yt-5-bbdFnr4bM"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Walks through query, key, and value matrices with a worked matrix example, which is a beginner-friendly route into how attention scores are computed.",
+   "id": "yt-sKZ2dFLcuWE"
+  },
+  {
+   "text": "Presents attention as a grid of scores showing how strongly each word relates to the others, a clear mental model for how context gets resolved.",
+   "id": "yt-iVo-6Zs7DA0"
+  },
+  {
+   "text": "Explains that tokenizers split languages unevenly, so the same meaning can cost more tokens in some languages, raising cost and latency.",
+   "id": "yt-5-bbdFnr4bM"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T06:37:38.741Z"
+}

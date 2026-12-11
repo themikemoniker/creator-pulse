@@ -36,5 +36,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-QvQciQvf9Zo",
+  "kind": "video",
+  "title": "Claude Just Released the New Rules of How to Prompt it",
+  "url": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
+  "published": "2026-12-09T17:03:00.000Z",
+  "source": "transcript",
+  "summary": "The creator walks through an Anthropic blog post on harness anti-patterns that limit Claude's performance and waste tokens. The post argues that as models improve, heavy instructions, intermediate verification, fixed sub-agent teams, and all-caps emphasis can over-constrain Claude, and it includes free audit prompts for cleaning up a setup.",
+  "points": [
+   "Over-constraining instructions can hurt newer models. Remove outdated rules, keep the ones that still matter, and re-test your skills when a new model arrives.",
+   "Drop verification at every intermediate step and keep one specific final check. Vague instructions like 'double check' cost extra, with the verification-ritual setup about 23% more expensive in their test.",
+   "Give Claude the goal, the reason behind it, and clear completion criteria instead of step-by-step prescriptions. Let it decide when to use sub-agents, since a single agent using skills outperformed a predefined specialist team.",
+   "Token and time budgets shape how Claude plans and can cause it to stop early. Try raising effort before adding more instructions when output looks shallow."
+  ],
+  "opinion": "The creator thinks Claude is more capable than people assume, so old prompt rituals waste money, and users should keep their own taste and quality standards on top.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

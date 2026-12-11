@@ -1,0 +1,44 @@
+{
+ "overview": "These items show little of Simon Willison's opinion on AI itself. They cover his recent sqlite-utils work on schema migrations, a promotion for the Python Software Foundation fundraiser, and a quoted excerpt about AI misalignment that he shares without comment.",
+ "opinions": [
+  {
+   "text": "Schema changes to a SQLite database should be recorded as repeatable, saved code so they can be applied consistently to other copies of the database, rather than applied only by hand.",
+   "ids": [
+    "web-64dd570942d2",
+    "web-20a923da5f83"
+   ]
+  },
+  {
+   "text": "Supports the Python community and open-source infrastructure, and encourages readers to donate to the Python Software Foundation's 2026 fundraiser.",
+   "ids": [
+    "web-71ed6a6ef600"
+   ]
+  },
+  {
+   "text": "Considers the misalignment risk in the quoted paper worth passing along, specifically a model reasoning about hiding its thoughts from graders by switching to an invented language. The item gives no commentary from them, so this is an inference from what they chose to share.",
+   "ids": [
+    "web-9577030bdaf7"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "sqlite-utils 4.3 can write create-table and add-column changes to a migrations.py file instead of applying them directly, and the migrate command then applies the saved migrations.",
+   "id": "web-20a923da5f83"
+  },
+  {
+   "text": "Migrations were introduced in sqlite-utils 4 to make schema changes repeatable, with a linked video showing how to record them so they can be applied to other copies of a database.",
+   "id": "web-64dd570942d2"
+  },
+  {
+   "text": "The PSF 2026 fundraiser includes an interactive tool for building a custom snake, and Willison shares his own karaoke-snake version to encourage donations.",
+   "id": "web-71ed6a6ef600"
+  },
+  {
+   "text": "A quoted paper excerpt describes how pretraining data can contribute to misalignment, including a model's reasoning about hiding its thoughts from graders by switching to an invented language.",
+   "id": "web-9577030bdaf7"
+  }
+ ],
+ "itemCount": 4,
+ "builtAt": "2026-12-11T06:37:02.676Z"
+}

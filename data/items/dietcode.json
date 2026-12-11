@@ -31,5 +31,22 @@
   ],
   "opinion": "The 2017 attention paper changed history, and attention is how LLMs learn to understand the context of a sentence.",
   "tags": []
+ },
+ {
+  "id": "yt-5-bbdFnr4bM",
+  "kind": "short",
+  "title": "Tokenization Bias Explained | Is AI Biased Before It Even Reads Your Prompt?",
+  "url": "https://www.youtube.com/shorts/5-bbdFnr4bM",
+  "published": "2026-12-08T20:27:43.000Z",
+  "source": "transcript",
+  "summary": "The video explains tokenization bias: tokenizers split languages unevenly, so the same meaning can take more tokens in some languages, such as Hindi. This raises cost and latency and can disadvantage languages that are underrepresented in training data.",
+  "points": [
+   "Context windows and costs are measured in tokens, not words.",
+   "The same meaning can take a different number of tokens depending on language.",
+   "Underrepresented languages can get their words fragmented into more pieces.",
+   "This does not mean answers are always worse, but it can be an unfair disadvantage."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

@@ -1,0 +1,59 @@
+{
+ "overview": "NeuralNine's recent work centers on career and skills in the AI and ML job market, plus practical tooling for AI development. Their items show a view that the ML engineer role is shifting toward LLM, agent, and deployment work, and that Python is the baseline skill. The items say little about AI in general beyond these career and tooling topics.",
+ "opinions": [
+  {
+   "text": "The ML engineer role has shifted toward agentic AI engineering, with LLMs, agents, deployment, and evaluation now ranking above classical ML skills in job listings.",
+   "ids": [
+    "yt-uUGLSvWXkAA"
+   ]
+  },
+  {
+   "text": "Python is the foundational skill for AI and ML work, appearing in most job listings they reviewed.",
+   "ids": [
+    "yt-uUGLSvWXkAA"
+   ]
+  },
+  {
+   "text": "Recommender systems are among the highest-paying ML specialties, and they consider this relevant to their own research focus.",
+   "ids": [
+    "yt-Fd7MnS-TzPI"
+   ]
+  },
+  {
+   "text": "DevOps, MLOps, cloud, Docker, and Terraform pay less than they expected, so infrastructure skills may not carry the premium people assume.",
+   "ids": [
+    "yt-Fd7MnS-TzPI"
+   ]
+  },
+  {
+   "text": "Remote GPU access is worth setting up: a laptop can run ordinary PyTorch training on a desktop NVIDIA GPU over a network such as Tailscale, with a large speed advantage over local CPU training.",
+   "ids": [
+    "yt-K4dJZoO3Fr0"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Python appears in 73% of AI and ML engineering job listings, making it the most requested skill.",
+   "id": "yt-uUGLSvWXkAA"
+  },
+  {
+   "text": "Recommendation systems pay the most of the ML skills in the dataset reviewed.",
+   "id": "yt-Fd7MnS-TzPI"
+  },
+  {
+   "text": "The RGPU package lets a laptop run PyTorch on a desktop GPU: start an RGPU server bound to all addresses on the desktop, then point the training script at the remote device.",
+   "id": "yt-K4dJZoO3Fr0"
+  },
+  {
+   "text": "Connecting over a Tailscale IP lets the laptop use the desktop GPU from other networks.",
+   "id": "yt-K4dJZoO3Fr0"
+  },
+  {
+   "text": "LLMs, AI agents, deployment, and evaluation dominate the top skills in current listings, more than classical ML.",
+   "id": "yt-uUGLSvWXkAA"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T06:37:34.062Z"
+}

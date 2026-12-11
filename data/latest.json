@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T06:29:56.666Z",
+ "generatedAt": "2026-12-11T06:37:47.125Z",
  "windowHours": 48,
  "items": [
   {
@@ -132,6 +132,16 @@
    "tags": []
   },
   {
+   "id": "yt-ysOB0AcDkWQ",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "AI is binary. Get replaced or do the replacing #shorts",
+   "url": "https://www.youtube.com/shorts/ysOB0AcDkWQ",
+   "published": "2026-12-10T17:37:13.000Z",
+   "summary": "A short promo says AI is a binary choice: you either get replaced by AI or you do the replacing and profit. It claims industry money is flowing into AI and that few people understand the urgency.",
+   "tags": []
+  },
+  {
    "id": "yt-2cVnzx6ztJo",
    "creator": "Theo (t3.gg)",
    "kind": "video",
@@ -144,6 +154,16 @@
    ]
   },
   {
+   "id": "yt-7IGQlhmLZKI",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "She talks to AI more than me #shorts",
+   "url": "https://www.youtube.com/shorts/7IGQlhmLZKI",
+   "published": "2026-12-10T17:06:41.000Z",
+   "summary": "A short comedic clip where people banter about someone talking to AI more than their partner, with a car that isn't moving as the joke. It contains no substantive discussion of AI.",
+   "tags": []
+  },
+  {
    "id": "yt-L_qBgNj7Aso",
    "creator": "Christian Johnston",
    "kind": "short",
@@ -154,6 +174,16 @@
    "tags": []
   },
   {
+   "id": "yt-6zrkJr0UfD4",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "You are already a programmer",
+   "url": "https://www.youtube.com/shorts/6zrkJr0UfD4",
+   "published": "2026-12-10T15:06:24.000Z",
+   "summary": "The speaker argues that writing prompts and building AI workflows (folders, markdown instruction files) is already programming, just at a higher level of abstraction. He concludes that people should learn software fundamentals rather than AI-specific skills.",
+   "tags": []
+  },
+  {
    "id": "yt-8iSxloz08gQ",
    "creator": "exit node",
    "kind": "short",
@@ -161,6 +191,16 @@
    "url": "https://www.youtube.com/shorts/8iSxloz08gQ",
    "published": "2026-12-10T15:00:21.000Z",
    "summary": "The speaker says an entry-level graduate software engineering role received about 3,000 applications a day. They argue that a large applicant count reflects volume, not candidate quality.",
+   "tags": []
+  },
+  {
+   "id": "yt-tz--1ujOhGI",
+   "creator": "exit node",
+   "kind": "video",
+   "title": "Are You an AI Pioneer or a Useful Idiot?",
+   "url": "https://www.youtube.com/watch?v=tz--1ujOhGI",
+   "published": "2026-12-10T14:30:04.000Z",
+   "summary": "A principal software engineer reflects on whether his heavy AI use is genuine innovation or laziness, and argues that output volume is a poor measure of success when LLMs can generate huge code changes. He says quality, careful investigation, and improving processes matter more, and he admits to personal doubts about his worth and direction.",
    "tags": []
   },
   {
@@ -184,6 +224,28 @@
    "tags": []
   },
   {
+   "id": "yt-YVRjd5bpNHU",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Stop Borrowing Your AI Opinions From YouTubers",
+   "url": "https://www.youtube.com/shorts/YVRjd5bpNHU",
+   "published": "2026-12-10T09:00:35.000Z",
+   "summary": "The speaker argues people shouldn't adopt AI opinions from YouTubers because their own agentic engineering workflow differs from others', and those differences become clear the deeper you go into AI work.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "web-9577030bdaf7",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "Quoting Claude Model 4",
+   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "published": "2026-12-10T07:35:15.000Z",
+   "summary": "This is a quoted excerpt from a paper on how pretraining data can contribute to misalignment. The excerpt shows a model's reasoning about hiding its thoughts from graders by switching to an invented language, and the rest is garbled.",
+   "tags": []
+  },
+  {
    "id": "yt-9aeOhs3EvxM",
    "creator": "George Wang (snackoverflowgeorge)",
    "kind": "short",
@@ -192,6 +254,28 @@
    "published": "2026-12-10T06:46:10.000Z",
    "summary": "The speaker promotes Resolve AI, a production incident SRE agent that helps investigate pages by tracing errors back to specific code changes. It can first run alongside an engineer and later handle routine alerts, escalating only when it cannot find the root cause. A three-month trial offer is mentioned.",
    "tags": []
+  },
+  {
+   "id": "web-71ed6a6ef600",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "PSF Fundraiser campaign for 2026",
+   "url": "https://simonwillison.net/2026/Dec/10/donate/",
+   "published": "2026-12-10T01:39:20.000Z",
+   "summary": "Simon Willison's blog post promotes the Python Software Foundation's 2026 fundraiser, which includes an interactive tool for making a custom snake. He shares his own karaoke-snake version and encourages donations.",
+   "tags": []
+  },
+  {
+   "id": "yt-KLRIjQHptxo",
+   "creator": "Jake Van Clief",
+   "kind": "video",
+   "title": "Stop Building AI Agents. One Folder Helped Me Make $753,000 in 3 Months",
+   "url": "https://www.youtube.com/watch?v=KLRIjQHptxo",
+   "published": "2026-12-10T00:33:15.000Z",
+   "summary": "The creator argues that a well-organized folder of markdown files and documents, read by any AI model, can replace many agent workflows, custom tools, and LMS-style software. He demos a brand-asset folder for a client's company and a coaching-student folder, with a root agents.md that maps the folder and points the model to the right files. He also says a shared folder on Google Drive or his own platform lets a team point their own AI models at the same work.",
+   "tags": [
+    "harnesses"
+   ]
   },
   {
    "id": "yt--CpzxgwgSQg",
@@ -226,6 +310,26 @@
    "tags": []
   },
   {
+   "id": "yt-9KSv5gfvul8",
+   "creator": "Christian Johnston",
+   "kind": "short",
+   "title": "Set Up a $6,500 AI Receptionist in 20 Minutes With Claude",
+   "url": "https://www.youtube.com/shorts/9KSv5gfvul8",
+   "published": "2026-12-09T20:02:22.000Z",
+   "summary": "A promo video claims you can set up an AI receptionist in about 20 minutes using Claude plus a skill. The skill connects a Bland voice agent to your calendar so it can answer availability questions live or transfer the call to a human.",
+   "tags": []
+  },
+  {
+   "id": "yt-K4dJZoO3Fr0",
+   "creator": "NeuralNine",
+   "kind": "video",
+   "title": "Use Your Desktop GPU From Your Laptop in PyTorch",
+   "url": "https://www.youtube.com/watch?v=K4dJZoO3Fr0",
+   "published": "2026-12-09T19:03:13.000Z",
+   "summary": "The video shows how to use a desktop NVIDIA GPU from a laptop for PyTorch work using the RGPU Python package. The desktop runs an RGPU server bound to all addresses, and the laptop runs its training script with a remote RGPU device while the code otherwise stays ordinary PyTorch. Connecting over a Tailscale IP lets the laptop use the GPU from other networks, and the speed gap versus local CPU training is clear.",
+   "tags": []
+  },
+  {
    "id": "yt-sKZ2dFLcuWE",
    "creator": "Dietcode",
    "kind": "video",
@@ -253,6 +357,28 @@
    "url": "https://www.youtube.com/shorts/epWzsTTrEBQ",
    "published": "2026-12-09T17:29:42.000Z",
    "summary": "The speaker summarizes guidance from Anthropic that tested common prompt habits and found some make Claude more costly without improving results. They list four changes: verify once at the end, raise effort before adding instructions, give goals instead of scripts, and set time or token limits.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-Qqno5cN_sAY",
+   "creator": "Christian Johnston",
+   "kind": "short",
+   "title": "Anthropic's Free Course That Makes You Better at AI Than 95% of People",
+   "url": "https://www.youtube.com/shorts/Qqno5cN_sAY",
+   "published": "2026-12-09T17:04:02.000Z",
+   "summary": "The speaker promotes a free Anthropic course site where Claude interviews you to assess your AI skill level and then recommends courses in an order. They say they have taken every course on the site and offer a top-10 list to commenters who type \"academy.\"",
+   "tags": []
+  },
+  {
+   "id": "yt-QvQciQvf9Zo",
+   "creator": "Nate Herk",
+   "kind": "video",
+   "title": "Claude Just Released the New Rules of How to Prompt it",
+   "url": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
+   "published": "2026-12-09T17:03:00.000Z",
+   "summary": "The creator walks through an Anthropic blog post on harness anti-patterns that limit Claude's performance and waste tokens. The post argues that as models improve, heavy instructions, intermediate verification, fixed sub-agent teams, and all-caps emphasis can over-constrain Claude, and it includes free audit prompts for cleaning up a setup.",
    "tags": [
     "harnesses"
    ]

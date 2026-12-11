@@ -31,5 +31,24 @@
   ],
   "opinion": "The creator says an AI agent acting as their CFO, handling expenses and retirement contributions, is a life changer, and that they are addicted to the sponsor's product Grokbot.",
   "tags": []
+ },
+ {
+  "id": "yt-ctyItRhqijc",
+  "kind": "short",
+  "title": "How I Built 15 Apps in 5 Years #ai",
+  "url": "https://www.youtube.com/shorts/ctyItRhqijc",
+  "published": "2026-12-04T20:06:35.000Z",
+  "source": "transcript",
+  "summary": "The creator says an engineer's job is shifting from writing every line to building the system, or factory, that lets AI agents write code safely. He promotes Warp Factory, which defines software factories as version-controlled code and works with Claude Code, Codex, or Warp's own harness.",
+  "points": [
+   "Factories are defined as code and can be edited by the agents themselves.",
+   "Agent roles, models, and deployment are set up in a config file.",
+   "Built-in metrics and replays of old sessions let you benchmark models head-to-head.",
+   "Works with any harness you choose."
+  ],
+  "opinion": "The software engineer's job is shifting from reading and writing every line of code to building the system that lets AI write code safely.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

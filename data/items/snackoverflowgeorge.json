@@ -32,5 +32,24 @@
   ],
   "opinion": "Atomic Vault has worked incredibly well as a way to control AI access to API keys.",
   "tags": []
+ },
+ {
+  "id": "yt-wtee1ifKDbA",
+  "kind": "short",
+  "title": "A lot of these AI coding skills will be obsolete",
+  "url": "https://www.youtube.com/shorts/wtee1ifKDbA",
+  "published": "2026-12-08T18:21:02.000Z",
+  "source": "transcript",
+  "summary": "The speaker compares three coding-agent skill repos: Addy Osmani's linear zero-to-one index, Lauren Tanner's top-down P-Stack that hardens the codebase, and Matt Pocock's product-direction skills. He argues many of these skills will become obsolete as models improve because they over-instruct agents, which violates the bitter lesson. He built his own agent, George, with a ranking of rules likely to be removed.",
+  "points": [
+   "Osmani's skills use a master index that guides you from idea to implementation.",
+   "P-Stack relies on CI/CD and lint rules in the codebase, which suits brownfield projects.",
+   "Pocock's skills focus on product direction, PRDs, and edge cases.",
+   "Set the rules of the game for the agent without over-instructing it."
+  ],
+  "opinion": "As models improve, many current coding-agent skills will become obsolete because they over-instruct the agent and violate the bitter lesson.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

@@ -1,0 +1,35 @@
+{
+ "overview": "The items from Prompt Engineering cover recent Google AI releases and research rather than broad personal reflection on AI. The creator is mostly reporting on what Google has shipped (Gemini agents, Nano Banana 3) and what a research paper claims. Their one explicit stance is measured skepticism about a memory-consolidation method that is still a proof of concept.",
+ "opinions": [
+  {
+   "text": "Skeptical about research claims that have only been shown at small scale. On the 'sleep' memory paper, they call the idea very interesting but say it remains a proof of concept, with no results shown for larger models or longer sleep cycles.",
+   "ids": [
+    "yt-X7_rbPb0Zpg"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "A Google paper proposes a 'sleep' phase for language models: consolidation copies new knowledge into reserved sparse expert capacity, and dreaming has the model generate its own practice examples and keep those that improve performance.",
+   "id": "yt-X7_rbPb0Zpg"
+  },
+  {
+   "text": "On the new-facts test, accuracy reportedly rose from about 32% to about 49%, with most of the gain attributed to the dreaming stage.",
+   "id": "yt-X7_rbPb0Zpg"
+  },
+  {
+   "text": "Gemini Agent is expanding to businesses of all sizes. Personal minis work only for one user with the files they share, while team minis get their own email address and require approval before sensitive actions.",
+   "id": "yt-E8QSQ_rITKY"
+  },
+  {
+   "text": "Minis are still in preview, and the transcript's model names are garbled, so specific model details should be checked against official sources.",
+   "id": "yt-E8QSQ_rITKY"
+  },
+  {
+   "text": "Nano Banana 3 is described as an image model that can break a flat picture into editable layers, and it supports mask-based edits, spatial reasoning, text that follows surfaces, and exact brand colors.",
+   "id": "yt-R8wQNWGAOM0"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T06:37:24.978Z"
+}

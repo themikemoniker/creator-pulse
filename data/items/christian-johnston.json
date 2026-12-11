@@ -34,5 +34,37 @@
   ],
   "opinion": "Because chatbots are prediction machines, they become dangerous when used incorrectly for personal or medical decisions.",
   "tags": []
+ },
+ {
+  "id": "yt-9KSv5gfvul8",
+  "kind": "short",
+  "title": "Set Up a $6,500 AI Receptionist in 20 Minutes With Claude",
+  "url": "https://www.youtube.com/shorts/9KSv5gfvul8",
+  "published": "2026-12-09T20:02:22.000Z",
+  "source": "transcript",
+  "summary": "A promo video claims you can set up an AI receptionist in about 20 minutes using Claude plus a skill. The skill connects a Bland voice agent to your calendar so it can answer availability questions live or transfer the call to a human.",
+  "points": [
+   "Bland supplies the phone number and voice but does not know your calendar.",
+   "A Claude skill sets up the call so the agent can pull your real availability in real time.",
+   "The setup is pitched as replacing the $6,500 service that agencies charge."
+  ],
+  "opinion": "The creator implies an AI agent set up this way can replace a human receptionist.",
+  "tags": []
+ },
+ {
+  "id": "yt-Qqno5cN_sAY",
+  "kind": "short",
+  "title": "Anthropic's Free Course That Makes You Better at AI Than 95% of People",
+  "url": "https://www.youtube.com/shorts/Qqno5cN_sAY",
+  "published": "2026-12-09T17:04:02.000Z",
+  "source": "transcript",
+  "summary": "The speaker promotes a free Anthropic course site where Claude interviews you to assess your AI skill level and then recommends courses in an order. They say they have taken every course on the site and offer a top-10 list to commenters who type \"academy.\"",
+  "points": [
+   "Anthropic's free course site has an option where Claude interviews you about your skill level.",
+   "Claude then suggests which courses to take and in what order.",
+   "The speaker claims they completed every course on the site."
+  ],
+  "opinion": "The speaker considers Anthropic's free courses highly valuable for becoming better at using AI.",
+  "tags": []
  }
 ]

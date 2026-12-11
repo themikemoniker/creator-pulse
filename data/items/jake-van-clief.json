@@ -34,5 +34,41 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-6zrkJr0UfD4",
+  "kind": "short",
+  "title": "You are already a programmer",
+  "url": "https://www.youtube.com/shorts/6zrkJr0UfD4",
+  "published": "2026-12-10T15:06:24.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that writing prompts and building AI workflows (folders, markdown instruction files) is already programming, just at a higher level of abstraction. He concludes that people should learn software fundamentals rather than AI-specific skills.",
+  "points": [
+   "A prompt runs like a program, and folder structures and markdown files encode decisions and commands.",
+   "Deciding how, when, and where things run is programming.",
+   "English is becoming a way to write software, so the abstraction is rising rather than programming disappearing.",
+   "Software fundamentals apply to business and to what you build with AI."
+  ],
+  "opinion": "You don't need to learn AI-specific stuff; learning software fundamentals is what matters because AI is raising the abstraction level of programming.",
+  "tags": []
+ },
+ {
+  "id": "yt-KLRIjQHptxo",
+  "kind": "video",
+  "title": "Stop Building AI Agents. One Folder Helped Me Make $753,000 in 3 Months",
+  "url": "https://www.youtube.com/watch?v=KLRIjQHptxo",
+  "published": "2026-12-10T00:33:15.000Z",
+  "source": "transcript",
+  "summary": "The creator argues that a well-organized folder of markdown files and documents, read by any AI model, can replace many agent workflows, custom tools, and LMS-style software. He demos a brand-asset folder for a client's company and a coaching-student folder, with a root agents.md that maps the folder and points the model to the right files. He also says a shared folder on Google Drive or his own platform lets a team point their own AI models at the same work.",
+  "points": [
+   "The root agents.md (or claude.md) acts as a map of the folder, and the harness injects it into the prompt so the model knows where to look for each kind of question.",
+   "Instead of pre-loading prompts into agents, the model navigates the folder and reads only the files relevant to each question, so context is assembled at question time.",
+   "A shared folder synced through Google Drive or OneDrive, or uploaded to his platform, lets teammates use their own AI tools on the same shared context.",
+   "He claims a single coaching cohort earned $753,000 in three months with a small team, though this is his own unverified claim."
+  ],
+  "opinion": "He believes agents are mostly a waste of time for most people, and that organizing work into files and folders the model can navigate is usually the better approach.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

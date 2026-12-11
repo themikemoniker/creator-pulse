@@ -17,5 +17,22 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-JoqqJkYt--E",
+  "kind": "short",
+  "title": "Mario Zechner: STOP Running Away From Understanding",
+  "url": "https://www.youtube.com/shorts/JoqqJkYt--E",
+  "published": "2026-11-18T13:01:58.000Z",
+  "source": "transcript",
+  "summary": "Mario Zechner argues that the industry is running away from understanding code by relying on agents. He questions what value engineers have if they no longer understand their systems, and he says teams in incidents are just prompting their agents.",
+  "points": [
+   "If no one needs to understand the system, the value of the engineers is unclear.",
+   "Removing humans from the loop has no obvious benefit.",
+   "Something will always go wrong and someone will have to understand it.",
+   "Peers already prompt their agent during incident meetings instead of understanding the problem."
+  ],
+  "opinion": "Running away from understanding is a mistake, and it is scary that teams in incidents just prompt their agents.",
+  "tags": []
  }
 ]

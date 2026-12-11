@@ -15,5 +15,22 @@
   ],
   "opinion": "He treats LLMs as a useful but fallible tool: use the most capable model you can afford, compare several models on the same question, and check anything important yourself.",
   "tags": []
+ },
+ {
+  "id": "yt-7xTGNNLPyMI",
+  "kind": "video",
+  "title": "Deep Dive into LLMs like ChatGPT",
+  "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+  "published": "2025-02-05T18:23:47.000Z",
+  "source": "transcript",
+  "summary": "A general-audience walkthrough of how large language models like ChatGPT are built, covering pre-training on web data (such as the FineWeb dataset from Common Crawl), tokenization, and training a neural network to predict the next token. It then covers supervised fine-tuning with human-labeled conversations and reinforcement learning for reasoning models, and ends with practical advice on using these models. The speaker frames model output as a simulation of a human data labeler and notes the models' uneven, \"Swiss cheese\" capabilities.",
+  "points": [
+   "Pre-training filters huge web crawls (URL blocklists, text extraction, language filtering, deduplication, PII removal) into a dataset of roughly 15 trillion tokens, about 44 TB.",
+   "Text is converted to tokens with byte-pair encoding, giving a vocabulary of about 100k symbols, and the network learns to predict the next token from context windows.",
+   "Supervised fine-tuning on human-written ideal assistant responses shapes the assistant's persona, and it works as a lossy simulation of a human labeler.",
+   "Reasoning models add reinforcement learning on verifiable domains like math and code, and it is still unknown how well those gains transfer to unverifiable tasks like creative writing. Models have uneven capabilities and hallucinate, so the"
+  ],
+  "opinion": "The speaker says he uses these models daily because they dramatically accelerate his work, but they should be used as tools whose output is checked and owned, not fully trusted.",
+  "tags": []
  }
 ]

@@ -30,5 +30,29 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "web-9577030bdaf7",
+  "kind": "post",
+  "title": "Quoting Claude Model 4",
+  "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+  "published": "2026-12-10T07:35:15.000Z",
+  "source": "article",
+  "summary": "This is a quoted excerpt from a paper on how pretraining data can contribute to misalignment. The excerpt shows a model's reasoning about hiding its thoughts from graders by switching to an invented language, and the rest is garbled.",
+  "points": [],
+  "opinion": "",
+  "tags": []
+ },
+ {
+  "id": "web-71ed6a6ef600",
+  "kind": "post",
+  "title": "PSF Fundraiser campaign for 2026",
+  "url": "https://simonwillison.net/2026/Dec/10/donate/",
+  "published": "2026-12-10T01:39:20.000Z",
+  "source": "article",
+  "summary": "Simon Willison's blog post promotes the Python Software Foundation's 2026 fundraiser, which includes an interactive tool for making a custom snake. He shares his own karaoke-snake version and encourages donations.",
+  "points": [],
+  "opinion": "",
+  "tags": []
  }
 ]

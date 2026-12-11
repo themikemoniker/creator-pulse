@@ -32,5 +32,24 @@
   ],
   "opinion": "The bigger idea is that the OCR-style compression trick works for more than reading text, and it could extend to other structured code output such as robot mapping.",
   "tags": []
+ },
+ {
+  "id": "yt-ggIiousIwMo",
+  "kind": "video",
+  "title": "The Latency Budget - 3 Agent Patterns",
+  "url": "https://www.youtube.com/watch?v=ggIiousIwMo",
+  "published": "2026-12-04T14:00:38.000Z",
+  "source": "transcript",
+  "summary": "The video, sponsored by SambaNova, argues that an agent's usable speed is a latency budget that caps how much reasoning, tool-call steps, and sampled candidates it can afford. It demos three patterns on SambaNova Cloud: single-shot generation, a sequential agent loop, and a parallel planner-worker-merger fan-out. It also covers SambaNova's RDU data flow chip and an upcoming NeurIPS Sydney workshop.",
+  "points": [
+   "Reasoning, extra steps, and extra samples all cost tokens, so inference speed determines what an agent can afford within a user's wait time.",
+   "A sequential agent loop multiplies per-call latency by the number of steps, while parallel sub-agents on fast inference can finish a whole fan-out in minutes.",
+   "Keep custom agent tools few and specific, such as a dedicated run-tests tool rather than open shell access.",
+   "Plain code is often clearer than a big agent framework for high-speed, repeatable multi-agent setups; different models can be mixed per role on the same API."
+  ],
+  "opinion": "The creator believes the key question is how much work a model can get done within a time budget rather than how smart any single model is, and that fast inference matters a lot for custom agents.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

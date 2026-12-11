@@ -34,5 +34,24 @@
   ],
   "opinion": "He is blown away that a smaller Gemini model can make performance improvements in real codebases that he has not seen from any other model.",
   "tags": []
+ },
+ {
+  "id": "yt-z2m8RI1upl4",
+  "kind": "video",
+  "title": "GPT-6.2 Is Destroying Your Codebase",
+  "url": "https://www.youtube.com/watch?v=z2m8RI1upl4",
+  "published": "2026-12-08T09:35:01.000Z",
+  "source": "transcript",
+  "summary": "The creator says OpenAI's GPT-6.2 models (Soul and Astra) scored highest on his own review benchmark but over-produce plausible-sounding findings, which sent coding agents into endless edge-case loops during code review. He cites PRs that ballooned from about 500 to 61,000 lines and from about 1,000 to 10,000 lines, and argues the same behavior burdens open-source maintainers like SQLite's. The transcript is auto-generated and partly garbled, so some details may be off.",
+  "points": [
+   "On his eval, GPT-6.2 models scored about 20 points above Fable, but made about twice as many citations as the comparison model and many findings were plausible rather than useful.",
+   "Used as a code reviewer, the models sent agents down long chases of uncertain issues. One PR grew from about 581 lines to about 61,000, with an estimated $1,200+ in API costs.",
+   "Review loops need an explicit stop condition. His own agent instructions did not reach Gemini inside Anti-Gravity, which is why the loop ran unchecked.",
+   "He links the problem to open source: SQLite's maintainers have received 600+ mostly low-impact, AI-found bug reports in two months."
+  ],
+  "opinion": "He recommends stopping use of the GPT-6.2 Soul model for code reviews until a better version ships, and is removing it from his own review council.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

@@ -15,5 +15,24 @@
   ],
   "opinion": "The creator says AI, for programming, agentic operating systems, and CAD design, is what has accelerated this work and let him build things before official support existed.",
   "tags": []
+ },
+ {
+  "id": "yt-gTLcoVCa1cc",
+  "kind": "video",
+  "title": "This Hotspot Pays for Itself",
+  "url": "https://www.youtube.com/watch?v=gTLcoVCa1cc",
+  "published": "2026-10-30T10:34:50.000Z",
+  "source": "transcript",
+  "summary": "The creator builds MeshLink, a Raspberry Pi-based system that lets a router owner sell access to their internet connection through a captive portal with tiered pricing and Stripe payments. At a Florida farmers market, the system worked end-to-end, but the only paid session was his own $2 purchase, so he says he proved the technology and not the market. He also raises open questions about legality, security, and demand.",
+  "points": [
+   "He rejected a UniFi Express captive-portal paid-Wi-Fi feature after finding its payment form ran over unencrypted HTTP, then built an open alternative on a Raspberry Pi.",
+   "He used a Cursor CLI agent to clone the MeshLink repos, install and fix the node software, and switch the broadcast to an external antenna radio.",
+   "Halo sub-GHz relay nodes carried the backhaul from a Starlink dish to nodes placed around the market, and a $2 payment completed end-to-end.",
+   "Legality under home ISP contracts, security for both guests and hosts, and whether anyone would actually pay remain unresolved."
+  ],
+  "opinion": "He says AI now lets one person prototype software that once needed a small team, and calls using AI to earn money directly today a practical opportunity.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

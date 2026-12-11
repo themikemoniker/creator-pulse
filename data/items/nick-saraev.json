@@ -36,5 +36,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-YGg5bBlA5bE",
+  "kind": "video",
+  "title": "17 Cool Github Repos You MUST Use in 2027 (no pressure tho)",
+  "url": "https://www.youtube.com/watch?v=YGg5bBlA5bE",
+  "published": "2026-11-29T19:37:38.000Z",
+  "source": "transcript",
+  "summary": "A video rounds up 17 open-source GitHub projects that run or repurpose hardware and software in unusual ways. Examples include Mario 64 in VR on a headset, using a MacBook trackpad's haptics as a speaker, a Claude Code skill that builds family-history documentaries, a ceiling projector showing live flight data, a phone-plus-LiDAR room scanner, and an ad-free TV home screen. Others cover macOS on iPhone, an open-source Whoop-style health app, Face ID-style Mac unlock, and an iPad as a second monitor.",
+  "points": [
+   "A Claude Code skill turns a family tree into a researched, narrated historical documentary using archive sources.",
+   "A low-cost USB LiDAR board paired with a phone can scan a room into 3D for a fraction of professional scanner prices.",
+   "A MiniMax video model reportedly runs on about 8 GB of VRAM and 16 GB of RAM, making local AI video generation feasible on a gaming PC.",
+   "Several projects replace paid subscriptions or vendor lock-in, such as a Whoop-like health app with no fee and an ad-free Google, LG, and Samsung TV home screen."
+  ],
+  "opinion": "The presenter says the projects are cool and frames subscriptions and big-tech monetization as criminal or annoying, but does not give a clear view on AI itself beyond calling some tech impressive.",
+  "tags": [
+   "gpu-16gb"
+  ]
  }
 ]

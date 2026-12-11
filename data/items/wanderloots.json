@@ -17,5 +17,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-6oRKoHsyxnE",
+  "kind": "video",
+  "title": "How I Use Hermes On My Phone? 🧠 Mobile App First Look & Web Setup",
+  "url": "https://www.youtube.com/watch?v=6oRKoHsyxnE",
+  "published": "2026-12-05T14:07:38.000Z",
+  "source": "transcript",
+  "summary": "The creator shows how to reach a self-hosted Hermes agent from a browser and the new Hermes mobile app. The setup uses Hermes web access served through a Tailscale private network, with a username and password added on top. He then tests a research task that starts on desktop and continues in sync on his phone.",
+  "points": [
+   "Hermes version 23 or later serves the desktop workspace through the gateway, so the desktop app, web app, mobile app, and terminal all reach the same agent.",
+   "Tailscale puts all devices on a private tailnet, and Tailscale serve exposes the local web app port over HTTPS inside that network without using the public internet.",
+   "Enable the web app with a dashboard username and password, set the public URL, restart the gateway, and build the web app before signing in.",
+   "Anyone who signs in gets the agent's file access and command permissions, so the creator stresses the password layer and suggests sandboxing with Docker."
+  ],
+  "opinion": "Self-hosting one Hermes agent and reaching it from every device is more useful than cloud chat tools, and he says setting it up once lets him control all his agents from his phone indefinitely.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

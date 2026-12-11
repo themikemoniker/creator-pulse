@@ -15,5 +15,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "web-1287fbaba097",
+  "kind": "post",
+  "title": "Abolish Lock Poisoning",
+  "url": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
+  "published": "2026-11-25T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author argues that Rust's mutex poisoning, where a panic while holding a std::sync::Mutex makes later lock() calls return an error, does more harm than good and should be removed or made opt-in. They cite real-world cases where poisoning caused deadlocks, outages, and failed recovery, and where the standard library and ecosystem already ignore it.",
+  "points": [
+   "Poisoned locks make lock().unwrap() turn one panic into a permanent failure, and the process often stays up in a broken state.",
+   "The PoisonError holds the guard, so error conversions and if-let fallbacks can accidentally keep the lock held and deadlock.",
+   "Recovering with into_inner() leaves the poison flag set, and clear_poison only arrived in Rust 1.77, so recovery repeats costly work on every access.",
+   "The standard library's own I/O and internal locks ignore poisoning, and Tokio, Wasmtime, and rust-analyzer avoid it, while RefCell has the same broken-invariant risk without poisoning."
+  ],
+  "opinion": "Poisoning should be removed from the default Mutex, with an opt-in Poison<T> wrapper for the rare cases that need it, and making lock() panic instead would be the worst option.",
+  "tags": []
  }
 ]

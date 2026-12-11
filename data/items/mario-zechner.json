@@ -19,5 +19,24 @@
    "m1-max",
    "speech"
   ]
+ },
+ {
+  "id": "web-8c1d96edd592",
+  "kind": "post",
+  "title": "I've sold out",
+  "url": "https://mariozechner.at/posts/2026-04-08-ive-sold-out",
+  "published": "2026-04-08T00:00:00.000Z",
+  "source": "article",
+  "summary": "Mario Zechner announces he has joined Earendil, a company now owning the pi coding agent, which he says he is taking with him. He explains his history with open source, including the RoboVM sale and closure, and why he chose this path over running his own VC-funded startup, mainly to spend time with his young son. He outlines pi's governance and a three-tier licensing plan: MIT core, Fair Source add-ons, and proprietary enterprise features.",
+  "points": [
+   "pi stays MIT licensed forever, and external contributions work as before with no CLA or DCO.",
+   "The repo and npm package move to earendil-works and @earendil/pi, and pi.dev stays as the home, with an Earendil logo added.",
+   "Planned commercial features will be Fair Source with delayed open-sourcing, and enterprise and cloud features will be proprietary.",
+   "pi is trademarked by Earendil, and he says the GitHub fork button remains a fallback if the project goes off track."
+  ],
+  "opinion": "Agent-generated contributions are currently flooding projects with low-thought 'slop', so he does not yet trust contributors who sling agent output without care.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

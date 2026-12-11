@@ -31,5 +31,22 @@
   ],
   "opinion": "For someone who wants local AI inside the Windows machine they already use, the GR1X is the better choice, while the DGX Spark remains the pick for clustering multiple units.",
   "tags": []
+ },
+ {
+  "id": "yt-_2dOE4RiuWg",
+  "kind": "video",
+  "title": "Nvidia Says NO SWITCH NEEDED… I Tested It",
+  "url": "https://www.youtube.com/watch?v=_2dOE4RiuWg",
+  "published": "2026-12-02T19:05:22.000Z",
+  "source": "transcript",
+  "summary": "The creator tests whether four DGX Sparks can be cabled in a ring instead of through a network switch, and whether the extra hop costs performance. After a firmware and system update, the ring matched the switch on bandwidth and had slightly lower latency, but some inference images lost their fast all-reduce path on the ring. A community build written for the ring pushed DeepSeek well ahead of the switch results.",
+  "points": [
+   "Ring and switch bandwidth were nearly identical (about 23.5 vs 23.2 GB/s), and the ring had lower small-message latency (48 vs 59 µs).",
+   "A firmware and system update took the ring from about 3 GB/s to almost 24 GB/s, though the creator did not isolate which update made the difference.",
+   "The standard vLLM image's NCCL falls back to plain NCCL on a ring with no direct links, so the switch was faster on the B12X image; a ring-aware DeepSeek build reached 145 tokens/s on code.",
+   "A ring loses the whole cluster's connectivity with one cable failure, and all-to-all communication fails, while the switch only loses one box."
+  ],
+  "opinion": "The ring topology itself is fine; the real limit is software that assumes a direct link to every box, and since most of his workloads run faster or equally on the switch, he plans to keep using it.",
+  "tags": []
  }
 ]

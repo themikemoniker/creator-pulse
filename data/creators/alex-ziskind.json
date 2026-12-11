@@ -1,0 +1,67 @@
+{
+ "overview": "Alex Ziskind writes and talks mostly about running AI models locally on personal and prosumer hardware, especially NVIDIA's RTX Spark and DGX Spark systems. Their recent work is hands-on benchmarking: they test vendor claims, measure speed and latency, and report what actually happens. The items show little opinion about AI in general or about building AI products.",
+ "opinions": [
+  {
+   "text": "Local AI is practical on Windows machines people already use, not only on dedicated AI servers. Running LM Studio with CUDA on an RTX Spark laptop is presented as a workable proof of concept.",
+   "ids": [
+    "yt-wTXFM0jzzpE",
+    "yt-G4uGLzUTuG4"
+   ]
+  },
+  {
+   "text": "For an individual who wants local AI alongside everyday Windows apps, the ASUS ProArt GR1X is the better pick. The DGX Spark still makes more sense for clustering several units.",
+   "ids": [
+    "yt-wTXFM0jzzpE"
+   ]
+  },
+  {
+   "text": "Ring topologies for multi-box inference are sound in principle. The real constraint is software that assumes a direct link to every machine, not the cabling itself.",
+   "ids": [
+    "yt-_2dOE4RiuWg"
+   ]
+  },
+  {
+   "text": "Vendor claims such as 'no switch needed' should be verified with measurements. Alex Ziskind tests them directly and reports results even when they cut against the vendor's message.",
+   "ids": [
+    "yt-_2dOE4RiuWg",
+    "yt-G4uGLzUTuG4"
+   ]
+  },
+  {
+   "text": "Pragmatic about infrastructure choices: if a switch performs as well or better for most workloads, keep it rather than switch to a cleverer setup.",
+   "ids": [
+    "yt-_2dOE4RiuWg"
+   ]
+  },
+  {
+   "text": "Power state matters a lot for local inference throughput. Token generation fell from about 61 tokens per second on battery to about 15 when plugged in, then recovered to about 67 when unplugged, with balanced power mode in both cases.",
+   "ids": [
+    "yt-G4uGLzUTuG4"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Power-state result: token generation was about 61 tokens/s on battery, about 15 plugged in, and about 67 after unplugging again (balanced mode both times).",
+   "id": "yt-G4uGLzUTuG4"
+  },
+  {
+   "text": "LM Studio's arm64 Linux build with CUDA runs on an RTX Spark laptop, a proof of concept for Linux on that hardware.",
+   "id": "yt-G4uGLzUTuG4"
+  },
+  {
+   "text": "The ASUS ProArt GR1X, with 64 GB of shared memory, ran local models faster than the DGX Spark in the reviewer's tests, with a laptop close behind.",
+   "id": "yt-wTXFM0jzzpE"
+  },
+  {
+   "text": "After a firmware and system update, a four-DGX-Spark ring matched the network switch on bandwidth and had slightly lower latency.",
+   "id": "yt-_2dOE4RiuWg"
+  },
+  {
+   "text": "Some inference setups lose their fast all-reduce path on the ring, but a community build written for the ring pushed DeepSeek well ahead of the switch results.",
+   "id": "yt-_2dOE4RiuWg"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T06:37:13.703Z"
+}

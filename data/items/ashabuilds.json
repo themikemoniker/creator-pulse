@@ -14,5 +14,25 @@
   ],
   "opinion": "Regulation belongs at the frontier level, not on small local models that people run on their own computers.",
   "tags": []
+ },
+ {
+  "id": "yt-Nt5j3x-59EU",
+  "kind": "video",
+  "title": "Strix Halo vs Mac Studio: Which Should You Buy for Local AI?",
+  "url": "https://www.youtube.com/watch?v=Nt5j3x-59EU",
+  "published": "2026-10-05T19:04:22.000Z",
+  "source": "transcript",
+  "summary": "A transcript comparing a 96 GB M3 Ultra Mac Studio with a 128 GB Framework Desktop (Strix Halo) for local AI across five tests: decode speed, what models each can fit, time to first token on a coding-harness prompt, output quality, and MLX/caching effects. The creator concludes the Strix Halo box is the better buy for agent and harness work because its extra memory fits a larger mixture-of-experts model that runs faster despite lower bandwidth.",
+  "points": [
+   "Mac decode is roughly 50% faster (about 26–29 vs 16–19 tok/s on Qwen 3.6 27B dense) despite about 3x the memory bandwidth, and this advantage matters less in harness use.",
+   "The 96 GB Mac cannot fit a ~122B MoE Qwen model that the 128 GB Strix Halo runs, so the comparison is best model against best model per box, not identical models.",
+   "For a ~18k-token cold prefill, the Strix Halo's time to first token was about 19 s with the larger MoE model versus about 55–62 s on the Mac with the 27B dense model, driven by much faster prefill.",
+   "On a small 25-question benchmark and a GPQA Diamond subset, the quantized larger MoE and the 27B dense scored statistically the same; OMLX's SSD KV-cache paging gave little benefit over llama.cpp's RAM caching for warm turns."
+  ],
+  "opinion": "The creator would pick the 128 GB Strix Halo machine over the faster 96 GB Mac Studio for local AI, because fitting a larger model matters more than raw speed and the price is lower.",
+  "tags": [
+   "m1-max",
+   "harnesses"
+  ]
  }
 ]

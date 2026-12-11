@@ -1,0 +1,53 @@
+{
+ "overview": "Sam Witteveen's recent videos focus on practical, hands-on testing of AI tools rather than broad commentary on AI. Across the three items, they evaluate open models for document ingestion, image-to-SVG conversion, and agent speed, and they consistently judge tools by measured results and real workflows. Their clearest stance is that inference speed and cost-effective model choice matter more than raw model intelligence when building agents and pipelines.",
+ "opinions": [
+  {
+   "text": "For most document-ingestion work, the smaller Docling V2 500M model should be the default, with the 2B reserved for hard, messy, non-English, or high-stakes pages.",
+   "ids": [
+    "yt-8YHbaulLXAM"
+   ]
+  },
+  {
+   "text": "Speed is a key constraint for agents: the practical question is how much reasoning, tool-call steps, and sampled candidates fit within a latency budget, not how smart a single model is. Fast inference matters a lot for custom agents.",
+   "ids": [
+    "yt-ggIiousIwMo"
+   ]
+  },
+  {
+   "text": "The OCR-style compression approach generalizes beyond reading text and could extend to other structured code output, such as robot mapping.",
+   "ids": [
+    "yt-Fz2aDazr-B4"
+   ]
+  },
+  {
+   "text": "Open, permissively licensed models are worth testing directly, and they judge tools by measured results on real inputs, such as scoring models on public benchmark pages.",
+   "ids": [
+    "yt-8YHbaulLXAM",
+    "yt-Fz2aDazr-B4"
+   ]
+  },
+  {
+   "text": "Tools have clear limits by input type: the image-to-SVG model works well on diagrams and logos but gives stylized, less faithful results on photos, and the new Docling models gained most on hard scans and math.",
+   "ids": [
+    "yt-Fz2aDazr-B4",
+    "yt-8YHbaulLXAM"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "IBM's Apache 2.0 Docling V2 models (2.2B and 500M) convert page images into structured output (headings, tables, formulas, figures) in one pass; on 110 test pages the V2 models scored higher than the old ones, with the biggest gains on hard scans and math.",
+   "id": "yt-8YHbaulLXAM"
+  },
+  {
+   "text": "Baidu's Unlimited SVG is an MIT-licensed open-weights model (about 3B total, 0.5B active, built on DeepSeek OCR) that redraws CAD drawings, floor plans, and logos as editable layered SVG; the output can be checked for valid XML.",
+   "id": "yt-Fz2aDazr-B4"
+  },
+  {
+   "text": "The Latency Budget video demos three agent patterns on SambaNova Cloud: single-shot generation, a sequential agent loop, and a parallel planner-worker-merger fan-out.",
+   "id": "yt-ggIiousIwMo"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T06:37:20.744Z"
+}

@@ -1,0 +1,61 @@
+{
+ "overview": "Nate Herk makes short videos about Anthropic's Claude products and how to use them well. Their recent work argues that Claude is more capable than many users assume, so older prompt habits and heavy scaffolding can waste tokens and money. They position Claude Duet, a proactive cloud assistant, for quick admin tasks away from the desk, while Claude Code stays their main work tool.",
+ "opinions": [
+  {
+   "text": "Claude Duet suits admin work done away from the desk, but Claude Code remains the creator's daily driver for serious work.",
+   "ids": [
+    "yt-tDE2FVehUw4"
+   ]
+  },
+  {
+   "text": "Agents should start on drafts and cheap, reversible actions, with approval gates for anything that spends money.",
+   "ids": [
+    "yt-tDE2FVehUw4"
+   ]
+  },
+  {
+   "text": "Common prompt rituals can make Claude more expensive without improving results, so users should revisit their setups as models improve.",
+   "ids": [
+    "yt-epWzsTTrEBQ",
+    "yt-QvQciQvf9Zo"
+   ]
+  },
+  {
+   "text": "Heavy instructions, repeated intermediate verification, fixed sub-agent teams, and all-caps emphasis can over-constrain Claude. Better results come from raising effort and stating goals instead.",
+   "ids": [
+    "yt-QvQciQvf9Zo",
+    "yt-epWzsTTrEBQ"
+   ]
+  },
+  {
+   "text": "Users should keep their own taste and quality standards on top of whatever Claude does by default.",
+   "ids": [
+    "yt-QvQciQvf9Zo"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Claude Duet runs in the cloud across web, phone, and Mac, with Everything chat, Tasks, Make, Channels, and Sessions. A calendar-scheduler test and a cloud browser show what it can do unattended.",
+   "id": "yt-tDE2FVehUw4"
+  },
+  {
+   "text": "Purchases made through Link require approval, which is a practical safety pattern for letting an always-on agent spend money.",
+   "id": "yt-tDE2FVehUw4"
+  },
+  {
+   "text": "Four prompt changes from Anthropic's findings: verify once at the end, raise effort before adding instructions, give goals instead of scripts, and set time or token limits.",
+   "id": "yt-epWzsTTrEBQ"
+  },
+  {
+   "text": "Anthropic's harness anti-patterns list covers heavy instructions, intermediate verification, fixed sub-agent teams, and all-caps emphasis, and the post includes free audit prompts for cleaning up a setup.",
+   "id": "yt-QvQciQvf9Zo"
+  },
+  {
+   "text": "The speaker treats these findings as significant enough to change their own Claude setup.",
+   "id": "yt-epWzsTTrEBQ"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T06:37:47.124Z"
+}
