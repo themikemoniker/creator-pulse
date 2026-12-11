@@ -73,5 +73,24 @@
   ],
   "opinion": "He says the capabilities for people running models at home have changed substantially thanks to these efforts, and that Project Maya's quality is good enough for long-running work.",
   "tags": []
+ },
+ {
+  "id": "yt-WOlXMUKJeuI",
+  "kind": "video",
+  "title": "Testing Strata Local AI on $769 Budget AI Rig",
+  "url": "https://www.youtube.com/watch?v=WOlXMUKJeuI",
+  "published": "2026-10-12T17:10:31.000Z",
+  "source": "transcript",
+  "summary": "The creator tests the Strata local AI engine on a single 12 GB RTX 3060 in a roughly $769 build with 64 GB of RAM and an E5-2696 v4 or cheaper E5-2695 v4 CPU. The single GPU runs the model at about 33 tokens/second decode, with speed rising to the 40s and above once speculative decoding kicks in, and it handles vision, transcription of a handwritten recipe, and a Hermes agent session that builds a CT viewer. He notes the limits: a 64K context window, batch size 1 so no sub-agents, and slow compaction.",
+  "points": [
+   "Strata runs on one 3060 12 GB with 64 GB RAM at about 33 tok/s decode; speculative decoding raised speed past 40 tok/s on long, similar outputs.",
+   "Peak draw for one GPU was about 350 W, and the build was about $769 with the cheaper 2695 v4 CPU versus $825 with the 2696 v4.",
+   "Hermes agent connects to the local server over the LAN via a custom endpoint; sub-agents need batch size 2 or 4, which this setup can't support well at 64K context.",
+   "The CPU swap from 2696 v4 to 2695 v4 is expected to have little user-facing effect on tokens/second, mainly affecting sustained all-core performance."
+  ],
+  "opinion": "He is very impressed that a single 3060 with Strata performs this well, and says a local model working alongside him on an agent-built CT viewer was a pleasant surprise.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

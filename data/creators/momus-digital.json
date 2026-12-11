@@ -1,0 +1,60 @@
+{
+ "overview": "Momus Digital makes videos about AI models and building with AI, especially Claude, and about local inference. They mostly show hands-on tests and benchmarks rather than abstract argument. They think Claude can do real coding work when it has reference material and a real target to test against, but that a human still has to catch shortcuts. Their recent items also cover Nvidia and chip smuggling, which they treat with suspicion.",
+ "opinions": [
+  {
+   "text": "Claude can write substantial working code for a complex port, but it needs reference material to read from and the real product to test against. The agent also had to be told not to take lazy shortcuts.",
+   "ids": [
+    "yt-paQhQld8bZc",
+    "yt-mCjsmRVCSgg"
+   ]
+  },
+  {
+   "text": "Decompiled source of a finished game makes a feature port practical in roughly two days, but agents still need a human to catch lazy workarounds.",
+   "ids": [
+    "yt-mCjsmRVCSgg"
+   ]
+  },
+  {
+   "text": "Open-weight local models are now fast and capable enough to be worth running on consumer hardware. Qwen 4 35B on an RTX 5090 is their example, and they call it very intelligent.",
+   "ids": [
+    "yt-4qlDG61X2v0"
+   ]
+  },
+  {
+   "text": "Smaller, cheaper models can be the best value for simple jobs even if they are not frontier models. Meta's Muse Amber 1.1 is their example.",
+   "ids": [
+    "yt-miXxIXKtMrc"
+   ]
+  },
+  {
+   "text": "They are skeptical of Nvidia and its CEO Jensen Huang. They think Huang is hiding something about the Megaspeed investigation, and they say the evidence shows DeepSeek had access to export-restricted Blackwell GPUs.",
+   "ids": [
+    "yt-9S2flc6CQEY"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Qwen 4 35B on an RTX 5090 with the Ninfer engine reached about 1,500 tokens per second combined across five coding-agent sessions, more than double the roughly 630 tokens per second on vLLM at launch.",
+   "id": "yt-4qlDG61X2v0"
+  },
+  {
+   "text": "Meta's Muse Amber 1.1 solved 15 of 20 small decompiled Fallout 3 functions, one more than Sonnet 5.5 on high, and is free until December 15.",
+   "id": "yt-miXxIXKtMrc"
+  },
+  {
+   "text": "For the Fallout 4 power armor port, the agent hooked New Vegas's hit handling to map which armor piece covers each limb and applied Fallout 4's damage formula, checking results against the real game.",
+   "id": "yt-paQhQld8bZc"
+  },
+  {
+   "text": "The video describes ways banned Nvidia chips reach China: fake servers, relabeled GPUs, transshipment through third countries, and renting cloud GPUs abroad.",
+   "id": "yt-9S2flc6CQEY"
+  },
+  {
+   "text": "A fingerprint test on DeepSeek's open-weight models is presented as pointing to data-center Blackwell chips.",
+   "id": "yt-9S2flc6CQEY"
+  }
+ ],
+ "itemCount": 5,
+ "builtAt": "2026-12-11T17:35:07.732Z"
+}

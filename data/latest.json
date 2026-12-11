@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:30:57.204Z",
+ "generatedAt": "2026-12-11T17:35:07.733Z",
  "windowHours": 48,
  "items": [
   {
@@ -367,6 +367,16 @@
    "url": "https://www.youtube.com/shorts/4qlDG61X2v0",
    "published": "2026-12-10T07:41:29.000Z",
    "summary": "The creator runs Qwen 4 35B on an RTX 5090 with the Ninfer inference engine, reaching about 1,500 tokens per second combined and over 200 per lane across five coding-agent sessions. That is more than double the roughly 630 tokens per second he got on vLLM at launch.",
+   "tags": []
+  },
+  {
+   "id": "yt-miXxIXKtMrc",
+   "creator": "Momus Digital",
+   "kind": "short",
+   "title": "Meta's Ember 1.1 is better than Sonnet 5.5!!! #ai #claude #meta #tech #fallout",
+   "url": "https://www.youtube.com/shorts/miXxIXKtMrc",
+   "published": "2026-12-10T07:41:24.000Z",
+   "summary": "The creator tested Meta's Muse Amber 1.1 on a benchmark of 20 small functions decompiled from Fallout 3, where it solved 15, one more than Sonnet 5.5 on high. On a harder five-function benchmark it solved 2 and tied for last. He says it is free until December 15 and calls it the best value he has tested for smaller jobs, though not a frontier model.",
    "tags": []
   },
   {

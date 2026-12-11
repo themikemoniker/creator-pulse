@@ -66,5 +66,24 @@
   ],
   "opinion": "The author says the instructed cloned voices came out better than expected and are good enough for distinctive game voice-overs.",
   "tags": []
+ },
+ {
+  "id": "web-6113964daa9c",
+  "kind": "post",
+  "title": "What is Codemode",
+  "url": "https://lucumr.pocoo.org/2026/10/6/codemode/",
+  "published": "2026-10-06T00:00:00.000Z",
+  "source": "article",
+  "summary": "Mario Zechner explains Codemode in Pi 1.0, which lets the agent write JavaScript that calls tools from inside a sandboxed runtime in the harness, rather than making each tool call through the LLM's context. He covers why some capabilities (native tools like image viewing, sub-agents) can't be reached through bash, how Codemode handles MCP servers, and what MCP needs to work well with this pattern.",
+  "points": [
+   "Codemode runs in the harness in a QuickJS sandbox with no network, file system, or timers, and its only way to act is calling other tools.",
+   "Scripts can compose concurrent calls, process large outputs without filling the context, and stash state with store() for later calls.",
+   "Pi exposes internal model APIs such as image generation and a text classifier through Codemode, so they can be used without wasting context on a dedicated tool.",
+   "MCP works poorly with Codemode today; the author asks for structured output (outputSchema), consistent results, better large binary support, and composable tool search."
+  ],
+  "opinion": "Codemode is a useful pattern that he expects Pi to leverage more, even though it is not a perfect solution yet, and he does not see it as reversing his earlier advice to favor CLIs and code.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

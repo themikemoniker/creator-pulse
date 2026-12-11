@@ -66,5 +66,22 @@
   ],
   "opinion": "Tokenization is a hated but necessary, gnarly stage that causes many LLM failures, so it should not be brushed off, and tokenization-free models would be amazing if they can be proven at scale.",
   "tags": []
+ },
+ {
+  "id": "yt-zjkBMFhNj_g",
+  "kind": "video",
+  "title": "[1hr Talk] Intro to Large Language Models",
+  "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+  "published": "2023-11-23T02:27:48.000Z",
+  "source": "transcript",
+  "summary": "A one-hour talk (a re-recording of a 30-minute intro) explaining large language models. It covers how a model like Llama 2 70B is just a parameter file plus a short program that runs it, how pretraining compresses a large slice of the internet into those parameters through next-word prediction, and how fine-tuning on human-written conversations turns the base model into an assistant. It closes with security risks such as prompt injection and data poisoning. The transcript provided is partial, with a gap in the middle and an abrupt ending.",
+  "points": [
+   "A Llama 2 70B release is two files: about 140 GB of float16 parameters and a roughly 500-line C program that runs them, so inference needs no internet connection.",
+   "Pretraining is a lossy compression of a large web text crawl, costing millions of dollars and thousands of GPUs over days, and the next-word prediction objective forces the model to learn a lot about the world.",
+   "Fine-tuning swaps the web data for a much smaller set of high-quality human-written question-and-answer examples, which is far cheaper and turns the model into a helpful assistant.",
+   "Attacks include prompt injection, where hidden text in a web page or document hijacks the model, and data poisoning, where a trigger phrase planted in training data corrupts behavior."
+  ],
+  "opinion": "LLMs are mostly inscrutable, empirical artifacts whose internals we don't fully understand, so they need correspondingly sophisticated evaluations.",
+  "tags": []
  }
 ]

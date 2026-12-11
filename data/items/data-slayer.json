@@ -68,5 +68,22 @@
   ],
   "opinion": "AI lets one reasonably stubborn person work through problems that once required an entire engineering team.",
   "tags": []
+ },
+ {
+  "id": "yt-V-sh-v6aZK0",
+  "kind": "video",
+  "title": "The Anywhere Network is Here",
+  "url": "https://www.youtube.com/watch?v=V-sh-v6aZK0",
+  "published": "2026-08-30T10:54:48.000Z",
+  "source": "transcript",
+  "summary": "The creator builds a Reticulum bridge over the Iridium satellite network, using a RockBLOCK 9704 modem on a Raspberry Pi Zero and a cloud relay, so encrypted messages can leave places without cell service. On a 14-mile Aspen trail run, four messages reached the cloud but no acknowledgements came back, so the trail round trip failed. A later home retest with a stand-in user completed a full two-way conversation.",
+  "points": [
+   "The modem sends short satellite bursts, and supercapacitors supply the brief power spikes it needs.",
+   "Each satellite message costs roughly 10 cents, so an allow list limits forwarding to the device's own address.",
+   "Reticulum's store-and-forward design lets messages wait for a path, which suits short satellite passes of a few minutes.",
+   "On the trail, signal was only usable in short windows; four messages went out, but the return path was not proven until the home retest."
+  ],
+  "opinion": "The next internet should be community infrastructure that people build and own together, rather than a service rented from a gatekeeper.",
+  "tags": []
  }
 ]

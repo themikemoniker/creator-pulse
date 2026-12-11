@@ -70,5 +70,25 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-zLj76SZZmpc",
+  "kind": "video",
+  "title": "How I Made My Strix Halo 3x Faster (And It's Not Tokens/Sec)",
+  "url": "https://www.youtube.com/watch?v=zLj76SZZmpc",
+  "published": "2026-09-17T19:26:28.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that time to first token (prefill speed) matters more than tokens per second for agent and harness workloads, where large system prompts of 18,000 or more tokens must be read before any response. Benchmarking on a Strix Halo box with Qwen 3.6 Flash Next Q4 (Unsloth), they report prefill rising from about 298 to 923 tokens per second when switching from Vulkan to ROCm/HIP, cutting time to first token from about 55 to 19.4 seconds, while decode stayed unchanged. They also note that a community llama.cpp fork recreates much of the prefill gain and that DFlash speculative decoding lowered decode speed at long context.",
+  "points": [
+   "On an 18k-token Hermes system prompt, switching from Vulkan to ROCm/HIP took prefill from about 298 to 923 tokens per second and time to first token from 55 to 19.4 seconds, with decode unchanged.",
+   "Decode-only benchmarks can hide large differences in the felt speed of agent workloads, which depend mostly on prefill.",
+   "The speaker checked quality with needle-in-a-haystack retrieval at 24K and 80K context and long-context correctness, and saw no looping with the Unsloth Q4 quant.",
+   "DFlash speculative decoding helped at short context for Qwen 3.6 27B but lowered decode speed at longer context, so it should be checked before use."
+  ],
+  "opinion": "Time to first token, not decode speed, is the most important metric to benchmark for agent and harness work, and speed claims are just ads unless quality is also checked.",
+  "tags": [
+   "m1-max",
+   "harnesses"
+  ]
  }
 ]

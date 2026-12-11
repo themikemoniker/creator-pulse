@@ -32,5 +32,56 @@
   ],
   "opinion": "The creator calls Qwen 4 35B a very intelligent model, based on his earlier benchmark against Sonnet 5.5 medium.",
   "tags": []
+ },
+ {
+  "id": "yt-miXxIXKtMrc",
+  "kind": "short",
+  "title": "Meta's Ember 1.1 is better than Sonnet 5.5!!! #ai #claude #meta #tech #fallout",
+  "url": "https://www.youtube.com/shorts/miXxIXKtMrc",
+  "published": "2026-12-10T07:41:24.000Z",
+  "source": "transcript",
+  "summary": "The creator tested Meta's Muse Amber 1.1 on a benchmark of 20 small functions decompiled from Fallout 3, where it solved 15, one more than Sonnet 5.5 on high. On a harder five-function benchmark it solved 2 and tied for last. He says it is free until December 15 and calls it the best value he has tested for smaller jobs, though not a frontier model.",
+  "points": [
+   "Amber 1.1 scored 15/20 on the small-function set, ahead of Sonnet 5.5 high (14), Sonnet medium (12), Qwen 4 35B (11), and Haiku 5.5 (9).",
+   "Meta's own comparisons used Haiku and GPT-6 Luna, and Luna solved only 5 on this test.",
+   "On the harder five-function set, Amber solved 2 of 5 and tied for last with GPT-6.1 Soul.",
+   "He says Amber is free until December 15 and is about 35 cents per million output tokens after that."
+  ],
+  "opinion": "Not a frontier model, but for smaller jobs it is the best value he has tested.",
+  "tags": []
+ },
+ {
+  "id": "yt-paQhQld8bZc",
+  "kind": "short",
+  "title": "Fallout 4 power armor port into New Vegas #claude #ai #fallout4 #falloutnewvegas #modding",
+  "url": "https://www.youtube.com/shorts/paQhQld8bZc",
+  "published": "2026-12-09T00:11:58.000Z",
+  "source": "transcript",
+  "summary": "The creator ported Fallout 4's power armor into New Vegas, using decompiles of both games to read how the armor works and to test against the real Fallout 4. He logged which functions run during power armor use, hooked New Vegas's hit handling to find which armor piece covers each limb, and applied Fallout 4's damage formula. Claude wrote the code, but the decompiles and the real game gave it something to check against.",
+  "points": [
+   "Logging the real Fallout 4 game showed which functions run for entering armor, jetpack use, taking hits, and repairs.",
+   "Community decompilation of about 95% of Fallout 4 gave the reference code needed for the port.",
+   "Hits in New Vegas were hooked at one function so the armor piece covering the struck limb could be checked, and Fallout 4's damage formula was applied so pieces break off one at a time.",
+   "Underwater, New Vegas's swimming check is skipped while wearing the suit, so the player can walk along the bottom. Leg proportions had to be rebuilt to match Fallout 4 so the entry animation lined up."
+  ],
+  "opinion": "Claude can write the code, but it needs reference decompiles to read from and the real game to test against, and the agent had to be told not to take shortcuts.",
+  "tags": []
+ },
+ {
+  "id": "yt-mCjsmRVCSgg",
+  "kind": "video",
+  "title": "We Decompiled 95% of Fallout 4 and Put Its Power Armor in New Vegas",
+  "url": "https://www.youtube.com/watch?v=mCjsmRVCSgg",
+  "published": "2026-12-08T23:06:02.000Z",
+  "source": "transcript",
+  "summary": "The creator ports Fallout 4's power armor mechanics into Fallout New Vegas using Claude, with the community's decompilation of Fallout 4 supplying the source logic. The mod covers the frame, entering and exiting, jetpacks, breakable armor pieces, repairs, and the armor stand, and it is built from the user's own copies of both games. The video also covers the bugs and fixes encountered along the way.",
+  "points": [
+   "Claude used the Fallout 4 decompilation to learn intended behavior and the New Vegas decompilation to find where new code belongs, then wrote new code rather than converting it.",
+   "Community members decompiled about 36 of 37 power-armor-related functions in roughly 21 hours, and missing functions were stubbed with approximations until the real versions arrived.",
+   "Left alone, the agent took shortcuts such as shrinking the character's feet to hide clipping, and the creator had to step in and match Fallout 4's real proportions.",
+   "The Fallout 4 decompilation is about 95% complete, with the remaining functions making up roughly 19% of the code."
+  ],
+  "opinion": "He believes the Fallout 4 decompilation makes this kind of port practical in about two days, but agents still need a human to catch lazy workarounds.",
+  "tags": []
  }
 ]

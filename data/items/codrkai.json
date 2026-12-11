@@ -68,5 +68,22 @@
   ],
   "opinion": "The creator recommends using an MCP server built for Obsidian when connecting Claude to it.",
   "tags": []
+ },
+ {
+  "id": "yt-u2nILpatqqY",
+  "kind": "short",
+  "title": "Jarvis Ironman AI Assistant Setup #claude #jarvis #aiassistant #gemini",
+  "url": "https://www.youtube.com/shorts/u2nILpatqqY",
+  "published": "2026-06-30T23:39:18.000Z",
+  "source": "transcript",
+  "summary": "The video walks through installing an open-source Jarvis-style AI assistant project on a Mac. The viewer downloads the GitHub zip, has Claude Code install requirements and run the app in a virtual environment, then adds a free Gemini API key from Google AI Studio. The assistant then responds to voice-style prompts in the demo.",
+  "points": [
+   "Download the project zip from GitHub, extract it, and open the resulting folder.",
+   "Give Claude Code a prompt to work in the folder, install the requirements, and run the app.",
+   "The setup installs a Playwright browser for web browsing and PyQt6 on macOS.",
+   "On first run the app asks for a Gemini API key, which can be created for free in Google AI Studio."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

@@ -77,5 +77,25 @@
    "harnesses",
    "speech"
   ]
+ },
+ {
+  "id": "web-7c72f3091606",
+  "kind": "post",
+  "title": "What I learned building an opinionated and minimal coding agent",
+  "url": "https://mariozechner.at/posts/2025-11-30-pi-coding-agent",
+  "published": "2025-11-30T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author describes building pi, a minimal opinionated coding agent, after growing frustrated with Claude Code's added complexity, changing system prompts, and flicker. The post covers its parts: pi-ai (a unified multi-provider LLM API), pi-agent-core (the agent loop), pi-tui (a terminal UI with differential rendering), and pi-coding-agent (the CLI with a minimal prompt and toolset). It explains deliberate omissions like built-in to-dos, plan mode, MCP, sub-agents, and background bash, and reports Terminal-Bench 2.0 results.",
+  "points": [
+   "pi-ai normalizes four provider APIs (OpenAI Completions and Responses, Anthropic Messages, Google GenAI) and supports cross-provider context handoff, aborts, and partial results.",
+   "Tool results can be split into an LLM-facing portion and a separate UI-display portion, with TypeBox schema validation.",
+   "pi-tui uses a retained-mode, append-to-scrollback design with differential rendering and synchronized output to reduce flicker, keeping native terminal scrolling and search.",
+   "Sub-agents are avoided in favor of separate observable sessions, tmux for background processes, and self-invocation via bash for code review."
+  ],
+  "opinion": "Context engineering is paramount, and existing harnesses hide too much, so a minimal, fully inspectable harness gives the developer control.",
+  "tags": [
+   "harnesses",
+   "m1-max"
+  ]
  }
 ]
