@@ -72,5 +72,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-jI25v3pp5aY",
+  "kind": "video",
+  "title": "So about Antigravity...",
+  "url": "https://www.youtube.com/watch?v=jI25v3pp5aY",
+  "published": "2026-12-01T21:22:13.000Z",
+  "source": "transcript",
+  "summary": "The creator traces the late-2025 dispute over Google banning users for using Antigravity with third-party tools like T3 Code and Pi. A viral account lockout (Noah's) turned out to be an automated security signal unrelated to Antigravity, and Google then updated the Antigravity terms to allow calling the Antigravity harness from other harnesses. The video argues that Google's fast, public response makes third-party integrations safer to use.",
+  "points": [
+   "Noah's account lockout was an automated security response to a reactivated old alt account, not Antigravity usage; Sundar Pichai confirmed this and promised more SMS verification and account security work.",
+   "Google's updated Antigravity terms reportedly allow calling the Antigravity harness from other harnesses, and violations affect only Antigravity access, with an appeal path and no impact on the broader Google account.",
+   "T3 Code's Antigravity integration calls the official Antigravity binary instead of using an auth shim, which the creator says is why it differs from the Pi Antigravity workaround that drew scrutiny.",
+   "Google asked T3 Code to stop one API call used for showing usage limits, which was not exposed through the Antigravity CLI or ACP, so that usage tab was still pending."
+  ],
+  "opinion": "He is impressed that Google handled the ban complaints quickly and meaningfully, and he thinks the new Gemini model makes these account and harness issues matter more to users.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

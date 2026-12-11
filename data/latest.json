@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:24:01.921Z",
+ "generatedAt": "2026-12-11T12:23:51.929Z",
  "windowHours": 48,
  "items": [
   {
@@ -308,6 +308,18 @@
    ]
   },
   {
+   "id": "web-117679e4d112",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "published": "2026-12-09T23:56:27.000Z",
+   "summary": "datasette-llama-server is a new Datasette plugin that runs local models through a llama.cpp llama-server subprocess, so they can be prompted via Datasette Agent. The video demonstrates Qwen 3.5 4B and a larger Qwen 35B-A3B model exploring data, answering questions, and building a custom dashboard with Datasette Apps, all on a Mac.",
+   "tags": [
+    "m1-max"
+   ]
+  },
+  {
    "id": "yt--CpzxgwgSQg",
    "creator": "Nick Saraev",
    "kind": "video",
@@ -327,6 +339,16 @@
    "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
    "published": "2026-12-09T21:43:36.000Z",
    "summary": "The video describes Google expanding its Gemini agent to businesses of all sizes and introducing minis, specialized standing-task agents built on it. Personal minis work only for one user with the files they share, while team minis get their own email address and need approval before sensitive actions. Minis are in preview, and the transcript's model names are garbled.",
+   "tags": []
+  },
+  {
+   "id": "yt--I9jR9fKPwc",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Your Homework Isn't a Personal Project",
+   "url": "https://www.youtube.com/shorts/-I9jR9fKPwc",
+   "published": "2026-12-09T21:00:26.000Z",
+   "summary": "The creator argues that assignments forced by a teacher or relative are not personal projects. A personal project is one you keep returning to and refining, like his video editor that he has iterated on for about two and a half months.",
    "tags": []
   },
   {

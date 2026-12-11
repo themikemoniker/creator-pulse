@@ -66,5 +66,22 @@
   ],
   "opinion": "With AI this capable, he would rather pay for cheap raw hardware than for managed platform wrappers.",
   "tags": []
+ },
+ {
+  "id": "yt-jkzlHzzBM2k",
+  "kind": "short",
+  "title": "the AI skill I use to let my agents debug fixes on their own  #ai",
+  "url": "https://www.youtube.com/shorts/jkzlHzzBM2k",
+  "published": "2026-12-01T15:29:50.000Z",
+  "source": "transcript",
+  "summary": "The creator shares a four-step debugging skill that lets AI agents reproduce, fix, verify, and possibly merge bug fixes. The agent reproduces the bug with production-like data, fixes it, checks the fix in a running local instance with screenshots, then repeats the check on a staging branch before optional merging.",
+  "points": [
+   "Step 1: reproduce the bug locally using real production data, often through a database branch copy.",
+   "Step 2: fix the bug and verify it by running the full reproduction in a local instance, not only unit tests.",
+   "Step 3: verify again on a staging environment connected to a database branch.",
+   "Step 4: depending on risk tolerance, let the agent merge once it has enough confidence."
+  ],
+  "opinion": "Agents can debug and verify their own fixes, and merging them automatically is reasonable depending on risk tolerance.",
+  "tags": []
  }
 ]

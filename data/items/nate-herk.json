@@ -74,5 +74,21 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-P9YaRyvQHt0",
+  "kind": "short",
+  "title": "Nano Banana 3 is a Huge Upgrade",
+  "url": "https://www.youtube.com/shorts/P9YaRyvQHt0",
+  "published": "2026-12-08T19:04:32.000Z",
+  "source": "transcript",
+  "summary": "Google's Nano Banana 3 image model is presented as a major upgrade, focused on step-by-step editing. Its features include isolating objects into layers, adaptive lighting, better consistency across edits, and improved text rendering. It is rolling out in the Gemini app and Google AI Studio.",
+  "points": [
+   "Objects and scene layers can be isolated and edited separately, such as moving a mushroom or changing a frog's material.",
+   "Lighting, shadows, and reflections adjust when objects move.",
+   "Subject consistency and text and translation are reported to be much better than the previous version."
+  ],
+  "opinion": "Nano Banana 3 is a big deal, and the creator plans to pair it with Claude Code to make slide decks and websites.",
+  "tags": []
  }
 ]

@@ -65,5 +65,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-W6MQ6VFTG6A",
+  "kind": "short",
+  "title": "How Much GPU Memory Does the KV Cache Use? Llama 3.1 8B Math | Inside LLMs Part 2",
+  "url": "https://www.youtube.com/shorts/W6MQ6VFTG6A",
+  "published": "2026-12-08T09:47:40.000Z",
+  "source": "transcript",
+  "summary": "This video works through the GPU memory used by the KV cache for Llama 3.1 8B. A 128K-token conversation needs roughly 16 GB of cache, on top of about 16 GB of FP16 weights. It then frames two ways to limit cache growth and their tradeoffs.",
+  "points": [
+   "The KV cache uses about 128 KB per token for Llama 3.1 8B.",
+   "A 128,000-token conversation needs roughly 16 GB of cache.",
+   "Model weights in FP16 take about 16 GB, so one long conversation needs about 32 GB in total.",
+   "Compressing the cache per token or keeping a fixed-size window of recent tokens are the two approaches; the fixed window can forget important early context."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

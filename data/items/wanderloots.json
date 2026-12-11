@@ -55,5 +55,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-BDdy1MamCfE",
+  "kind": "video",
+  "title": "The Last Coding Agent You’ll Need? 🧠 How I Give Hermes Coding Powers",
+  "url": "https://www.youtube.com/watch?v=BDdy1MamCfE",
+  "published": "2026-11-20T14:48:40.000Z",
+  "source": "transcript",
+  "summary": "The creator, Callum, walks through turning a Hermes bot profile into a dedicated coding agent. It runs in a Docker terminal backend with a mounted project folder, delegates implementation to the Codex CLI, and uses a Kanban board with human approval gates to plan, build, test, and deploy a feature to a typing test app. The video includes a sponsored segment for a testing tool.",
+  "points": [
+   "Create a separate Hermes 'coder' profile with its own soul.md that defines a fixed plan, build, test, PR, preview-test, and human-review workflow.",
+   "Run the agent in Docker with the project folder mounted, and install tools like Codex, GitHub CLI, and the test CLI in a persistent mount so they survive container resets.",
+   "Delegate implementation to Codex CLI, which runs in its own sandbox, and use a Kanban board where cards unblock in sequence and move to To Do only after human approval.",
+   "Add automated tests that run on GitHub pull request Netlify previews, so failures surface before the branch merges into main."
+  ],
+  "opinion": "The creator believes you should build your ideal coding agent setup once so you can swap out the underlying coding harness as the best option changes, rather than locking your workflow to one tool.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

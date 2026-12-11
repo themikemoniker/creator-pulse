@@ -55,5 +55,24 @@
   "tags": [
    "gpu-16gb"
   ]
+ },
+ {
+  "id": "yt-F7QcpCl0Lg4",
+  "kind": "video",
+  "title": "This NEW Claude Update Literally Changed Everything",
+  "url": "https://www.youtube.com/watch?v=F7QcpCl0Lg4",
+  "published": "2026-11-25T18:27:23.000Z",
+  "source": "transcript",
+  "summary": "The video presents Anthropic's recent Claude update that lets users turn artifacts into standalone desktop apps through Claude Desktop, with an 'install as app' option and sharing via an 'open installed app' button. The creator demos an image editor and a 3D office planner, and a bonsai break-reminder app, and argues this will reshape software distribution and pressure SaaS and app stores. He also describes three permission levels (default, app permissions, full computer access) and notes HIPAA-ready organizations and hybrid deployments cannot use the feature.",
+  "points": [
+   "Artifacts can be opened in Claude Desktop and installed as standalone apps with an icon, and shared with others in an organization.",
+   "Installed apps have three permission tiers: default (browser-level), app permissions (common features like notifications and global shortcuts), and full computer access (run programs and read/change/delete files).",
+   "The feature is on by default for teams with full access, off by default on enterprise until owners enable it, and unavailable to HIPAA-ready organizations and hybrid deployments.",
+   "Apps can be installed from a demo gallery by clicking install, which builds them locally."
+  ],
+  "opinion": "The creator believes this approach will become the dominant way to build virtually anything within three to six months, and that it signals AI swallowing software, including SaaS and the App Store, though he acknowledges concentrating power in one company is concerning.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

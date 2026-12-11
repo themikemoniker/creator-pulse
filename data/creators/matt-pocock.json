@@ -1,0 +1,47 @@
+{
+ "overview": "Matt Pocock's recent work is about building large features with AI agents, using his mattpocock/skills repo. In the one item that is clearly his, he argues that aligning on domain language before building makes agent output more predictable. The other two items are Mario Zechner's views, or a discussion with the Pi creators, and the items don't clearly show Matt's stance on them, so they are left out of his opinions.",
+ "opinions": [
+  {
+   "text": "Agent output is more predictable when the human and agent first agree on domain language, which Matt does with the grill-with-docs skill before building.",
+   "ids": [
+    "yt-jVBlkOF8sHk"
+   ]
+  },
+  {
+   "text": "Comments can act as a fig leaf: they make a workaround look acceptable, so workarounds spread through the codebase.",
+   "ids": [
+    "yt-jVBlkOF8sHk"
+   ]
+  },
+  {
+   "text": "Large agent-built features can be shipped, and the review afterward is worth doing. Matt uses a retro skill on a huge merged PR and turns the findings into issues against his skills and codebase.",
+   "ids": [
+    "yt-jVBlkOF8sHk"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Matt ships a 21,000-line thumbnail feature in his course-video-manager app using mattpocock/skills, with grill-with-docs for domain modeling before the build.",
+   "id": "yt-jVBlkOF8sHk"
+  },
+  {
+   "text": "The retro skill reviews a large merged PR and files issues against both the skills and the codebase, so review findings feed back into the tooling.",
+   "id": "yt-jVBlkOF8sHk"
+  },
+  {
+   "text": "Per the Pi creators, agents now run unsupervised for long stretches on verifiable tasks, but they remain weak at architecture and API design, and domain knowledge and prompting strongly affect results.",
+   "id": "yt-ZBTegd8DUZM"
+  },
+  {
+   "text": "Agent-written tests often measure the wrong thing, so passing tests should not be taken as proof of correctness.",
+   "id": "yt-ZBTegd8DUZM"
+  },
+  {
+   "text": "Mario Zechner argues the industry is running away from understanding code by relying on agents, and warns that teams in incidents are just prompting their agents.",
+   "id": "yt-JoqqJkYt--E"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T12:23:51.927Z"
+}

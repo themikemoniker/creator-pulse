@@ -69,5 +69,22 @@
   "tags": [
    "speech"
   ]
+ },
+ {
+  "id": "yt-P2icDBMbn2g",
+  "kind": "video",
+  "title": "Nemotron Labs Image: An LLM That Draws Token by Token",
+  "url": "https://www.youtube.com/watch?v=P2icDBMbn2g",
+  "published": "2026-12-02T14:00:36.000Z",
+  "source": "transcript",
+  "summary": "The video presents NVIDIA's Nemotron Labs Image, a 30B-A3B mixture-of-experts model that generates images autoregressively, one token at a time, with no diffusion. It is built on the Nemotron 3 Nano LLM backbone with a much larger vocabulary of about 196,560 fixed image-patch tokens. The creator tests batch generation, text rendering, and posters on a GB300 machine and notes the release is research-only, with a non-commercial license.",
+  "points": [
+   "Each 1024x1024 image is cut into 16x16 patches, giving a 64x64 grid of 4,096 tokens that are written in reading order, with row-end tokens.",
+   "The image codebook is fixed rather than learned, and is derived from the Leech lattice, a 1960s sphere-packing structure in 24 dimensions.",
+   "The backbone is a hybrid of Mamba-style, MoE, and attention layers, where only six of 52 layers are attention, so memory does not grow with sequence length as quickly.",
+   "Batching works well for this approach: about 20 seconds for four images and under 30 seconds for eight, at roughly 800 to 1,700 tokens per second on one GPU, though text rendering is imperfect."
+  ],
+  "opinion": "The creator says the model mainly shows that very different architectures can be trained to generate the same kind of output, and that it is interesting research rather than the best image model available.",
+  "tags": []
  }
 ]

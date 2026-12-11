@@ -68,5 +68,21 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-UT_Isi9SWA8",
+  "kind": "short",
+  "title": "What is Agent Substrate?",
+  "url": "https://www.youtube.com/shorts/UT_Isi9SWA8",
+  "published": "2026-12-06T08:11:07.000Z",
+  "source": "transcript",
+  "summary": "Agent Substrate is an open-source runtime, donated by Google to the Cloud Native Computing Foundation, for hosting large numbers of AI agents. It separates each agent from a pool of warm worker machines, snapshotting and freezing agents while idle and restoring them on new messages in under 500 ms. Each agent runs in an isolated sandbox.",
+  "points": [
+   "AI agents are often idle for most of their time while waiting on humans or LLMs, so one container per user wastes resources.",
+   "Idle agents are snapshotted to storage and their workers are freed; a new message restores the snapshot on a free worker.",
+   "Open database connections are dropped during sleep, so agents must reconnect when they wake."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

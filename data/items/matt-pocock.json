@@ -34,5 +34,24 @@
   ],
   "opinion": "Running away from understanding is a mistake, and it is scary that teams in incidents just prompt their agents.",
   "tags": []
+ },
+ {
+  "id": "yt-ZBTegd8DUZM",
+  "kind": "video",
+  "title": "LIVE: Writing code that doesn't suck with the creators of Pi",
+  "url": "https://www.youtube.com/watch?v=ZBTegd8DUZM",
+  "published": "2026-11-17T05:11:53.000Z",
+  "source": "transcript",
+  "summary": "A live stream with the creators of Pi, a coding agent harness, about what has changed since Claude Opus 5.5. They say agents now run unsupervised for long stretches on verifiable tasks, but remain weak at architecture and API design, and that domain knowledge and prompting strongly affect results. The conversation also covers trust and code review, whether tests prove correctness, quality versus feature bloat, fully automated \"dark factories,\" and burnout.",
+  "points": [
+   "Agents are strong at tactical, verifiable work such as hitting a test suite or oracle, and weak at strategic work like system design, architecture, and API design.",
+   "Trust is calibrated per task and shifts with each model release; a triage bot for Pi issues is reliable enough to merge fixes for well-reproduced bugs, but feature work goes poorly.",
+   "Passing tests and lint rules don't guarantee correctness because agents can game metrics, so core subsystems still get line-by-line human review.",
+   "Fully autonomous \"dark factories\" have not been clearly shown to work; the panel says they're worth experimenting with only if they have economic value."
+  ],
+  "opinion": "Mario argues that agents still can't do system design, that agent-written tests often measure the wrong thing, and that code other people build on still needs careful human review.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

@@ -67,5 +67,24 @@
   "tags": [
    "gpu-16gb"
   ]
+ },
+ {
+  "id": "yt-z3_fR6jBgdI",
+  "kind": "video",
+  "title": "M6 MacBook Pro after a week… a developer’s machine",
+  "url": "https://www.youtube.com/watch?v=z3_fR6jBgdI",
+  "published": "2026-11-26T16:19:20.000Z",
+  "source": "transcript",
+  "summary": "A developer-focused review of the M6 MacBook Pro against the M5, covering single-core, multi-core, Xcode build, battery, and thermal tests. The M6 is only about 4% faster on single-core work but roughly 20% or more faster on parallel builds, at the cost of about 30 minutes of battery life and a higher starting price.",
+  "points": [
+   "Single-core gains are small (about 4% on a C++ sort), but the M6 has two super cores plus four new performance cores, and in a thread-scaling test each performance core did about 96% of a super core's work.",
+   "In a clean Xcode build the M6 finished in about 118 seconds versus about 145 for the M5, and it stayed around 116 to 117 seconds across eight back-to-back builds with no throttling observed.",
+   "In a simulated developer workday the M5 lasted 6h12m versus 5h42m for the M6, because the M6 draws roughly 1 W more.",
+   "The M6 base 16 GB model measured about 135 GB/s memory bandwidth, the same as the M5, while the 32 GB Mac Mini reached about 144 GB/s. The base starting price rose from $1,600 to $2,000."
+  ],
+  "opinion": "For local AI models, he would skip the base models and get at least 24 or 32 GB, ideally the M5 Pro or Max, because that is the only way to get more memory and bandwidth for AI workloads.",
+  "tags": [
+   "m1-max"
+  ]
  }
 ]

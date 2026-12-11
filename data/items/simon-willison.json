@@ -69,5 +69,23 @@
   "points": [],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "web-117679e4d112",
+  "kind": "post",
+  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+  "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "published": "2026-12-09T23:56:27.000Z",
+  "source": "article",
+  "summary": "datasette-llama-server is a new Datasette plugin that runs local models through a llama.cpp llama-server subprocess, so they can be prompted via Datasette Agent. The video demonstrates Qwen 3.5 4B and a larger Qwen 35B-A3B model exploring data, answering questions, and building a custom dashboard with Datasette Apps, all on a Mac.",
+  "points": [
+   "Install with uvx plus datasette-llama-server-mac, datasette-agent, and datasette-apps, then run datasette against a database.",
+   "Qwen 3.5 4B is about 2.7 GB; the Qwen 35B-A3B model is about 58.8 GB, too large for a 32 GB machine.",
+   "Once models are installed, the whole setup can run offline."
+  ],
+  "opinion": "",
+  "tags": [
+   "m1-max"
+  ]
  }
 ]

@@ -64,5 +64,25 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-78fxldre6Zk",
+  "kind": "video",
+  "title": "Run Huge AI Models Locally on GPUs with Strata",
+  "url": "https://www.youtube.com/watch?v=78fxldre6Zk",
+  "published": "2026-12-07T19:59:15.000Z",
+  "source": "transcript",
+  "summary": "The video presents Strata, an open-source tool for running large mixture-of-experts models (such as Qwen 35B-A3B and 125B variants) on consumer GPUs by placing the most frequently used experts in VRAM, the rest in RAM, and the remainder on SSD. The creator, on an RTX 3060 Ti with 8 GB VRAM and 32 GB RAM, reports about 2.9x to 4.7x faster generation than Ollama on his benchmark, and shows setup and connecting Strata to the OMP harness.",
+  "points": [
+   "Strata places shared and popular experts in VRAM first, then RAM, then SSD, prioritizing by popularity rather than Ollama's static layer-by-layer order.",
+   "Speculative decoding with a smaller draft model adds further speedup, per the creator's explanation.",
+   "On an 8 GB RTX 3060 Ti with 32 GB RAM, the creator's benchmark ran Qwen 35B-A3B about 2.9x faster than Ollama (94s vs 33s) and about 4.7x faster with the compact quant (20s).",
+   "Strata can connect to harnesses via `strata connect OMP --write`, and the creator used it to build a small Flask app, though generation was slow (about 10 minutes)."
+  ],
+  "opinion": "The creator calls Strata the best way to run models efficiently on consumer hardware without data centers or APIs, though he would not use this setup for coding on his current GPU.",
+  "tags": [
+   "harnesses",
+   "gpu-16gb"
+  ]
  }
 ]

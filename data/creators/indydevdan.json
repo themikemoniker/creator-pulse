@@ -1,0 +1,60 @@
+{
+ "overview": "IndyDevDan is an enthusiast of agentic engineering who expects local AI to become central. He is betting that local models will reach Opus 5.5-level capability by the end of 2027, and he is spending heavily to test that bet on his own hardware. His recent work focuses on how to scale agents safely, with human oversight, observability, and the surrounding system emphasized over the model itself.",
+ "opinions": [
+  {
+   "text": "Local AI is the future. He expects local models to reach Opus 5.5-level capability by the end of 2027, and he is testing this with a roughly $26k M5 Ultra Mac Studio, while admitting the purchase is not yet worth it.",
+   "ids": [
+    "yt-NiFJ-ooQJIo",
+    "yt-qZ2tkItN5Us"
+   ]
+  },
+  {
+   "text": "You cannot scale or control what you do not understand, so observability into what agents are doing is essential.",
+   "ids": [
+    "yt-qZ2tkItN5Us"
+   ]
+  },
+  {
+   "text": "The surrounding system matters more than the model or harness. Engineers should move from being in the loop to being near the loop, keeping humans out of routine work but close enough to approve critical changes.",
+   "ids": [
+    "yt-PuHDu3Kn8sQ"
+   ]
+  },
+  {
+   "text": "2027 is the 'year of scale,' and the main limit on agentic work is how much the human has to oversee, not raw model capability.",
+   "ids": [
+    "yt-qZ2tkItN5Us"
+   ]
+  },
+  {
+   "text": "He predicts that frontier labs will reach recursive self-improvement, that a swarm-led cyberattack will take down a large company, and that video-game-style environments will become the standard agent benchmark.",
+   "ids": [
+    "yt-qZ2tkItN5Us"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Benchmarks on local hardware cover prefill and decode speed, parallel agent capacity, and power draw, which are practical metrics for judging whether local compute is viable for agent workloads.",
+   "id": "yt-NiFJ-ooQJIo"
+  },
+  {
+   "text": "The 'meta factory' pattern uses a lead agent, a meta-factory agent that maintains empty templates, and a per-factory owner agent, with human approval gates on critical changes.",
+   "id": "yt-PuHDu3Kn8sQ"
+  },
+  {
+   "text": "Frames 2027 as the 'year of scale,' where the bottleneck is how much human oversight agent systems require, which makes observability a priority.",
+   "id": "yt-qZ2tkItN5Us"
+  },
+  {
+   "text": "Demonstrates a workflow where a notes feature is added to a template and a new software factory is spun up from it, showing how reusable templates can speed up building agent-managed projects.",
+   "id": "yt-PuHDu3Kn8sQ"
+  },
+  {
+   "text": "Gives a concrete cost reference point: a 512 GB unified-memory Mac Studio at about $26,000 is his current test of whether owning local compute pays off over time.",
+   "id": "yt-NiFJ-ooQJIo"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T12:23:40.705Z"
+}

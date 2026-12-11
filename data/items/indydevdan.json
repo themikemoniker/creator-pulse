@@ -37,5 +37,24 @@
    "harnesses",
    "m1-max"
   ]
+ },
+ {
+  "id": "yt-PuHDu3Kn8sQ",
+  "kind": "video",
+  "title": "The Meta Software Factory: Advanced Agentic Engineering",
+  "url": "https://www.youtube.com/watch?v=PuHDu3Kn8sQ",
+  "published": "2026-11-23T14:00:13.000Z",
+  "source": "transcript",
+  "summary": "The video presents the \"meta factory,\" a factory that creates and manages other tiny software factories, as the final level of a series. It walks through a small agent team (a lead agent, a meta-factory agent that maintains empty templates, and a per-factory owner agent) and demos adding a notes feature to a template and spinning up a new factory from it. Human approval gates are used for critical changes so the engineer stays near the loop rather than in it.",
+  "points": [
+   "A meta factory generates reusable empty factory templates, so a capability added once can be backported and inherited by every future factory.",
+   "Responsibilities are split across agents: a lead agent as the single interface, a meta-factory agent for templates, and one owner agent per running factory that tracks its change log.",
+   "Critical changes pause for human approval, while routine work runs through repeatable jobs and a cron-driven lead agent.",
+   "Factories can communicate with each other through a factory mailbox API, letting leads coordinate across factories."
+  ],
+  "opinion": "The creator argues that the surrounding system matters more than the model or harness, and that engineers should move from being in the loop to being near the loop.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]
