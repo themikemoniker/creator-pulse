@@ -14,5 +14,21 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "web-20a923da5f83",
+  "kind": "post",
+  "title": "sqlite-utils 4.3",
+  "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+  "published": "2026-12-10T23:17:18.000Z",
+  "source": "article",
+  "summary": "sqlite-utils 4.3 adds a CLI option to write schema changes to a migrations.py file instead of applying them directly. The author demonstrates this with create-table and add-column, then applies the saved migrations with the migrate command.",
+  "points": [
+   "Adding -R or --record to create-table or add-column writes the change to migrations.py instead of running it.",
+   "Saved migrations are applied to a database with sqlite-utils migrate.",
+   "The feature came out of recording an advent calendar video about migrations."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

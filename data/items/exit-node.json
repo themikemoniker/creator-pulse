@@ -10,5 +10,21 @@
   "points": [],
   "opinion": "He believes writing code has been removed from the software engineering lifecycle, so old job titles no longer matter.",
   "tags": []
+ },
+ {
+  "id": "yt-8iSxloz08gQ",
+  "kind": "short",
+  "title": "3,000 Job Applicants a Day Doesn't Mean 3,000 Strong Candidates",
+  "url": "https://www.youtube.com/shorts/8iSxloz08gQ",
+  "published": "2026-12-10T15:00:21.000Z",
+  "source": "transcript",
+  "summary": "The speaker says an entry-level graduate software engineering role received about 3,000 applications a day. They argue that a large applicant count reflects volume, not candidate quality.",
+  "points": [
+   "Entry-level grad software engineering postings can get around 3,000 applicants a day.",
+   "Most of that volume may come from applicants who put in little effort.",
+   "A big applicant number does not mean the pool is strong."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

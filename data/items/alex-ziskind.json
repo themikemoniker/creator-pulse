@@ -14,5 +14,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-wTXFM0jzzpE",
+  "kind": "video",
+  "title": "NVIDIA Just Gave the DGX Spark a Rival…",
+  "url": "https://www.youtube.com/watch?v=wTXFM0jzzpE",
+  "published": "2026-12-08T16:53:01.000Z",
+  "source": "transcript",
+  "summary": "A hands-on review of the ASUS ProArt GR1X, a desktop built on the same RTX Spark chip as the DGX Spark and an ASUS laptop, with 64 GB of shared memory. The reviewer finds it runs local models faster than the DGX Spark, with a laptop close behind, and that it handles everyday Windows apps alongside AI work.",
+  "points": [
+   "Generation is about 23% faster than the DGX Spark on a 27B dense model at 4-bit (15.8 vs 12.8 tokens/s), which the reviewer ties to memory speed, measured at roughly 284 GB/s vs 258 GB/s.",
+   "Prompt processing is faster on the desktop, and its 240 W adapter and cooling let it sustain about 970 tokens/s over a 45-minute load without slowing down.",
+   "The laptop matches the desktop within about 2% on generation and trails by roughly 4–11% on prompt processing, so the desktop mainly buys burst prompt speed.",
+   "Llama.cpp on Windows performed about the same as Linux under WSL, so the reviewer found no Windows performance penalty. vLLM under WSL reached about 74 tokens/s total with multiple concurrent agents, slightly above the DGX Spark's 71."
+  ],
+  "opinion": "For someone who wants local AI inside the Windows machine they already use, the GR1X is the better choice, while the DGX Spark remains the pick for clustering multiple units.",
+  "tags": []
  }
 ]

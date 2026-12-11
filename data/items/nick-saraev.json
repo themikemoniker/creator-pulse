@@ -17,5 +17,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-5C_l4yBFeq8",
+  "kind": "video",
+  "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
+  "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
+  "published": "2026-12-05T15:12:40.000Z",
+  "source": "transcript",
+  "summary": "A former videographer walks through his approach to AI video editing, which he says produced large view counts. He covers four types of AI edits (short or long, face or faceless), a pipeline that uses motion graphics templates and an LLM to cut talking-head footage, cloning a reference style in Claude Code and then adding your own taste, and automating editing and publishing. The transcript ends with warnings about platform restrictions and a pitch for his course.",
+  "points": [
+   "Four content types: short or long, with a face or faceless. He focuses on long-form face content on YouTube because it needs three sources: A-roll, source footage, and motion graphics.",
+   "The edit pipeline: build an library of HTML/CSS/JS motion graphics, have an LLM cut the talking-head footage using transcript timestamps and silence detection, remove mistakes such as false starts and repeated lines, then place graphics whe",
+   "To learn a style, point Claude Code at a reference video and have it recreate the graphics, then iterate to build your own distinct look instead of copying others.",
+   "He suggests running an edit loop to reach near real-time editing, but warns that automated publishing may violate platform terms and could be blocked as low-effort AI content grows."
+  ],
+  "opinion": "He says there's no real reason to edit manually anymore because AI does it better, and that creators should apply their own taste and effort rather than copy others' AI styles.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

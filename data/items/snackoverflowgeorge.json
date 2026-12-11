@@ -15,5 +15,22 @@
   ],
   "opinion": "He thinks the decision gate that lets AI make more production decisions, with escalation only when needed, is very cool.",
   "tags": []
+ },
+ {
+  "id": "yt-kgyrjT11OJc",
+  "kind": "short",
+  "title": "Your API keys in .env?",
+  "url": "https://www.youtube.com/shorts/kgyrjT11OJc",
+  "published": "2026-12-09T17:57:04.000Z",
+  "source": "transcript",
+  "summary": "The speaker says keeping API keys in a gitignored .env file is not enough when an AI agent needs access. They recommend Atomic Vault, a macOS CLI by Max Howell (creator of Homebrew), which requires the user to approve before the AI can use API keys.",
+  "points": [
+   "Storing keys in .env and gitignoring it is the basic baseline.",
+   "Giving AI tools read or write access calls for more care than usual.",
+   "Atomic Vault lets an AI run exact commands and requires approval before it uses API keys.",
+   "The tool is made by Max Howell, the creator of Homebrew."
+  ],
+  "opinion": "Atomic Vault has worked incredibly well as a way to control AI access to API keys.",
+  "tags": []
  }
 ]

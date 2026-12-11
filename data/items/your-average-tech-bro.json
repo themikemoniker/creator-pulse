@@ -14,5 +14,22 @@
   ],
   "opinion": "He says any of these workflows can be done in whichever AI agent a person prefers.",
   "tags": []
+ },
+ {
+  "id": "yt-bbxprJHH-5U",
+  "kind": "video",
+  "title": "4 Things I Wish I Knew Before Quitting My Job to Build My Own Apps",
+  "url": "https://www.youtube.com/watch?v=bbxprJHH-5U",
+  "published": "2026-12-07T18:19:10.000Z",
+  "source": "transcript",
+  "summary": "A creator reflects on a year after quitting a Big Tech software engineering job to build their own apps and media business. They share four lessons: expect it to take much longer, set up proper business structure and finances, use input-based rather than outcome-based goals, and find a community. The video is sponsored by Grokbot, which the creator uses as an AI agent to handle bookkeeping and retirement contributions.",
+  "points": [
+   "Building a business takes much longer than expected. The creator's first apps earned almost nothing, and they reached about $10K/month recurring revenue only around app 14 or 15.",
+   "Consider an S corp once you have traction, since it is tax-advantageous. Track expenses for write-offs and use a solo 401k for retirement.",
+   "Set input-based goals you control, such as shipping code and marketing every day, instead of outcome goals like revenue or user counts.",
+   "Find a community of people on a similar path, online or in person, and consider finding a co-founder, because solo founding is isolating."
+  ],
+  "opinion": "The creator says an AI agent acting as their CFO, handling expenses and retirement contributions, is a life changer, and that they are addicted to the sponsor's product Grokbot.",
+  "tags": []
  }
 ]

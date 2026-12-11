@@ -15,5 +15,24 @@
   ],
   "opinion": "He argues people should stop building custom deployments for their AI second brains and use his hosted service, which he says is ready to use despite being in alpha.",
   "tags": []
+ },
+ {
+  "id": "yt-CKlWmLQtst0",
+  "kind": "video",
+  "title": "How Do You Share Your AI Folder With Your Whole Team? EdubaWare Is Live",
+  "url": "https://www.youtube.com/watch?v=CKlWmLQtst0",
+  "published": "2026-12-10T22:06:20.000Z",
+  "source": "transcript",
+  "summary": "The creator announces that their platform (titled EdubaWare in the video, and referred to by several spellings in the transcript) entered open alpha on December 10 and walks through signup, uploading a zip of a folder structure, and deploying it as a shared workspace. The platform lets teams chat with an AI agent over shared files, manage per-user permissions and invites, version templates, and connect models, secrets, and MCP servers.",
+  "points": [
+   "Upload a zip of folders and files to deploy it as a workspace that multiple invited people can chat with, with per-workspace permissions and versioning.",
+   "Pricing is per org rather than per seat at two tiers ($49 and $149), with a 14-day free trial and a stated allowance of credits; users can bring their own API key to avoid platform AI charges.",
+   "Users can mix models, including their own API keys from various providers, within the same chat, and can add secrets and custom MCP servers per workspace.",
+   "The creator warns it is alpha, so it may slow down or crash, and asks viewers to test it, report issues, and request features via the Discord."
+  ],
+  "opinion": "The creator thinks people should be able to share their AI folder setups with teams and sell access to them through the platform.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

@@ -17,5 +17,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-epWzsTTrEBQ",
+  "kind": "short",
+  "title": "Claude's New Rules of How to ACTUALLY Prompt it",
+  "url": "https://www.youtube.com/shorts/epWzsTTrEBQ",
+  "published": "2026-12-09T17:29:42.000Z",
+  "source": "transcript",
+  "summary": "The speaker summarizes guidance from Anthropic that tested common prompt habits and found some make Claude more costly without improving results. They list four changes: verify once at the end, raise effort before adding instructions, give goals instead of scripts, and set time or token limits.",
+  "points": [
+   "Telling Claude to double-check every task made it about 23% more expensive, and a reviewer on every step made it about 89% more expensive with no accuracy gain.",
+   "Give a clear finish line and check at the end rather than between steps.",
+   "Raise the effort setting before adding more instructions.",
+   "Describe the goal, why it matters, and what done looks like, and script steps only when order matters. Setting time or token budgets lets Opus delegate to subagents."
+  ],
+  "opinion": "This is a big deal, and the speaker is changing their own Claude setup based on the findings.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

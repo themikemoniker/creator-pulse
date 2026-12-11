@@ -17,5 +17,22 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-fpjDwg-1ATA",
+  "kind": "video",
+  "title": "I think I'm addicted to Neon",
+  "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
+  "published": "2026-12-09T13:00:35.000Z",
+  "source": "transcript",
+  "summary": "Theo describes switching from skepticism to heavy daily use of the Gemini 4 Neon model, which now produces over half his merged T3 Code pull requests. He walks through its strengths in long-running performance and optimization work, including a bytes-over-the-wire reduction and a mobile speedup, and notes where it falls short, such as stopping early or getting distracted. The video also includes a sponsored segment for CodeRabbit's security scans.",
+  "points": [
+   "Neon wrote about 87,000 merged lines in T3 Code since release, versus about 30K from Fable and 13K from Opus.",
+   "A performance task on bytes over the wire produced 16 PRs in about 3 hours, reaching a 69.1% total wire-byte reduction; all were merged after some refinement.",
+   "For a mobile performance push, Neon first built a way to measure, then ran for 12 hours and reached an 86% improvement across platforms, after Fable had plateaued near 20-30%.",
+   "The model can stop early or drift when unrelated messages enter its context, so Theo keeps long runs clean and sends feedback from a separate thread."
+  ],
+  "opinion": "He is blown away that a smaller Gemini model can make performance improvements in real codebases that he has not seen from any other model.",
+  "tags": []
  }
 ]

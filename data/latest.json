@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T06:26:03.054Z",
+ "generatedAt": "2026-12-11T06:29:56.666Z",
  "windowHours": 48,
  "items": [
   {
@@ -35,6 +35,16 @@
    "tags": []
   },
   {
+   "id": "web-20a923da5f83",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "sqlite-utils 4.3",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "published": "2026-12-10T23:17:18.000Z",
+   "summary": "sqlite-utils 4.3 adds a CLI option to write schema changes to a migrations.py file instead of applying them directly. The author demonstrates this with create-table and add-column, then applies the saved migrations with the migrate command.",
+   "tags": []
+  },
+  {
    "id": "yt-ezpYhIwBVDU",
    "creator": "Jake Van Clief",
    "kind": "short",
@@ -43,6 +53,18 @@
    "published": "2026-12-10T22:39:22.000Z",
    "summary": "The creator promotes chat.aduba.io, a service where you zip a folder such as a second-brain or LLM wiki, upload it, and deploy it to others with user management, permissions, and access controls. He says you can bring your own API key and that the service is in alpha.",
    "tags": []
+  },
+  {
+   "id": "yt-CKlWmLQtst0",
+   "creator": "Jake Van Clief",
+   "kind": "video",
+   "title": "How Do You Share Your AI Folder With Your Whole Team? EdubaWare Is Live",
+   "url": "https://www.youtube.com/watch?v=CKlWmLQtst0",
+   "published": "2026-12-10T22:06:20.000Z",
+   "summary": "The creator announces that their platform (titled EdubaWare in the video, and referred to by several spellings in the transcript) entered open alpha on December 10 and walks through signup, uploading a zip of a folder structure, and deploying it as a shared workspace. The platform lets teams chat with an AI agent over shared files, manage per-user permissions and invites, version templates, and connect models, secrets, and MCP servers.",
+   "tags": [
+    "harnesses"
+   ]
   },
   {
    "id": "yt-Fd7MnS-TzPI",
@@ -62,6 +84,16 @@
    "url": "https://www.youtube.com/shorts/ZBxAyN-ex8s",
    "published": "2026-12-10T21:00:15.000Z",
    "summary": "The speaker tells people to stop calling themselves full-stack engineers just because the title once paid well. He says the industry is being reorganized because writing code, a core part of the software lifecycle, has been largely removed.",
+   "tags": []
+  },
+  {
+   "id": "yt-nYWAxlgWXec",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Real spill on paying for AI infrastructure #shorts",
+   "url": "https://www.youtube.com/shorts/nYWAxlgWXec",
+   "published": "2026-12-10T20:41:39.000Z",
+   "summary": "A very short, fragmentary clip joking about whether someone will really spend money on the speaker, followed by a remark about the mini bar. It does not describe AI infrastructure costs in any substance.",
    "tags": []
   },
   {
@@ -110,6 +142,26 @@
    "tags": [
     "harnesses"
    ]
+  },
+  {
+   "id": "yt-L_qBgNj7Aso",
+   "creator": "Christian Johnston",
+   "kind": "short",
+   "title": "How to Prevent AI Psychosis: One Word Can Shift ChatGPT's Answer",
+   "url": "https://www.youtube.com/shorts/L_qBgNj7Aso",
+   "published": "2026-12-10T17:04:29.000Z",
+   "summary": "The speaker argues that chatbots work by predicting the next word, so a single word in a prompt can shift the answer a lot, and this bias can lead to harmful advice and even AI psychosis. They suggest using an anti-bias skill and sharing the warning with others.",
+   "tags": []
+  },
+  {
+   "id": "yt-8iSxloz08gQ",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "3,000 Job Applicants a Day Doesn't Mean 3,000 Strong Candidates",
+   "url": "https://www.youtube.com/shorts/8iSxloz08gQ",
+   "published": "2026-12-10T15:00:21.000Z",
+   "summary": "The speaker says an entry-level graduate software engineering role received about 3,000 applications a day. They argue that a large applicant count reflects volume, not candidate quality.",
+   "tags": []
   },
   {
    "id": "yt-iVo-6Zs7DA0",
@@ -164,6 +216,48 @@
    "tags": []
   },
   {
+   "id": "yt-uUGLSvWXkAA",
+   "creator": "NeuralNine",
+   "kind": "short",
+   "title": "Most Important Skills For AI/ML Engineering Jobs",
+   "url": "https://www.youtube.com/shorts/uUGLSvWXkAA",
+   "published": "2026-12-09T20:57:15.000Z",
+   "summary": "The speaker aggregates AI and ML job listings and finds Python is the most requested skill, appearing in 73% of them. Many of the top skills relate to LLMs, AI agents, deployment, and evaluation rather than classical ML.",
+   "tags": []
+  },
+  {
+   "id": "yt-sKZ2dFLcuWE",
+   "creator": "Dietcode",
+   "kind": "video",
+   "title": "Attention Is All You Need, Explained Simply | AI Terms Ep 03",
+   "url": "https://www.youtube.com/watch?v=sKZ2dFLcuWE",
+   "published": "2026-12-09T18:14:47.000Z",
+   "summary": "A beginner video explaining the 2017 paper \"Attention Is All You Need\" and its attention score. It uses the pronoun ambiguity in \"Aryan gave Irshad his laptop because his laptop was broken\" to show why a model needs to know which word influences which. It walks through query, key, and value matrices with a worked matrix example.",
+   "tags": []
+  },
+  {
+   "id": "yt-kgyrjT11OJc",
+   "creator": "George Wang (snackoverflowgeorge)",
+   "kind": "short",
+   "title": "Your API keys in .env?",
+   "url": "https://www.youtube.com/shorts/kgyrjT11OJc",
+   "published": "2026-12-09T17:57:04.000Z",
+   "summary": "The speaker says keeping API keys in a gitignored .env file is not enough when an AI agent needs access. They recommend Atomic Vault, a macOS CLI by Max Howell (creator of Homebrew), which requires the user to approve before the AI can use API keys.",
+   "tags": []
+  },
+  {
+   "id": "yt-epWzsTTrEBQ",
+   "creator": "Nate Herk",
+   "kind": "short",
+   "title": "Claude's New Rules of How to ACTUALLY Prompt it",
+   "url": "https://www.youtube.com/shorts/epWzsTTrEBQ",
+   "published": "2026-12-09T17:29:42.000Z",
+   "summary": "The speaker summarizes guidance from Anthropic that tested common prompt habits and found some make Claude more costly without improving results. They list four changes: verify once at the end, raise effort before adding instructions, give goals instead of scripts, and set time or token limits.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
    "id": "yt-aJn5xVMKpGc",
    "creator": "Wanderloots",
    "kind": "video",
@@ -174,6 +268,16 @@
    "tags": [
     "harnesses"
    ]
+  },
+  {
+   "id": "yt-fpjDwg-1ATA",
+   "creator": "Theo (t3.gg)",
+   "kind": "video",
+   "title": "I think I'm addicted to Neon",
+   "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
+   "published": "2026-12-09T13:00:35.000Z",
+   "summary": "Theo describes switching from skepticism to heavy daily use of the Gemini 4 Neon model, which now produces over half his merged T3 Code pull requests. He walks through its strengths in long-running performance and optimization work, including a bytes-over-the-wire reduction and a mobile speedup, and notes where it falls short, such as stopping early or getting distracted. The video also includes a sponsored segment for CodeRabbit's security scans.",
+   "tags": []
   }
  ]
 }

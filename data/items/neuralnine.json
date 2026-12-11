@@ -14,5 +14,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-uUGLSvWXkAA",
+  "kind": "short",
+  "title": "Most Important Skills For AI/ML Engineering Jobs",
+  "url": "https://www.youtube.com/shorts/uUGLSvWXkAA",
+  "published": "2026-12-09T20:57:15.000Z",
+  "source": "transcript",
+  "summary": "The speaker aggregates AI and ML job listings and finds Python is the most requested skill, appearing in 73% of them. Many of the top skills relate to LLMs, AI agents, deployment, and evaluation rather than classical ML.",
+  "points": [
+   "Python appears in 73% of the listings and is the top requirement.",
+   "LLMs, AI agents, model deployment, and model evaluation rank highly.",
+   "Local LLM deployment is mentioned as a common deployment skill.",
+   "Classical ML tools like PyTorch and TensorFlow are less emphasized than LLM work."
+  ],
+  "opinion": "The definition of a machine learning engineer has shifted to also mean an agentic AI engineer.",
+  "tags": []
  }
 ]

@@ -17,5 +17,22 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-L_qBgNj7Aso",
+  "kind": "short",
+  "title": "How to Prevent AI Psychosis: One Word Can Shift ChatGPT's Answer",
+  "url": "https://www.youtube.com/shorts/L_qBgNj7Aso",
+  "published": "2026-12-10T17:04:29.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that chatbots work by predicting the next word, so a single word in a prompt can shift the answer a lot, and this bias can lead to harmful advice and even AI psychosis. They suggest using an anti-bias skill and sharing the warning with others.",
+  "points": [
+   "A word like basketball or music in the prompt can sharply change which answer the model predicts.",
+   "Biased prompt framing can push a user toward delusional thinking and poor life decisions.",
+   "Recommends an anti-bias skill that teaches the AI to reduce bias in its responses.",
+   "Advises sharing the warning with people who might be making big decisions based on chatbot advice."
+  ],
+  "opinion": "Because chatbots are prediction machines, they become dangerous when used incorrectly for personal or medical decisions.",
+  "tags": []
  }
 ]

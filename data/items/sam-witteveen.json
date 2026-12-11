@@ -15,5 +15,22 @@
   ],
   "opinion": "For most document-ingestion work, the 500M should be the default, with the 2B used only for hard or important pages.",
   "tags": []
+ },
+ {
+  "id": "yt-Fz2aDazr-B4",
+  "kind": "video",
+  "title": "Unlimited SVG - Every Line is Code",
+  "url": "https://www.youtube.com/watch?v=Fz2aDazr-B4",
+  "published": "2026-12-06T14:00:13.000Z",
+  "source": "transcript",
+  "summary": "The creator demos Baidu's Unlimited SVG, an MIT-licensed open-weights model (about 3B total parameters, about 0.5B active) built on DeepSeek OCR, that redraws images such as CAD drawings, floor plans, and logos as editable, layered SVG code. He runs it on a GB300 through a small UI he built that pads inputs, streams the SVG, and checks whether the output is valid XML. He notes that it works well on diagrams and logos but gives stylized results on photos, and that Baidu's technical report and training-data details are still pending.",
+  "points": [
+   "The model pairs a DeepSeek OCR-style encoder that compresses a 2048x2048 image into about 1,024 vision tokens with a sparse mixture-of-experts decoder that writes SVG quickly.",
+   "Baidu recommends a temperature of 0 to 0.3 for drawings and diagrams.",
+   "Practical issues: inputs are padded to square so the viewBox needs cropping, and duplicate element IDs can make stricter renderers drop parts of a drawing, so previewing in a browser helps.",
+   "For batch use, serving the model through vLLM and pointing it at a folder is the suggested route."
+  ],
+  "opinion": "The bigger idea is that the OCR-style compression trick works for more than reading text, and it could extend to other structured code output such as robot mapping.",
+  "tags": []
  }
 ]

@@ -15,5 +15,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-R8wQNWGAOM0",
+  "kind": "short",
+  "title": "Nano Banana 3.0",
+  "url": "https://www.youtube.com/shorts/R8wQNWGAOM0",
+  "published": "2026-12-08T17:10:02.000Z",
+  "source": "transcript",
+  "summary": "The speaker describes Google's Nano Banana 3 as an image model that can also decompose a flat picture into editable layers. It also supports mask-based edits, spatial reasoning, text that follows surfaces, and exact brand colors.",
+  "points": [
+   "Splits a flat image into layers such as sky, hills, and person for separate editing.",
+   "Masks let edits target a single object.",
+   "Edits stay spatially consistent, such as reflections and lighting updating when objects move.",
+   "Text can bend with surfaces, and brand colors, fonts, and transparent-background stickers are supported."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

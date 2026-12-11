@@ -14,5 +14,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-sKZ2dFLcuWE",
+  "kind": "video",
+  "title": "Attention Is All You Need, Explained Simply | AI Terms Ep 03",
+  "url": "https://www.youtube.com/watch?v=sKZ2dFLcuWE",
+  "published": "2026-12-09T18:14:47.000Z",
+  "source": "transcript",
+  "summary": "A beginner video explaining the 2017 paper \"Attention Is All You Need\" and its attention score. It uses the pronoun ambiguity in \"Aryan gave Irshad his laptop because his laptop was broken\" to show why a model needs to know which word influences which. It walks through query, key, and value matrices with a worked matrix example.",
+  "points": [
+   "Earlier sequence models like RNNs struggled with ambiguous sentences, since the model needs to know which other word influences each word.",
+   "Token embeddings are multiplied by three weight matrices (WQ, WK, WV) to produce Query, Key, and Value matrices. The weights start random and are adjusted through backpropagation.",
+   "Attention is computed as softmax(Q times K transpose, divided by the square root of dk) times V, giving a grid of how strongly each word relates to every other word.",
+   "The square root scaling keeps the scores from getting too large, and softmax turns each row into values between zero and one that sum to one."
+  ],
+  "opinion": "The 2017 attention paper changed history, and attention is how LLMs learn to understand the context of a sentence.",
+  "tags": []
  }
 ]
