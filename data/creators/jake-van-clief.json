@@ -1,0 +1,61 @@
+{
+ "overview": "Jake Van Clief argues that AI work is mostly about organizing knowledge and judgment rather than building complex systems. He favors simple folder and markdown structures that any model can read, and he sees value in sharing those setups with teams. Most of his recent items also promote his own hosted platform, so his views on it come from a product owner.",
+ "opinions": [
+  {
+   "text": "Agents are mostly a waste of time for most people. Organizing work into files and folders that a model can navigate is usually the better approach.",
+   "ids": [
+    "yt-KLRIjQHptxo"
+   ]
+  },
+  {
+   "text": "People should stop building custom deployments for their AI second brains and use a hosted service to share them. He is promoting his own alpha platform for this.",
+   "ids": [
+    "yt-ezpYhIwBVDU",
+    "yt-CKlWmLQtst0"
+   ]
+  },
+  {
+   "text": "Teams should be able to share AI folder setups and sell access to them, with per-user permissions and versioned templates.",
+   "ids": [
+    "yt-CKlWmLQtst0",
+    "yt-KLRIjQHptxo"
+   ]
+  },
+  {
+   "text": "Writing prompts and building AI workflows is already programming at a higher level of abstraction. People should learn software fundamentals rather than AI-specific skills.",
+   "ids": [
+    "yt-6zrkJr0UfD4"
+   ]
+  },
+  {
+   "text": "The underlying AI is mostly solved. What people pay for is a person's judgment about when and why to apply tools like MCP.",
+   "ids": [
+    "yt-o-OjcmQGcbU"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "The hosted service at chat.aduba.io takes a zipped folder (such as a second-brain or LLM wiki), deploys it with user management and access controls, and allows a bring-your-own API key. It is in alpha.",
+   "id": "yt-ezpYhIwBVDU"
+  },
+  {
+   "text": "A root agents.md file that maps a folder and points the model to the right files is presented as a way to replace many agent workflows. The pattern works with any model, including a shared Google Drive folder.",
+   "id": "yt-KLRIjQHptxo"
+  },
+  {
+   "text": "The EdubaWare platform (also spelled several other ways in the transcript) entered open alpha on December 10. It supports chat over shared files, per-user permissions and invites, versioned templates, and connections for models, secrets, and MCP servers.",
+   "id": "yt-CKlWmLQtst0"
+  },
+  {
+   "text": "Writing prompts and markdown instruction files is framed as programming at a higher level of abstraction, so fundamentals matter more than AI-specific skills.",
+   "id": "yt-6zrkJr0UfD4"
+  },
+  {
+   "text": "Differentiation comes from the judgment behind AI use, such as deciding where and why to use MCP, rather than from the model itself.",
+   "id": "yt-o-OjcmQGcbU"
+  }
+ ],
+ "itemCount": 5,
+ "builtAt": "2026-12-11T09:23:29.635Z"
+}

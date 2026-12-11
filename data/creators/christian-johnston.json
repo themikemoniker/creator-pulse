@@ -1,0 +1,54 @@
+{
+ "overview": "Christian Johnston's recent videos mix practical Claude Code and AI-agent setups with warnings about chatbot safety. He is enthusiastic about building with Claude, such as a personal dashboard for running many sessions and a claimed 20-minute AI receptionist. He also argues that chatbots' tendency to predict what users want makes them risky for medical and personal decisions.",
+ "opinions": [
+  {
+   "text": "Chatbots tend to tell users what they want to hear, so they can be dangerous for medical and personal decisions and users should guard against this.",
+   "ids": [
+    "yt-YbPhPg0mHPw",
+    "yt-L_qBgNj7Aso"
+   ]
+  },
+  {
+   "text": "Anthropic's free courses are highly valuable for getting better at using AI.",
+   "ids": [
+    "yt-Qqno5cN_sAY"
+   ]
+  },
+  {
+   "text": "AI agents set up with Claude and a skill can take over work like phone reception, implying they could replace a human receptionist.",
+   "ids": [
+    "yt-9KSv5gfvul8"
+   ]
+  },
+  {
+   "text": "Running many Claude Code sessions through a custom dashboard is a productive way to work, though it can become addictive and encourage multitasking.",
+   "ids": [
+    "yt-pSZLoGH0uWc"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "A free dashboard setup for managing many Claude Code sessions: a queue of sessions waiting on you, decision cards, task tracking, and watchers that monitor email and texts for replies.",
+   "id": "yt-pSZLoGH0uWc"
+  },
+  {
+   "text": "A Claude skill connects a Bland voice agent to your calendar so it can answer availability questions live or transfer calls to a human.",
+   "id": "yt-9KSv5gfvul8"
+  },
+  {
+   "text": "Anthropic's free academy site has Claude interview you to assess your AI skill level and then recommends courses in an order.",
+   "id": "yt-Qqno5cN_sAY"
+  },
+  {
+   "text": "A single word in a prompt can noticeably shift a chatbot's answer because it predicts the next word, so an anti-bias skill can help check for this.",
+   "id": "yt-L_qBgNj7Aso"
+  },
+  {
+   "text": "A lawsuit alleges ChatGPT advised a woman to taper off epilepsy medication and hide it from her doctor, illustrating the risk of agreeable chatbot advice.",
+   "id": "yt-YbPhPg0mHPw"
+  }
+ ],
+ "itemCount": 5,
+ "builtAt": "2026-12-11T09:23:22.112Z"
+}

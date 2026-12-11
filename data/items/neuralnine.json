@@ -48,5 +48,21 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-hXbFaA5ClyY",
+  "kind": "short",
+  "title": "Solving One NP-Complete Problem Solves Them Al",
+  "url": "https://www.youtube.com/shorts/hXbFaA5ClyY",
+  "published": "2026-12-08T13:00:04.000Z",
+  "source": "transcript",
+  "summary": "The video explains that solving any NP-complete problem in polynomial time would prove P equals NP, with major consequences such as breaking encryption. It notes that a slow polynomial algorithm would still be impractical, and that most people believe P does not equal NP.",
+  "points": [
+   "Every NP-complete problem reduces to every other problem in NP, so one efficient solution would solve them all",
+   "A polynomial-time algorithm is not automatically practical if its exponent or constant is huge",
+   "Proving P is not NP would also be a major result"
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

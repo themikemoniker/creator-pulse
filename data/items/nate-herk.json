@@ -55,5 +55,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-7DuqiSJj5kA",
+  "kind": "video",
+  "title": "Nano Banana 3 Just Changed Claude Web Design Forever",
+  "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
+  "published": "2026-12-09T00:28:30.000Z",
+  "source": "transcript",
+  "summary": "The creator shows how he uses Google's image model (which he calls Nano Banana 3) to split a photo into transparent depth layers that can be isolated, recolored, and animated. He pairs it with Claude Code and a \"ScrollCraft\" skill to build scroll-driven, layered websites, and he promotes his paid community and a free skill and SOP. The video also demos consistent product shots from a few phone photos.",
+  "points": [
+   "Claude Code calls the image model through a Google AI Studio API key stored in a .env file, then builds the layered site from the generated layers.",
+   "The model can isolate individual elements (subject, rocks, background, props) so each can be recolored or swapped without changing the rest.",
+   "Generated layers are transparent PNGs that line up to the pixel, so depth and scroll animations can be added without manual masking.",
+   "The creator says the model is not cheap but is worth it for reusable brand assets, and warns against AI-enhanced product images that misrepresent the product."
+  ],
+  "opinion": "He thinks these image models unlock big opportunities for creators and brands, as long as the output still reflects the real product and the creator's own taste so it does not look like slop.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

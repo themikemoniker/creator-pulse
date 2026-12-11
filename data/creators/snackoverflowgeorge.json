@@ -1,0 +1,55 @@
+{
+ "overview": "George Wang (snackoverflowgeorge) makes short videos about building with AI coding agents. Across these four recent items, they are enthusiastic about AI taking on more of the software workflow, from incident response to code review. They also think agent setups are often over-engineered and that security for API keys needs tighter controls than typical developer habits provide.",
+ "opinions": [
+  {
+   "text": "Many current coding-agent skills and instruction sets will become obsolete as models improve, because they over-instruct the agent and go against the bitter lesson.",
+   "ids": [
+    "yt-wtee1ifKDbA"
+   ]
+  },
+  {
+   "text": "AI agents should earn production responsibility gradually: start by running alongside an engineer, then handle routine alerts, and escalate only when root cause can't be found.",
+   "ids": [
+    "yt-9aeOhs3EvxM"
+   ]
+  },
+  {
+   "text": "Gitignored .env files are not enough protection once an AI agent needs API keys; access should require explicit user approval.",
+   "ids": [
+    "yt-kgyrjT11OJc"
+   ]
+  },
+  {
+   "text": "Engineers can ship high-quality code without reading every line by layering a PRD skill, adversarial reviews, project-specific eval agents with a rubric, and browser-based UI testing loops.",
+   "ids": [
+    "yt-_5u-ZI0k0Ao"
+   ]
+  },
+  {
+   "text": "Atomic Vault has worked very well as a way to control AI access to API keys.",
+   "ids": [
+    "yt-kgyrjT11OJc"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Comparison of three coding-agent skill repos (Addy Osmani, Lauren Tanner, Matt Pocock), with the argument that over-instructing agents will make many skills obsolete.",
+   "id": "yt-wtee1ifKDbA"
+  },
+  {
+   "text": "A four-step AI code review workflow combining a PRD skill, adversarial review skills, project-specific eval agents with a rubric, and a Playwright/Puppeteer UI test loop.",
+   "id": "yt-_5u-ZI0k0Ao"
+  },
+  {
+   "text": "Atomic Vault, a macOS CLI by Max Howell, requires user approval before an AI agent can use API keys.",
+   "id": "yt-kgyrjT11OJc"
+  },
+  {
+   "text": "Resolve AI, an SRE agent that traces production errors to specific code changes and can escalate only when it cannot find the root cause.",
+   "id": "yt-9aeOhs3EvxM"
+  }
+ ],
+ "itemCount": 4,
+ "builtAt": "2026-12-11T09:24:01.919Z"
+}

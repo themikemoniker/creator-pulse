@@ -1,5 +1,21 @@
 [
  {
+  "id": "yt-5NzlUUIM_ZI",
+  "kind": "short",
+  "title": "Job Hunting Is a Pain. I Built AI to Automate Most of It.",
+  "url": "https://www.youtube.com/shorts/5NzlUUIM_ZI",
+  "published": "2026-12-11T09:00:31.000Z",
+  "source": "transcript",
+  "summary": "The creator built a tool for his wife to job hunt from the US into Europe. It scrapes job boards by location and role, ranks matching postings, and rewrites her resume with keywords tuned for each company's listing.",
+  "points": [
+   "Scrapes listings that match location and job criteria",
+   "Returns an ordered list of postings ranked by how closely they match",
+   "Rewrites the resume for each specific job and company"
+  ],
+  "opinion": "AI can automate most of the job hunting process.",
+  "tags": []
+ },
+ {
   "id": "yt-ZBxAyN-ex8s",
   "kind": "short",
   "title": "Stop Calling Yourself a Full-Stack Engineer",

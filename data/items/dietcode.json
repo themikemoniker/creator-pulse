@@ -48,5 +48,22 @@
   ],
   "opinion": "",
   "tags": []
+ },
+ {
+  "id": "yt-SWKBdgT4sjI",
+  "kind": "video",
+  "title": "Tokens, Tokenization & BPE, Explained Simply | AI Terms Ep 02",
+  "url": "https://www.youtube.com/watch?v=SWKBdgT4sjI",
+  "published": "2026-12-08T17:57:39.000Z",
+  "source": "transcript",
+  "summary": "A beginner explainer on tokens and tokenization for LLMs, arguing that splitting text purely on whitespace leads to an unmanageably large vocabulary, while splitting into single characters loses context. It walks through Byte Pair Encoding (BPE) using the words hug, hugs, bug, and bugs, showing how frequently occurring character pairs get merged into tokens. It also notes that tokenizers can carry bias toward the language they were built on.",
+  "points": [
+   "Whitespace tokenization makes the vocabulary explode, since every word form (successful, success, full) needs its own token.",
+   "Character-level tokenization keeps the vocabulary small but gives the model too little context to learn meaningful relationships.",
+   "BPE repeatedly merges the most frequent adjacent pairs, so common fragments become tokens and the leftover 's' ends up encoding plurality.",
+   "Tokenizers can be biased toward the language they were trained on, so other languages may be represented less well."
+  ],
+  "opinion": "",
+  "tags": []
  }
 ]

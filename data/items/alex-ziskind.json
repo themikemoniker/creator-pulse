@@ -48,5 +48,24 @@
   ],
   "opinion": "The ring topology itself is fine; the real limit is software that assumes a direct link to every box, and since most of his workloads run faster or equally on the switch, he plans to keep using it.",
   "tags": []
+ },
+ {
+  "id": "yt-TX-9duOkdIg",
+  "kind": "video",
+  "title": "NVIDIA’s 96GB GPU Has 4 Cheaper Cards to Beat",
+  "url": "https://www.youtube.com/watch?v=TX-9duOkdIg",
+  "published": "2026-11-28T16:53:46.000Z",
+  "source": "transcript",
+  "summary": "The video tests five NVIDIA RTX Pro Blackwell cards (16 GB to 96 GB) on local LLM chat, video generation, multi-user serving, and power use. It finds that extra memory mostly adds room for more concurrent users and agents rather than running new models, and that extra CUDA cores mainly speed up prompt processing. The creator concludes the 32 GB RTX Pro 4500 is the sweet spot for a single developer.",
+  "points": [
+   "When a model doesn't fully fit in VRAM, the overflow goes to system RAM and runs much slower: a 27B dense model ran at about 12.9 tokens/s on the 16 GB card versus 32.3 on the 24 GB card.",
+   "The 32 GB RTX Pro 4500 was the first card to finish the full video assignment entirely on the GPU, and it ran the 27B model at 8-bit.",
+   "Memory scales concurrency: the number of coding-agent sessions on a 9B model rose from 2 on 16 GB to 38 on 96 GB, and time to first token for 64 simultaneous users dropped sharply on larger cards.",
+   "Larger cards used more power per token; for single-user chat the 96 GB card produced roughly a third less text per unit of energy than the smaller cards."
+  ],
+  "opinion": "For one developer the RTX Pro 4500 is a reasonable place to stop, but spending more is justified for heavy agent use or a team sharing one card.",
+  "tags": [
+   "gpu-16gb"
+  ]
  }
 ]

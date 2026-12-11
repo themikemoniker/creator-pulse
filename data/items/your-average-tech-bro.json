@@ -50,5 +50,21 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-fH6eXqrTJFQ",
+  "kind": "short",
+  "title": "The Tech Stack I'm Using to Build My New App Glendy (Ep. 1)",
+  "url": "https://www.youtube.com/shorts/fH6eXqrTJFQ",
+  "published": "2026-12-03T14:56:56.000Z",
+  "source": "transcript",
+  "summary": "The creator explains the stack for Glendy, an open-source app that turns videos into carousels for creators. He picked T3 Stack Start and Cloudflare to keep the app easy to self-host, and wants users to set it up with an AI agent from a prompt.",
+  "points": [
+   "T3 Stack Start is less tied to a single hosting provider than Next.js, which runs best on Vercel",
+   "Cloudflare offers D1, R2 with zero egress fees, and Workflows, and the creator estimates self-hosting at around $5 a month",
+   "AI tools reduce the need to pay for managed platform abstractions like Vercel or Supabase"
+  ],
+  "opinion": "With AI this capable, he would rather pay for cheap raw hardware than for managed platform wrappers.",
+  "tags": []
  }
 ]

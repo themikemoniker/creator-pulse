@@ -70,5 +70,21 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-o-OjcmQGcbU",
+  "kind": "short",
+  "title": "They are not paying for better AI. They pay for your opinion.",
+  "url": "https://www.youtube.com/shorts/o-OjcmQGcbU",
+  "published": "2026-12-09T15:08:23.000Z",
+  "source": "transcript",
+  "summary": "The creator argues that people pay for someone's opinion on how and when to apply AI, not for a better AI system, since the underlying AI is mostly solved. He says differentiation comes from judgment about where and why to use tools like MCP.",
+  "points": [
+   "Building MCP servers is well understood; the open question is where, why and when to use them",
+   "Opinions about what 'best' means for a specific problem are what make a product stand out",
+   "Restrictive opinions, such as avoiding sharing data with Claude, can make a product less valuable"
+  ],
+  "opinion": "The AI itself has mostly been figured out, and what people really pay for is a person's opinion on how to use it.",
+  "tags": []
  }
 ]

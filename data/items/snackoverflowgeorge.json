@@ -51,5 +51,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-_5u-ZI0k0Ao",
+  "kind": "short",
+  "title": "My 4-step AI code review",
+  "url": "https://www.youtube.com/shorts/_5u-ZI0k0Ao",
+  "published": "2026-12-07T19:46:21.000Z",
+  "source": "transcript",
+  "summary": "The creator describes a four-step AI code review process that keeps code quality high without reading the code himself. It combines a PRD skill for architecture, adversarial review skills, project-specific eval agents with a rubric, and a loop where a coding agent and an eval agent test the UI with Playwright or Puppeteer.",
+  "points": [
+   "Start big architecture changes with a PRD skill so both the human and the agent can read the design",
+   "Use adversarial review skills to simplify and remove bloat from the code",
+   "Build project-specific eval agents with rubrics covering the project's vision, in a separate context window from the coding agent",
+   "Run a coding agent and eval agent in a loop with browser automation to test user flows end to end"
+  ],
+  "opinion": "This workflow has helped him catch most UI bugs before he tests them manually.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

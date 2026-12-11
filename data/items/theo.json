@@ -53,5 +53,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-DkNUoPbqdQ4",
+  "kind": "video",
+  "title": "Your prompts should feel delusional",
+  "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
+  "published": "2026-12-05T19:50:15.000Z",
+  "source": "transcript",
+  "summary": "The creator argues that coding agents should be given deliberately ambitious, almost \"delusional\" prompts, such as deleting half a codebase or cutting data transfer by 80%. He shares real examples from his T3 Code project where these prompts produced merged or near-merged PRs, including a large test purge, a 85% reduction in data sent to the app, and a 86% speedup in app resume. The video also covers sponsor content for Blacksmith CI, which is not summarized here.",
+  "points": [
+   "Bold, exploratory prompts can yield real wins, such as a test purge that removed about 260,000 lines with no user-facing issues.",
+   "Agents need ways to verify their own work, like end-to-end testing, benchmarks, and evals built from real failing threads, before they can safely attempt big changes.",
+   "A huge exploratory PR can still be valuable as a reference: a follow-up agent can distill its biggest wins into a small, mergeable PR.",
+   "Wording like \"bold\" or \"don't be scared of boiling the ocean\" signals to the model that it can take bigger risks."
+  ],
+  "opinion": "He believes agents can handle far more absurd, complex work than most people ask of them, and that not pushing them harder is irresponsible.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

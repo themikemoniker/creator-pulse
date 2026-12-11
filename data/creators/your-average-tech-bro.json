@@ -1,0 +1,56 @@
+{
+ "overview": "The creator's recent videos mix practical AI-agent workflows with sponsored promotion, mostly for Grokbot and Warp Factory. They are enthusiastic about agents handling bookkeeping, personal admin, and code generation, and they frame software engineering as shifting toward building the systems that let agents write code. Their stance on self-hosting and cheap hardware versus managed platforms is also visible in their Glendy app stack.",
+ "opinions": [
+  {
+   "text": "The software engineer's job is shifting from reading and writing every line of code to building the system (a 'factory') that lets AI agents write code safely.",
+   "ids": [
+    "yt-ctyItRhqijc"
+   ]
+  },
+  {
+   "text": "AI agents can take over personal and business admin, such as bookkeeping and retirement contributions, and the creator describes an agent acting as their CFO as life-changing.",
+   "ids": [
+    "yt-bbxprJHH-5U"
+   ]
+  },
+  {
+   "text": "Any of the agent workflows they show (finding addresses, filing complaints, stopping EV charging) can be built in whichever AI agent a person prefers; they are not tied to one product.",
+   "ids": [
+    "yt-2wq4faMntiY"
+   ]
+  },
+  {
+   "text": "With AI this capable, it is better to pay for cheap raw hardware and self-host than to pay for managed platform wrappers, and users should be able to set up the app with an AI agent from a prompt.",
+   "ids": [
+    "yt-fH6eXqrTJFQ"
+   ]
+  },
+  {
+   "text": "Their AI-related content is heavily tied to sponsors (Grokbot and Warp Factory), so their product recommendations should be weighed with that in mind.",
+   "ids": [
+    "yt-bbxprJHH-5U",
+    "yt-ctyItRhqijc"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Lesson from quitting a Big Tech engineering job to build apps: expect it to take much longer than planned, set up proper business structure and finances, and use input-based rather than outcome-based goals.",
+   "id": "yt-bbxprJHH-5U"
+  },
+  {
+   "text": "Warp Factory defines software factories as version-controlled code and works with Claude Code, Codex, or Warp's own harness, a concrete pattern for letting agents write code safely.",
+   "id": "yt-ctyItRhqijc"
+  },
+  {
+   "text": "Glendy's stack (T3 Stack Start and Cloudflare) was chosen to keep the open-source app easy to self-host, with setup done by an AI agent from a prompt.",
+   "id": "yt-fH6eXqrTJFQ"
+  },
+  {
+   "text": "Four personal agent uses are shown, including filing a restaurant refund complaint by email and stopping EV charging after four free hours.",
+   "id": "yt-2wq4faMntiY"
+  }
+ ],
+ "itemCount": 4,
+ "builtAt": "2026-12-11T09:23:48.546Z"
+}

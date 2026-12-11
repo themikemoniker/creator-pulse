@@ -51,5 +51,23 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-N-N3QkUw-4M",
+  "kind": "short",
+  "title": "Nemotron 3.5 Transcribe Turns 4 Speech Models Into 1",
+  "url": "https://www.youtube.com/shorts/N-N3QkUw-4M",
+  "published": "2026-12-03T15:30:18.000Z",
+  "source": "transcript",
+  "summary": "NVIDIA's Nemotron 3.5 Transcribe combines transcription, speaker diarization, translation and audio question answering in one open speech model, selected through plain-language prompts. The video claims it tops the Hugging Face English Open ASR leaderboard and has the lowest diarization error across 21 languages among 14 systems tested.",
+  "points": [
+   "Speaker labels are produced during transcription rather than in a separate pass",
+   "About 4 billion parameters are active, so it can run locally on many GPUs",
+   "Designed for recordings, not live streaming"
+  ],
+  "opinion": "",
+  "tags": [
+   "speech"
+  ]
  }
 ]

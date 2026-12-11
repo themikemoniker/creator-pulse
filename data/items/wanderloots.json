@@ -36,5 +36,24 @@
   "tags": [
    "harnesses"
   ]
+ },
+ {
+  "id": "yt-M5OkGrbBqFk",
+  "kind": "video",
+  "title": "How I Connect Google AI Studio To Every Agent (Keep Building Apps)",
+  "url": "https://www.youtube.com/watch?v=M5OkGrbBqFk",
+  "published": "2026-11-27T14:55:07.000Z",
+  "source": "transcript",
+  "summary": "The creator shows how to link a Google AI Studio app to GitHub with two-way sync, so the same project can be worked on in Antigravity, Codex, Claude Code, or Hermes and then pulled back into AI Studio. He demonstrates cloning the repo locally, passing a handoff file between agents, building a keyboard heat-map feature in Hermes, and pulling it back into AI Studio. He also covers sharing, publishing through Cloud Run, and deploying from GitHub with Vercel or Netlify.",
+  "points": [
+   "GitHub sync is now two-way, unlike the earlier one-way export to Antigravity, which does not sync back to the original AI Studio project.",
+   "Syncing through GitHub lets you spread work across agents and their separate quotas, and local models in Hermes can run without using any quota.",
+   "Shared local files let different agents read the same project state; the creator also uses a shared memory system (Hindsight) across agents.",
+   "Automated browser testing (TestRail) can run before pushing to GitHub, since AI Studio's built-in lint does not run such tests."
+  ],
+  "opinion": "He says Google AI Studio is one of the best ways to build apps and recommends it to beginners, and that it is always better to plan with an agent before executing.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]

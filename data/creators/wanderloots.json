@@ -1,0 +1,53 @@
+{
+ "overview": "Wanderloots makes hands-on videos about building with AI agents, mainly the Hermes agent and Google AI Studio. Their stated view is that an agent-first setup holds up as interfaces change, and that planning with an agent before executing works better. They also favor self-hosting one agent and reaching it from every device over cloud chat tools.",
+ "opinions": [
+  {
+   "text": "Building with an agent-first mindset produces a system that stays future-proof even when the UI changes. They argue the underlying architecture of Hermes stays the same while the interface gets redesigned.",
+   "ids": [
+    "yt-aJn5xVMKpGc"
+   ]
+  },
+  {
+   "text": "Self-hosting one agent and reaching it from every device is more useful than cloud chat tools. They say a single setup lets them control all their agents from a phone.",
+   "ids": [
+    "yt-6oRKoHsyxnE"
+   ]
+  },
+  {
+   "text": "Planning with an agent before executing is better than jumping straight into building.",
+   "ids": [
+    "yt-M5OkGrbBqFk"
+   ]
+  },
+  {
+   "text": "Google AI Studio is one of the best ways to build apps, and they recommend it to beginners.",
+   "ids": [
+    "yt-M5OkGrbBqFk"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "Hermes Agent 1.0's redesigned app renames sessions to chats, profiles to agents, cron jobs to routines, and gateways to machines, and adds cross-machine group chats and inbox-style filtering.",
+   "id": "yt-aJn5xVMKpGc"
+  },
+  {
+   "text": "To reach a self-hosted Hermes agent from a phone, serve Hermes web access over a Tailscale private network and add a username and password. A research task started on desktop then continues in sync on mobile.",
+   "id": "yt-6oRKoHsyxnE"
+  },
+  {
+   "text": "Linking a Google AI Studio app to GitHub with two-way sync lets the same project move between Antigravity, Codex, Claude Code, and Hermes, with a handoff file passed between agents.",
+   "id": "yt-M5OkGrbBqFk"
+  },
+  {
+   "text": "Apps built in AI Studio can be published through Cloud Run, or deployed from GitHub to Vercel or Netlify.",
+   "id": "yt-M5OkGrbBqFk"
+  },
+  {
+   "text": "The video includes a mapping of old Hermes features to their new UI locations, which helps existing users find where things moved.",
+   "id": "yt-aJn5xVMKpGc"
+  }
+ ],
+ "itemCount": 3,
+ "builtAt": "2026-12-11T09:23:55.940Z"
+}

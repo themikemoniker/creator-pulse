@@ -1,0 +1,65 @@
+{
+ "overview": "The creator \"exit node\" posts short takes on AI's effect on software careers and how engineers should use it. Their views center on AI automating routine work (including job hunting), skepticism about old engineering job titles as code-writing shifts, and a push to judge AI use by quality and deliberate process rather than output volume. They also argue that people should form their own AI opinions from their own workflows rather than borrowing from YouTubers.",
+ "opinions": [
+  {
+   "text": "AI can automate most of the job hunting process, from scraping and ranking postings to tailoring resumes for each listing.",
+   "ids": [
+    "yt-5NzlUUIM_ZI"
+   ]
+  },
+  {
+   "text": "Writing code has been largely removed from the software lifecycle, so traditional titles like 'full-stack engineer' no longer reflect the work and the industry is being reorganized.",
+   "ids": [
+    "yt-ZBxAyN-ex8s"
+   ]
+  },
+  {
+   "text": "Output volume is a poor measure of success when LLMs can generate huge code changes; quality, careful investigation, and improving processes matter more.",
+   "ids": [
+    "yt-tz--1ujOhGI"
+   ]
+  },
+  {
+   "text": "The key question is whether AI is used to be lazy or to make a real difference, and deliberate process should be valued over quantity.",
+   "ids": [
+    "yt-tz--1ujOhGI"
+   ]
+  },
+  {
+   "text": "People should form their own AI opinions based on their own agentic engineering workflow instead of borrowing views from YouTubers, since workflows differ and diverge the deeper you go.",
+   "ids": [
+    "yt-YVRjd5bpNHU"
+   ]
+  },
+  {
+   "text": "A large applicant count reflects volume rather than candidate quality; a graduate role drawing about 3,000 applications a day says little about how strong the pool is.",
+   "ids": [
+    "yt-8iSxloz08gQ"
+   ]
+  }
+ ],
+ "highlights": [
+  {
+   "text": "A creator built a tool for his wife's EU job search that scrapes boards by location and role, ranks postings, and tailors her resume keywords per listing.",
+   "id": "yt-5NzlUUIM_ZI"
+  },
+  {
+   "text": "A principal engineer argues that huge AI-generated code changes make output volume a misleading success metric, and that careful investigation and process improvement matter more.",
+   "id": "yt-tz--1ujOhGI"
+  },
+  {
+   "text": "The speaker urges engineers to stop calling themselves full-stack engineers, arguing that code-writing has been removed from much of the software lifecycle.",
+   "id": "yt-ZBxAyN-ex8s"
+  },
+  {
+   "text": "Around 3,000 daily applications for an entry-level graduate software role reflects volume, not candidate quality.",
+   "id": "yt-8iSxloz08gQ"
+  },
+  {
+   "text": "The speaker advises forming AI opinions from your own agentic workflow rather than adopting YouTubers' views.",
+   "id": "yt-YVRjd5bpNHU"
+  }
+ ],
+ "itemCount": 5,
+ "builtAt": "2026-12-11T09:23:42.955Z"
+}

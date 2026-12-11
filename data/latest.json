@@ -1,7 +1,27 @@
 {
- "generatedAt": "2026-12-11T06:37:47.125Z",
+ "generatedAt": "2026-12-11T09:24:01.921Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-5NzlUUIM_ZI",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Job Hunting Is a Pain. I Built AI to Automate Most of It.",
+   "url": "https://www.youtube.com/shorts/5NzlUUIM_ZI",
+   "published": "2026-12-11T09:00:31.000Z",
+   "summary": "The creator built a tool for his wife to job hunt from the US into Europe. It scrapes job boards by location and role, ranks matching postings, and rewrites her resume with keywords tuned for each company's listing.",
+   "tags": []
+  },
+  {
+   "id": "web-6e30fdad958f",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "published": "2026-12-11T08:30:19.000Z",
+   "summary": "Trail of Bits reported critical unpatched vulnerabilities in the orjson Python JSON library, and the maintainer did not release a fix. Anyone parsing untrusted JSON with it should act now.",
+   "tags": []
+  },
   {
    "id": "yt-tDE2FVehUw4",
    "creator": "Nate Herk",
@@ -171,6 +191,16 @@
    "url": "https://www.youtube.com/shorts/L_qBgNj7Aso",
    "published": "2026-12-10T17:04:29.000Z",
    "summary": "The speaker argues that chatbots work by predicting the next word, so a single word in a prompt can shift the answer a lot, and this bias can lead to harmful advice and even AI psychosis. They suggest using an anti-bias skill and sharing the warning with others.",
+   "tags": []
+  },
+  {
+   "id": "yt-7Us-S4qoEUA",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "This is your competition. Ask them what 2% of 100 is #shorts",
+   "url": "https://www.youtube.com/shorts/7Us-S4qoEUA",
+   "published": "2026-12-10T16:35:01.000Z",
+   "summary": "A short clip shows people in Miami failing to answer \"what's 2% of 100?\" The creator uses this to argue that basic skills are rare and that the competition is weaker than people assume.",
    "tags": []
   },
   {
@@ -394,6 +424,16 @@
    "tags": [
     "harnesses"
    ]
+  },
+  {
+   "id": "yt-o-OjcmQGcbU",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "They are not paying for better AI. They pay for your opinion.",
+   "url": "https://www.youtube.com/shorts/o-OjcmQGcbU",
+   "published": "2026-12-09T15:08:23.000Z",
+   "summary": "The creator argues that people pay for someone's opinion on how and when to apply AI, not for a better AI system, since the underlying AI is mostly solved. He says differentiation comes from judgment about where and why to use tools like MCP.",
+   "tags": []
   },
   {
    "id": "yt-fpjDwg-1ATA",

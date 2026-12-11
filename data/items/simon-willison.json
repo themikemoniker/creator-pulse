@@ -1,5 +1,20 @@
 [
  {
+  "id": "web-6e30fdad958f",
+  "kind": "post",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "published": "2026-12-11T08:30:19.000Z",
+  "source": "article",
+  "summary": "Trail of Bits reported critical unpatched vulnerabilities in the orjson Python JSON library, and the maintainer did not release a fix. Anyone parsing untrusted JSON with it should act now.",
+  "points": [
+   "Remove orjson or switch to the meteorjson fork",
+   "Check whether your dependencies pull in orjson, since many popular packages do, including vLLM, AutoGPT, Streamlit and DSPy"
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "web-64dd570942d2",
   "kind": "post",
   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",

@@ -49,5 +49,24 @@
   ],
   "opinion": "The creator calls the approach a very interesting idea but says it is a proof of concept whose results on larger models and longer sleep cycles remain unshown.",
   "tags": []
+ },
+ {
+  "id": "yt-aMRrKa24V84",
+  "kind": "video",
+  "title": "These AI Coding Habits Are Holding Frontier Models Back",
+  "url": "https://www.youtube.com/watch?v=aMRrKa24V84",
+  "published": "2026-12-07T14:00:30.000Z",
+  "source": "transcript",
+  "summary": "The video argues that habits developed for weaker AI models, like huge instruction files, approving every command, and watching agents closely, now hold frontier models back. It proposes moving those controls into the model, hard rules and sandboxing, automated verification, and a main orchestrator session. The creator frames the shift as humans moving from micromanaging agents to deciding what to build and reviewing what matters.",
+  "points": [
+   "Keep only the project facts an agent cannot discover by reading the files, and cut old reminders and all-caps rules that now cause unnecessary behavior.",
+   "Ask one question before automating: if the agent gets this wrong, can I undo it? Reversible actions can go to auto mode, while irreversible ones get hard deny rules enforced by the harness.",
+   "Run agents in an OS-level sandbox so that normal commands, such as tests running third-party code, cannot reach secrets or the network beyond what is allowed.",
+   "Set pass/fail checks such as hooks, CI, and a fresh-context review, since a session reviewing its own work rarely catches its own bugs."
+  ],
+  "opinion": "Stop micromanaging agents: human approval of every action is not the answer, and people should focus on deciding what to build and reviewing the risky changes.",
+  "tags": [
+   "harnesses"
+  ]
  }
 ]
