@@ -5,7 +5,7 @@ const ENTITIES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ENTITIES[c]);
 const href = (url) => (/^https?:\/\//i.test(url) ? esc(url) : '#');
 const date = (iso) => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/Chicago' });
-const KIND = { video: 'Video', short: 'Short', post: 'Post', paste: 'Pasted post' };
+const KIND = { video: 'Video', short: 'Short', post: 'Post', paste: 'Pasted post', instagram: 'Instagram' };
 
 function layout({ title, root, page, body }) {
   const nav = [['home', '', 'Creators'], ['interests', 'interests/', 'Interests']]
@@ -43,7 +43,7 @@ export function itemCard(site, item, root, { byline = true } = {}) {
     .map((i) => `<a class="tag" href="${root}interests/#${esc(i.id)}">${esc(i.name)}</a>`)
     .join('');
   return `<li class="item">
-<p class="meta">${byline && creator ? `<a href="${root}creators/${esc(creator.id)}/">${esc(creator.name)}</a> · ` : ''}${KIND[item.kind] ?? 'Item'} · ${date(item.published)}${item.source === 'description' ? ' · from the description only' : ''}</p>
+<p class="meta">${byline && creator ? `<a href="${root}creators/${esc(creator.id)}/">${esc(creator.name)}</a> · ` : ''}${KIND[item.kind] ?? 'Item'} · ${date(item.published)}${['description', 'caption'].includes(item.source) ? ` · from the ${item.source} only` : ''}</p>
 <h3><a href="${href(item.url)}">${esc(item.title)}</a></h3>
 <p>${esc(item.summary)}</p>
 ${item.points.length ? `<details><summary>Key points</summary><ul>${item.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></details>` : ''}
@@ -81,6 +81,7 @@ export function creatorPage(site, creator) {
   const source = (id) => byId.get(id) && `<a href="${href(byId.get(id).url)}">${esc(byId.get(id).title)}</a>`;
   const links = [
     creator.youtube && `<a class="button" href="https://www.youtube.com/channel/${esc(creator.youtube)}">YouTube</a>`,
+    creator.instagram && `<a class="button" href="https://www.instagram.com/${esc(creator.instagram)}/">Instagram</a>`,
     creator.feed && `<a class="button" href="${href(new URL(creator.feed).origin)}">Blog</a>`,
   ].filter(Boolean).join(' ');
 

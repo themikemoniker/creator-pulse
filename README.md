@@ -12,7 +12,7 @@ Transcripts and pasted post text are never committed.
 
 A systemd timer on one machine runs `scripts/update.js` every 3 hours:
 
-1. Read YouTube RSS feeds and blog feeds. Skip items already summarized.
+1. Read YouTube RSS feeds, blog feeds and Instagram (see below). Skip items already summarized.
 2. Get transcripts with `yt-dlp`. If a video has none, use its description.
 3. Summarize with headless Claude Code (`claude -p`, Haiku, no tools) on the logged-in plan.
 4. Run the tests, commit `data/`, push. GitHub Actions only builds and deploys the pages.
@@ -31,6 +31,22 @@ Add a line to `config/creators.json`:
 Use `feed` (an RSS or Atom URL) for a blog. To find a YouTube channel id, open the channel page,
 view its source and search for `channel/UC`. Groups and interests are in the same file.
 Commit and push the change; the timer commits only `data/`.
+
+## Instagram
+
+Creators with an `instagram` handle in `config/creators.json` are read through Apify's
+[Instagram Scraper](https://apify.com/apify/instagram-scraper). Without a token, Instagram is skipped.
+
+1. Create a free account at https://apify.com and copy your API token from Settings.
+2. Save it on the machine that runs the timer:
+
+```sh
+(umask 077; mkdir -p ~/.config/creator-pulse; read -rsp 'Apify token: ' t; echo "APIFY_TOKEN=$t" > ~/.config/creator-pulse/apify.env)
+```
+
+The first run takes 10 posts per creator. Later runs ask only for newer posts. Apify charges
+$2.70 per 1,000 results, and the update stops at 1,700 results a month to stay inside the free $5.
+Only the caption is summarized, not the audio of a Reel.
 
 ## Add a post by hand
 

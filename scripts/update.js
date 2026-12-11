@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs, promisify } from 'node:util';
 import { hash, parseBlog, parseYouTube, stripHtml } from '../src/lib/feeds.js';
+import { fetchInstagram, readToken } from '../src/lib/instagram.js';
 import { batches, clip, cutoffFor, interleave, needsProfile } from '../src/lib/queue.js';
 import { latest, listDir, loadSite, readJson, writeJson } from '../src/lib/store.js';
 import { buildProfile, summarizeItems } from '../src/lib/summarize.js';
@@ -22,6 +23,7 @@ const git = (...args) => exec('git', args, { cwd: root, timeout: 120_000 });
 const { values: opt } = parseArgs({
   options: { limit: { type: 'string', default: '15' }, 'dry-run': { type: 'boolean' }, 'no-push': { type: 'boolean' } },
 });
+const apifyEnv = join(homedir(), '.config/creator-pulse/apify.env');
 const BACKFILL = 5;
 const MAX_PROFILES = 8;
 
@@ -59,6 +61,7 @@ async function entriesFor(creator) {
 // Adds the text to summarize. Returns null to try again on a later run.
 async function withContent(item, state, youtube) {
   if (item.kind === 'paste') return { ...item, content: clip(item.text), source: 'pasted text' };
+  if (item.kind === 'instagram') return { ...item, content: clip(item.text || '(no caption)', 4000), source: 'caption' };
   if (item.video) {
     if (youtube.blocked) return null;
     try {
@@ -98,10 +101,22 @@ async function main() {
   const stateFile = join(stateDir, 'state.json');
   const state = await readJson(stateFile, { cutoff: {}, attempts: {} });
 
+  if (!opt['dry-run']) {
+    const token = await readToken(apifyEnv);
+    if (token) {
+      console.log(`Instagram: ${await fetchInstagram({ creators: site.creators, state, token, inbox })} new post(s).`);
+      await writeJson(stateFile, state);
+    } else console.log(`Instagram skipped: no APIFY_TOKEN in ${apifyEnv}`);
+  }
+
   const pastes = [];
+  const posts = {}; // Instagram posts take turns with feed items; hand-pasted ones go first
   for (const f of (await listDir(inbox)).filter((f) => f.endsWith('.json'))) {
     const p = await readJson(join(inbox, f));
-    if (site.items[p.creator]) pastes.push({ ...p, file: join(inbox, f) });
+    if (!site.items[p.creator] || (state.attempts[p.id] ?? 0) >= 6) continue;
+    const item = { ...p, file: join(inbox, f) };
+    if (p.kind === 'instagram') (posts[p.creator] ??= []).push(item);
+    else pastes.push(item);
   }
 
   const pending = [];
@@ -117,7 +132,7 @@ async function main() {
       console.warn(`feed ${c.id}: ${e.message}`);
     }
   }
-  const queue = [...pastes, ...interleave(pending)];
+  const queue = [...pastes, ...interleave([...pending, ...Object.values(posts)])];
   const chosen = queue.slice(0, Number(opt.limit));
   console.log(`${queue.length} new item(s), taking ${chosen.length}.`);
   if (opt['dry-run']) return chosen.forEach((i) => console.log(`${i.creator}\t${i.kind}\t${i.title}`));

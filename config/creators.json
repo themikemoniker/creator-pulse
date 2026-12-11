@@ -22,7 +22,7 @@
     {"id":"alex-ziskind","name":"Alex Ziskind","group":"local","youtube":"UCajiMK_CY9icRhLepS8_3ug"},
     {"id":"digital-spaceport","name":"Digital Spaceport","group":"local","youtube":"UCiaQzXI5528Il6r2NNkrkJA"},
     {"id":"data-slayer","name":"Data Slayer","group":"local","youtube":"UCiO0K2xt5irIN6x13FNzYTg"},
-    {"id":"momus-digital","name":"Momus Digital","group":"local","youtube":"UChHhfXuuO3P6AMAIGf00eew"},
+    {"id":"momus-digital","name":"Momus Digital","group":"local","youtube":"UChHhfXuuO3P6AMAIGf00eew","instagram":"momus_digital"},
     {"id":"karpathy","name":"Andrej Karpathy","group":"models","youtube":"UCXUPKJO5MZQN11PqgIvyuvQ"},
     {"id":"sam-witteveen","name":"Sam Witteveen","group":"models","youtube":"UC55ODQSvARtgSyc8ThfiepQ"},
     {"id":"prompt-engineering","name":"Prompt Engineering","group":"models","youtube":"UCDq7SjbgRKty5TgGafW8Clg"},
@@ -32,12 +32,12 @@
     {"id":"nick-saraev","name":"Nick Saraev","group":"business","youtube":"UCbo-KbSjJDG6JWQ_MTZ_rNA"},
     {"id":"christian-johnston","name":"Christian Johnston","group":"business","youtube":"UCyWTXBTb4ZgwVgVroG1D8Kg"},
     {"id":"jake-van-clief","name":"Jake Van Clief","group":"business","youtube":"UCPR4DV8qMQVs_YBa-CQZQBQ"},
-    {"id":"tim-chao","name":"Tim Chao","group":"business","youtube":"UCsdrzuaCvdI2hrtUfUtIAPA"},
+    {"id":"tim-chao","name":"Tim Chao","group":"business","youtube":"UCsdrzuaCvdI2hrtUfUtIAPA","instagram":"timchaoai"},
     {"id":"exit-node","name":"exit node","group":"builders","youtube":"UCASjrPJfHsvX-0AVz9eSfAQ"},
     {"id":"your-average-tech-bro","name":"Your Average Tech Bro","group":"builders","youtube":"UCfQk5qGOEO5cPPDFlQe2lFQ"},
     {"id":"wanderloots","name":"Wanderloots","group":"builders","youtube":"UCFiU1vIpPD3lQltke_18m3A"},
-    {"id":"ashabuilds","name":"ashabuilds","group":"builders","youtube":"UCC_ZrkCtCFfGhptVvkCXKhQ"},
-    {"id":"codrkai","name":"codrkai","group":"builders","youtube":"UCu41wRQETrb8IpumSzL4TkQ"},
-    {"id":"snackoverflowgeorge","name":"George Wang (snackoverflowgeorge)","group":"builders","youtube":"UCdEcstWVM6R0a48vt7zheSQ"}
+    {"id":"ashabuilds","name":"ashabuilds","group":"builders","youtube":"UCC_ZrkCtCFfGhptVvkCXKhQ","instagram":"ashabuilds"},
+    {"id":"codrkai","name":"codrkai","group":"builders","youtube":"UCu41wRQETrb8IpumSzL4TkQ","instagram":"codrkai"},
+    {"id":"snackoverflowgeorge","name":"George Wang (snackoverflowgeorge)","group":"builders","youtube":"UCdEcstWVM6R0a48vt7zheSQ","instagram":"snackoverflowgeorge"}
   ]
 }
