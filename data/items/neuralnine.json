@@ -1,0 +1,18 @@
+[
+ {
+  "id": "yt-Fd7MnS-TzPI",
+  "kind": "short",
+  "title": "What Are The Highest Paying ML Skills?",
+  "url": "https://www.youtube.com/shorts/Fd7MnS-TzPI",
+  "published": "2026-12-10T21:01:38.000Z",
+  "source": "transcript",
+  "summary": "The speaker reviews a dataset of ML skills ranked by pay and notes that recommendation systems pay the most, which matters to him because his master's thesis is on recommender systems. He is surprised that DevOps, MLOps, cloud, Docker, and Terraform pay less than he expected.",
+  "points": [
+   "Recommendation systems are the top-paid skill in the data, and his thesis uses non-LLM transformer baselines such as BERT4Rec and SASRec.",
+   "Go and C++ are listed as well-paid, and PyTorch is well-paid as expected.",
+   "Reinforcement learning and experimentation are broad labels that may need filtering."
+  ],
+  "opinion": "",
+  "tags": []
+ }
+]

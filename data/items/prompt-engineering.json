@@ -1,0 +1,19 @@
+[
+ {
+  "id": "yt-E8QSQ_rITKY",
+  "kind": "short",
+  "title": "Gemini Agent - Minis",
+  "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
+  "published": "2026-12-09T21:43:36.000Z",
+  "source": "transcript",
+  "summary": "The video describes Google expanding its Gemini agent to businesses of all sizes and introducing minis, specialized standing-task agents built on it. Personal minis work only for one user with the files they share, while team minis get their own email address and need approval before sensitive actions. Minis are in preview, and the transcript's model names are garbled.",
+  "points": [
+   "Gemini agent keeps the same memory across web, phone, and Workspace and can keep working in the cloud after you close your laptop.",
+   "Personal minis extend your own agent and see only files you provide.",
+   "Team minis get their own email address, start with no access, and pause for approval before sending sensitive items like client emails.",
+   "Admins can enable a non-Gemini model option, with OpenAI models said to be coming the following week."
+  ],
+  "opinion": "",
+  "tags": []
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "id": "yt-NiFJ-ooQJIo",
+  "kind": "video",
+  "title": "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP",
+  "url": "https://www.youtube.com/watch?v=NiFJ-ooQJIo",
+  "published": "2026-12-07T14:00:35.000Z",
+  "source": "transcript",
+  "summary": "The creator bought an M5 Ultra Mac Studio with 512 GB unified memory for about $26,000 and benchmarks local models across his Apple devices. He measures prefill and decode speed, parallel agent capacity, and power draw, and argues that owning local compute is worth the cost over time.",
+  "points": [
+   "Prefill on Qwen 3.8 27B is about 2.5x faster than his M5 Max MacBook Pro, but decode gains over previous Macs are modest for most models.",
+   "Roughly 480 GB of the memory is usable, which limits which models can be loaded together and how many agents can run in parallel; he says swarms beyond about 15 to 25 agents are impractical.",
+   "Power draw is around 40 W at light use and up to about 300 W under load, which he estimates at roughly $17 to $45 per month in electricity at 16 cents per kWh.",
+   "He says local models do not replace frontier models, and he expects local models to reach Opus 5.5-level capability by the end of 2027."
+  ],
+  "opinion": "Local AI is the future, and he is betting that local models will reach Opus 5.5-level capability by the end of 2027, though he admits the $26k purchase is not yet worth it.",
+  "tags": [
+   "m1-max"
+  ]
+ }
+]

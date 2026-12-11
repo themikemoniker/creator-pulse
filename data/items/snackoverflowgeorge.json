@@ -1,0 +1,19 @@
+[
+ {
+  "id": "yt-9aeOhs3EvxM",
+  "kind": "short",
+  "title": "Paged at 2 a.m. Now what?",
+  "url": "https://www.youtube.com/shorts/9aeOhs3EvxM",
+  "published": "2026-12-10T06:46:10.000Z",
+  "source": "transcript",
+  "summary": "The speaker promotes Resolve AI, a production incident SRE agent that helps investigate pages by tracing errors back to specific code changes. It can first run alongside an engineer and later handle routine alerts, escalating only when it cannot find the root cause. A three-month trial offer is mentioned.",
+  "points": [
+   "Resolve AI looks at dashboard alarms and traces errors to recent code changes, including changes in other services.",
+   "It can start as a partner during an incident and later close routine alerts on its own.",
+   "Escalation to a human happens only when the agent cannot determine the root cause.",
+   "A three-month on-call trial is offered through the end of the year."
+  ],
+  "opinion": "He thinks the decision gate that lets AI make more production decisions, with escalation only when needed, is very cool.",
+  "tags": []
+ }
+]

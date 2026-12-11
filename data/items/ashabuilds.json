@@ -1,0 +1,18 @@
+[
+ {
+  "id": "yt-ldLc7_ETHKE",
+  "kind": "short",
+  "title": "November 13, 2026",
+  "url": "https://www.youtube.com/shorts/ldLc7_ETHKE",
+  "published": "2026-11-13T16:13:43.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that AI accidents are a major risk to people's lives and that regulation should target large frontier labs rather than small models people run locally. They compare it to regulating large ballistics instead of pocket knives, and they promote getting more people to run local AI.",
+  "points": [
+   "Frontier AI labs, not small open-weight models run on personal computers, are where regulation should focus.",
+   "Large organizations can avoid consequences of catastrophic failures, so they need oversight.",
+   "Local AI is presented as a way for individuals to get involved, either by building it or buying a ready-made system."
+  ],
+  "opinion": "Regulation belongs at the frontier level, not on small local models that people run on their own computers.",
+  "tags": []
+ }
+]

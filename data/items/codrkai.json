@@ -1,0 +1,19 @@
+[
+ {
+  "id": "yt-BLMXjqRNZyE",
+  "kind": "short",
+  "title": "HOW TO RUN PYTHON APPS #python #appdevelopment #coding",
+  "url": "https://www.youtube.com/shorts/BLMXjqRNZyE",
+  "published": "2026-07-10T22:42:06.000Z",
+  "source": "transcript",
+  "summary": "A short tutorial shows how to run a Python app, using ComfyUI as an example, on a Mac. It covers installing Python, creating and activating a virtual environment, installing requirements.txt, running main.py, and stopping and deactivating the environment.",
+  "points": [
+   "Use python3 -m venv to create a virtual environment and activate it with source .venv/bin/activate.",
+   "Install the project's dependencies with pip install -r requirements.txt, following the repo's install instructions.",
+   "Start the app with python main.py, or python3 main.py if needed, then open the port it shows in a browser.",
+   "Stop the app with Ctrl+C and leave the environment with deactivate."
+  ],
+  "opinion": "",
+  "tags": []
+ }
+]

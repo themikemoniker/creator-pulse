@@ -1,0 +1,22 @@
+[
+ {
+  "id": "yt-IGstfS_zynQ",
+  "kind": "video",
+  "title": "ID Required for Local AI?!",
+  "url": "https://www.youtube.com/watch?v=IGstfS_zynQ",
+  "published": "2026-12-10T20:10:03.000Z",
+  "source": "transcript",
+  "summary": "A creator argues that the TRACE Act and similar proposals would require identity verification (KYC) to download open-weight models or AI-related code, which he says would not stop cyber attackers but would instead enable tracking, licensing, and corporate control over AI. He urges viewers to contact their representatives and to keep building and running local AI. The transcript is rambling and includes many unsupported claims, such as that Anthropic is funding regulatory capture and that frontier labs have far more advanced internal models.",
+  "points": [
+   "The creator says the TRACE Act would require ID checks to download open-weight models or AI code from hubs like Hugging Face and GitHub.",
+   "He argues criminals would not be stopped by KYC, so the bill's real effect would be tracking and competitive control.",
+   "He claims Anthropic and other AI companies are funding lawmakers to create regulatory capture; this is asserted without evidence in the transcript.",
+   "He recommends calling elected representatives and building local AI skills and self-hosted tools as a response."
+  ],
+  "opinion": "Open-weight and locally run AI should remain freely accessible, and KYC requirements for downloading models or code would be a harmful slippery slope that favors four large companies.",
+  "tags": [
+   "m1-max",
+   "gpu-16gb"
+  ]
+ }
+]

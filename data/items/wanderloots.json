@@ -1,0 +1,21 @@
+[
+ {
+  "id": "yt-aJn5xVMKpGc",
+  "kind": "video",
+  "title": "NEW Hermes Desktop App? 🧠 Everything You Need to Know to Get Started",
+  "url": "https://www.youtube.com/watch?v=aJn5xVMKpGc",
+  "published": "2026-12-09T16:41:09.000Z",
+  "source": "transcript",
+  "summary": "A walkthrough of Hermes Agent 1.0's redesigned desktop and web app, which renames sessions to chats, profiles to agents, cron jobs to routines, and gateways to machines. It shows the new agent-workspace layout, inbox-style filtering, cross-machine group chats, and a mapping of the old features to the new UI. The creator argues the underlying agent architecture stays the same while the interface changes.",
+  "points": [
+   "Sessions became chats under each agent, profiles became agents, cron jobs became routines, and gateways became machines; classic view can be restored in settings.",
+   "The sidebar works as an agent inbox: filters for needs input, working, and completed, plus a live view of the agent's screen with takeover for things like captchas.",
+   "New features include cross-machine group chats, background startup at login, sub-agents that resume after a crash, and automatic prompt cache management.",
+   "The creator recommends downloading the new installer rather than using the in-app update, since it is reportedly much faster for future updates."
+  ],
+  "opinion": "Building with an agent-first mindset yields a system that stays future-proof no matter how the UI changes.",
+  "tags": [
+   "harnesses"
+  ]
+ }
+]

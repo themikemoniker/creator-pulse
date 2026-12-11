@@ -1,0 +1,19 @@
+[
+ {
+  "id": "web-9433cc75a7ef",
+  "kind": "post",
+  "title": "Bob’s Company",
+  "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+  "published": "2026-11-28T00:00:00.000Z",
+  "source": "article",
+  "summary": "Bob, a former engineer who runs a niche automotive software company, fired most of his engineers after deciding revenue per employee was too low. The three remaining engineers now review large volumes of AI-generated pull requests he sends on weekends, and Bob enjoys building again. The piece suggests the same AI tools that let Bob work alone also make his niche easy for others to copy, so his company may end up leaner or may fail.",
+  "points": [
+   "Bob cut 13 of 16 engineers to improve revenue per employee and now relies on AI agents to generate code.",
+   "The remaining engineers are reviewing a flood of AI-generated pull requests and their motivation is low.",
+   "Bob's niche was protected by specialized knowledge and effort, and models now reproduce much of that knowledge.",
+   "The same tools that cut Bob's headcount could let competitors replace his business."
+  ],
+  "opinion": "",
+  "tags": []
+ }
+]

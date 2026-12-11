@@ -1,0 +1,23 @@
+[
+ {
+  "id": "web-30be0b1b4958",
+  "kind": "post",
+  "title": "How to build a shitty robot",
+  "url": "https://mariozechner.at/posts/2026-05-30-shitty-robot",
+  "published": "2026-05-30T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author turned a 10-euro toy robot into a kid-friendly, LLM-powered robot. A phone acts as the display and sensor, a laptop server runs the speech, LLM, and agent pipeline, and an FT232H drives the original motor through cardboard-and-tape hardware. After a first field test with a group of kids, six more robots were built for other families.",
+  "points": [
+   "The toy's single motor and gear system were reverse engineered, and the original brain IC was removed so an FT232H could drive the H-bridge over WebUSB.",
+   "Speech-to-text uses Parakeet TDT 0.6B via a Rust worker, and text-to-speech uses a Rust MLX port of Qwen3 TTS, so everything runs locally for privacy and to avoid ElevenLabs costs.",
+   "Barge-in uses a custom echo-residual detector because WebRTC echo cancellation did not produce audio good enough for speech recognition.",
+   "The LLM runs on llama.cpp on an M1 Max with 64 GB, defaulting to Gemma 4 26B A4B, and it handles up to four children at once. Outdoors with several kids talking at once, turn-taking was hard."
+  ],
+  "opinion": "The author says they are sick of the AI landscape and find it pointless, but building this robot to delight kids with the technology gave back their spark because it is worthwhile.",
+  "tags": [
+   "harnesses",
+   "m1-max",
+   "speech"
+  ]
+ }
+]

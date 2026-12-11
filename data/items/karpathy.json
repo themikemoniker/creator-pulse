@@ -1,0 +1,19 @@
+[
+ {
+  "id": "yt-EWvNQjAaOHw",
+  "kind": "video",
+  "title": "How I use LLMs",
+  "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+  "published": "2025-02-27T22:29:56.000Z",
+  "source": "transcript",
+  "summary": "A practical walkthrough of how to use ChatGPT and other chat LLM apps like Claude, Gemini, and Grok. It explains that the model is a fixed, pre-trained snapshot with a knowledge cutoff, that the context window is working memory, and that pricing tiers and reasoning or tool features change what you get. It also covers custom GPTs and the tradeoffs among the apps.",
+  "points": [
+   "Start a new chat when switching topics, because a long context window can distract the model and costs more to process.",
+   "Know which model you are using, since free tiers often run smaller models that hallucinate more, and pick the tier that matches the task.",
+   "Facts from the model's training are probabilistic recollections, so verify important details such as medication ingredients or caffeine amounts against primary sources.",
+   "Try reasoning models for math, code, and reasoning problems, and use search or other tools for recent information the model does not know."
+  ],
+  "opinion": "He treats LLMs as a useful but fallible tool: use the most capable model you can afford, compare several models on the same question, and check anything important yourself.",
+  "tags": []
+ }
+]

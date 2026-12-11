@@ -1,0 +1,21 @@
+[
+ {
+  "id": "yt-2cVnzx6ztJo",
+  "kind": "video",
+  "title": "Google Fixed Your Antigravity Sub (Kinda)",
+  "url": "https://www.youtube.com/watch?v=2cVnzx6ztJo",
+  "published": "2026-12-10T17:30:39.000Z",
+  "source": "transcript",
+  "summary": "Google AI Ultra subscriptions can now be used in third-party harnesses such as Pi and Hermes Agent, as part of a 30-day pilot. The presenter explains how AI labs limit subscriptions by who uses them, where they can be used, and how much usage they include, and says Google's third-party quota is a small monthly bucket, which he found to be about $200 of usage.",
+  "points": [
+   "Google's docs list supported third-party harnesses, including Pi, Hermes Agent, OpenClaw, and Open Code, and the access is a 30-day pilot that may change.",
+   "Third-party harness usage draws from a small monthly bucket, not the full subscription limits that Antigravity gets.",
+   "Labs generally tie a subscription to one human user, while API keys can be used more broadly; Anthropic's $200 plans include $200 of monthly API credit.",
+   "T3 Code is not on the list because it is not a harness; it uses Antigravity under the hood."
+  ],
+  "opinion": "Google's approach to third-party harness access is the wrong way to do it, combining the worst parts of other labs' policies, and he hopes Google will change course.",
+  "tags": [
+   "harnesses"
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "id": "yt-ezpYhIwBVDU",
+  "kind": "short",
+  "title": "December 10, 2026",
+  "url": "https://www.youtube.com/shorts/ezpYhIwBVDU",
+  "published": "2026-12-10T22:39:22.000Z",
+  "source": "transcript",
+  "summary": "The creator promotes chat.aduba.io, a service where you zip a folder such as a second-brain or LLM wiki, upload it, and deploy it to others with user management, permissions, and access controls. He says you can bring your own API key and that the service is in alpha.",
+  "points": [
+   "Upload a zipped folder and choose who can access it, how editing and branching work, and whether multiple people and AI can edit at once.",
+   "Users can be invited to chats that work on the files, and you can run Python and create HTML files.",
+   "You can use your own API key rather than paying for the AI through the service.",
+   "The product is in alpha."
+  ],
+  "opinion": "He argues people should stop building custom deployments for their AI second brains and use his hosted service, which he says is ready to use despite being in alpha.",
+  "tags": []
+ }
+]

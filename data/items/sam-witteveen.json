@@ -1,0 +1,19 @@
+[
+ {
+  "id": "yt-8YHbaulLXAM",
+  "kind": "video",
+  "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+  "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+  "published": "2026-12-08T14:00:08.000Z",
+  "source": "transcript",
+  "summary": "IBM released two Apache 2.0 Docling V2 models, a 2.2B and a 500M, that convert a document page image into structured output (headings, tables, formulas, figures) in one pass, using the DocLang format. The creator ran the old and new models on 110 pages from two public benchmarks and found the V2 models scored higher, with the biggest gains on hard scans and math. He argues the 500M is the better default for bulk document ingestion for RAG, with the 2B reserved for messy, non-English, or high-stakes pages.",
+  "points": [
+   "On the creator's 110-page test, the OCR bench pass rate rose from about 39.5% (old model) to 64% (500M) and 71% (2B), with the largest jump on math in scanned textbooks.",
+   "The 500M is roughly twice as fast as the 2B (about 18.5 vs 10 pages/s on an H100) and, per IBM's numbers, gives up under two points of accuracy.",
+   "The 2B is ahead on math and tables but needs about four times the memory of the 500M.",
+   "Docling's CLI still loads the old V1 model by default, so you must explicitly select V2 or you will be testing the previous model."
+  ],
+  "opinion": "For most document-ingestion work, the 500M should be the default, with the 2B used only for hard or important pages.",
+  "tags": []
+ }
+]

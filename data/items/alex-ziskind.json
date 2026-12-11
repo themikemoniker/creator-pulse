@@ -1,0 +1,18 @@
+[
+ {
+  "id": "yt-G4uGLzUTuG4",
+  "kind": "short",
+  "title": "NVIDIA Didn't Want Me to Do This… Linux on RTX Spark",
+  "url": "https://www.youtube.com/shorts/G4uGLzUTuG4",
+  "published": "2026-12-10T19:04:44.000Z",
+  "source": "transcript",
+  "summary": "The creator runs LM Studio's arm64 Linux build with CUDA on an RTX Spark laptop as a proof of concept. Token generation speed was about 61 tokens per second on battery, dropped to about 15 when plugged in, and returned to about 67 when unplugged again, with balanced power mode in both cases.",
+  "points": [
+   "LM Studio has an arm64 Linux build with CUDA support that runs on this RTX Spark laptop.",
+   "Generation ran at about 61 tokens per second unplugged and about 15 plugged in.",
+   "Unplugging again gave about 67 tokens per second, with power mode set to balanced both times."
+  ],
+  "opinion": "",
+  "tags": []
+ }
+]

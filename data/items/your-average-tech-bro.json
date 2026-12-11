@@ -1,0 +1,18 @@
+[
+ {
+  "id": "yt-2wq4faMntiY",
+  "kind": "short",
+  "title": "4 ways I use AI agents but each one gets more diabolical #ai",
+  "url": "https://www.youtube.com/shorts/2wq4faMntiY",
+  "published": "2026-12-10T11:28:36.000Z",
+  "source": "transcript",
+  "summary": "The creator shows four personal AI agent uses of increasing oddness: finding home addresses from real-estate videos, filing a restaurant refund complaint by email, and stopping EV charging sessions after four free hours. He says he uses the Grockbot agent but that any of these can be built in other agents.",
+  "points": [
+   "A bot finds the address of a home shown in a TikTok or Instagram video so he can track its sale price without contacting the agent.",
+   "A refund bot emailed a restaurant with a receipt and got two free meals.",
+   "A bot stops an EV charging session at the four-hour mark to avoid the hourly fee."
+  ],
+  "opinion": "He says any of these workflows can be done in whichever AI agent a person prefers.",
+  "tags": []
+ }
+]

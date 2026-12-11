@@ -1,0 +1,18 @@
+[
+ {
+  "id": "web-64dd570942d2",
+  "kind": "post",
+  "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+  "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "published": "2026-12-10T23:29:13.000Z",
+  "source": "article",
+  "summary": "Simon Willison's post introduces database migrations in sqlite-utils, added in version 4 and extended with CLI commands for creating migrations in version 4.3. A linked video shows how to create and modify tables and record those changes in a migrations.py file so they can be applied to other copies of the database.",
+  "points": [
+   "Migrations are stored in a migrations.py file so schema changes can be reapplied to other copies of a SQLite database.",
+   "The CLI can create new migrations, added in sqlite-utils 4.3.",
+   "Migrations arrived in sqlite-utils 4 in July, and this post is part of the Datasette Advent 2026 series."
+  ],
+  "opinion": "",
+  "tags": []
+ }
+]

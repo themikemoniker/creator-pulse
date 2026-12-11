@@ -1,0 +1,21 @@
+[
+ {
+  "id": "yt-pSZLoGH0uWc",
+  "kind": "short",
+  "title": "Comment “Dashboard” for the free setup",
+  "url": "https://www.youtube.com/shorts/pSZLoGH0uWc",
+  "published": "2026-12-10T20:02:04.000Z",
+  "source": "transcript",
+  "summary": "The creator describes a personal dashboard for running many Claude Code sessions without the terminal. It includes a queue of sessions waiting on the user, decision cards, read/hidden states, task tracking, links to project tools like ClickUp or Monday, and watchers that monitor email and texts for replies.",
+  "points": [
+   "A queue shows which Claude Code sessions are waiting on you, with an arrow key to jump to the next one.",
+   "Decision cards give enough context to make each decision quickly.",
+   "Sessions are linked to project tasks, and Claude is told to track its own to-do and completed items.",
+   "Watchers monitor email and text messages and flag when a waiting chat gets a reply."
+  ],
+  "opinion": "He jokingly warns that this kind of setup can make you addicted to Claude Code and multitasking.",
+  "tags": [
+   "harnesses"
+  ]
+ }
+]

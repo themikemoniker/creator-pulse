@@ -1,0 +1,18 @@
+[
+ {
+  "id": "yt-iVo-6Zs7DA0",
+  "kind": "short",
+  "title": "The 2017 Paper Behind ChatGPT: Attention Explained",
+  "url": "https://www.youtube.com/shorts/iVo-6Zs7DA0",
+  "published": "2026-12-10T11:55:18.000Z",
+  "source": "transcript",
+  "summary": "The video explains the attention mechanism from the 2017 Transformer paper using the ambiguous sentence about Aryan and Irshad and the pronoun 'his'. Attention is presented as a grid of scores showing how strongly each word relates to the others, which helps resolve meaning in context.",
+  "points": [
+   "Natural language is ambiguous, and the sentence 'Aryan gave Irshad his laptop' has two 'his' references.",
+   "Attention gives a score for how much each word is influenced by the other words in the sentence.",
+   "The math behind attention, including matrix multiplication and embeddings, is covered in a separate video."
+  ],
+  "opinion": "",
+  "tags": []
+ }
+]

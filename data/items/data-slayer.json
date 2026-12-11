@@ -1,0 +1,19 @@
+[
+ {
+  "id": "yt-Klx1qc6Trac",
+  "kind": "video",
+  "title": "I Built a $20,000 Military Router for $240.14",
+  "url": "https://www.youtube.com/watch?v=Klx1qc6Trac",
+  "published": "2026-12-06T11:18:03.000Z",
+  "source": "transcript",
+  "summary": "The creator presents Haven, a roughly $240 open-source mesh router built on a Raspberry Pi 5, a Morse Micro Halo radio, OpenWrt, and BATMAN-adv, as a low-cost alternative to military MANET radios such as the Persistent Systems MPU5. Demos show self-healing routing when nodes are blocked, GPS position tracking over Meshtastic and ATAK, voice calls over 1.2 miles of terrain, and a kite-mounted relay node that restores the link. The video also announces public-domain extruded-aluminum enclosure designs and sells a paid build guide.",
+  "points": [
+   "Routing is handled by BATMAN-adv at layer two, so the mesh reroutes automatically when a node drops out, as shown with Faraday bags.",
+   "LoRa handles long-range GPS telemetry and works as a parallel fallback band that doesn't depend on the Wi-Fi/IP network.",
+   "A kite-mounted node relayed voice traffic between two endpoints 1.2 miles apart with no direct ground path.",
+   "The new Haven 2 uses an extruded aluminum chassis with a modular carrier board, so radios and computers can be swapped without redesigning the whole enclosure."
+  ],
+  "opinion": "The creator says AI, for programming, agentic operating systems, and CAD design, is what has accelerated this work and let him build things before official support existed.",
+  "tags": []
+ }
+]

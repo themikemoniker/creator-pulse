@@ -1,0 +1,179 @@
+{
+ "generatedAt": "2026-12-11T06:26:03.054Z",
+ "windowHours": 48,
+ "items": [
+  {
+   "id": "yt-tDE2FVehUw4",
+   "creator": "Nate Herk",
+   "kind": "video",
+   "title": "Master 97% of Claude Duet in Under 23 Minutes",
+   "url": "https://www.youtube.com/watch?v=tDE2FVehUw4",
+   "published": "2026-12-11T03:26:57.000Z",
+   "summary": "A walkthrough of Claude Duet, Anthropic's always-on proactive assistant that runs in the cloud across web, phone, and Mac. It covers the interface (Everything chat, Tasks, Make, Channels, Sessions), a calendar-scheduler test, a cloud browser, and an approval-gated purchase through Link. It closes with advice on context, skills, routines, and rules, and the creator's view that Duet suits quick admin tasks while Claude Code stays the main work tool.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-tQ3w1Q_Urv4",
+   "creator": "Tim Chao",
+   "kind": "video",
+   "title": "We made $1,887,541 selling AI in 4 months",
+   "url": "https://www.youtube.com/watch?v=tQ3w1Q_Urv4",
+   "published": "2026-12-11T03:26:25.000Z",
+   "summary": "A promotional video from the leader of an AI agency group called AI Frontrunners, who says the group has closed about $1.8M in custom AI build deals, plus roughly $250K in MRR, within four months. He argues that early movers can win large $50K–$500K custom AI agent deals by subcontracting developers, and he pitches his community, mentorship, and coaching as the way to join in.",
+   "tags": []
+  },
+  {
+   "id": "web-64dd570942d2",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "published": "2026-12-10T23:29:13.000Z",
+   "summary": "Simon Willison's post introduces database migrations in sqlite-utils, added in version 4 and extended with CLI commands for creating migrations in version 4.3. A linked video shows how to create and modify tables and record those changes in a migrations.py file so they can be applied to other copies of the database.",
+   "tags": []
+  },
+  {
+   "id": "yt-ezpYhIwBVDU",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "December 10, 2026",
+   "url": "https://www.youtube.com/shorts/ezpYhIwBVDU",
+   "published": "2026-12-10T22:39:22.000Z",
+   "summary": "The creator promotes chat.aduba.io, a service where you zip a folder such as a second-brain or LLM wiki, upload it, and deploy it to others with user management, permissions, and access controls. He says you can bring your own API key and that the service is in alpha.",
+   "tags": []
+  },
+  {
+   "id": "yt-Fd7MnS-TzPI",
+   "creator": "NeuralNine",
+   "kind": "short",
+   "title": "What Are The Highest Paying ML Skills?",
+   "url": "https://www.youtube.com/shorts/Fd7MnS-TzPI",
+   "published": "2026-12-10T21:01:38.000Z",
+   "summary": "The speaker reviews a dataset of ML skills ranked by pay and notes that recommendation systems pay the most, which matters to him because his master's thesis is on recommender systems. He is surprised that DevOps, MLOps, cloud, Docker, and Terraform pay less than he expected.",
+   "tags": []
+  },
+  {
+   "id": "yt-ZBxAyN-ex8s",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Stop Calling Yourself a Full-Stack Engineer",
+   "url": "https://www.youtube.com/shorts/ZBxAyN-ex8s",
+   "published": "2026-12-10T21:00:15.000Z",
+   "summary": "The speaker tells people to stop calling themselves full-stack engineers just because the title once paid well. He says the industry is being reorganized because writing code, a core part of the software lifecycle, has been largely removed.",
+   "tags": []
+  },
+  {
+   "id": "yt-IGstfS_zynQ",
+   "creator": "Digital Spaceport",
+   "kind": "video",
+   "title": "ID Required for Local AI?!",
+   "url": "https://www.youtube.com/watch?v=IGstfS_zynQ",
+   "published": "2026-12-10T20:10:03.000Z",
+   "summary": "A creator argues that the TRACE Act and similar proposals would require identity verification (KYC) to download open-weight models or AI-related code, which he says would not stop cyber attackers but would instead enable tracking, licensing, and corporate control over AI. He urges viewers to contact their representatives and to keep building and running local AI. The transcript is rambling and includes many unsupported claims, such as that Anthropic is funding regulatory capture and that frontier labs have far more advanced internal models.",
+   "tags": [
+    "m1-max",
+    "gpu-16gb"
+   ]
+  },
+  {
+   "id": "yt-pSZLoGH0uWc",
+   "creator": "Christian Johnston",
+   "kind": "short",
+   "title": "Comment “Dashboard” for the free setup",
+   "url": "https://www.youtube.com/shorts/pSZLoGH0uWc",
+   "published": "2026-12-10T20:02:04.000Z",
+   "summary": "The creator describes a personal dashboard for running many Claude Code sessions without the terminal. It includes a queue of sessions waiting on the user, decision cards, read/hidden states, task tracking, links to project tools like ClickUp or Monday, and watchers that monitor email and texts for replies.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-G4uGLzUTuG4",
+   "creator": "Alex Ziskind",
+   "kind": "short",
+   "title": "NVIDIA Didn't Want Me to Do This… Linux on RTX Spark",
+   "url": "https://www.youtube.com/shorts/G4uGLzUTuG4",
+   "published": "2026-12-10T19:04:44.000Z",
+   "summary": "The creator runs LM Studio's arm64 Linux build with CUDA on an RTX Spark laptop as a proof of concept. Token generation speed was about 61 tokens per second on battery, dropped to about 15 when plugged in, and returned to about 67 when unplugged again, with balanced power mode in both cases.",
+   "tags": []
+  },
+  {
+   "id": "yt-2cVnzx6ztJo",
+   "creator": "Theo (t3.gg)",
+   "kind": "video",
+   "title": "Google Fixed Your Antigravity Sub (Kinda)",
+   "url": "https://www.youtube.com/watch?v=2cVnzx6ztJo",
+   "published": "2026-12-10T17:30:39.000Z",
+   "summary": "Google AI Ultra subscriptions can now be used in third-party harnesses such as Pi and Hermes Agent, as part of a 30-day pilot. The presenter explains how AI labs limit subscriptions by who uses them, where they can be used, and how much usage they include, and says Google's third-party quota is a small monthly bucket, which he found to be about $200 of usage.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-iVo-6Zs7DA0",
+   "creator": "Dietcode",
+   "kind": "short",
+   "title": "The 2017 Paper Behind ChatGPT: Attention Explained",
+   "url": "https://www.youtube.com/shorts/iVo-6Zs7DA0",
+   "published": "2026-12-10T11:55:18.000Z",
+   "summary": "The video explains the attention mechanism from the 2017 Transformer paper using the ambiguous sentence about Aryan and Irshad and the pronoun 'his'. Attention is presented as a grid of scores showing how strongly each word relates to the others, which helps resolve meaning in context.",
+   "tags": []
+  },
+  {
+   "id": "yt-2wq4faMntiY",
+   "creator": "Your Average Tech Bro",
+   "kind": "short",
+   "title": "4 ways I use AI agents but each one gets more diabolical #ai",
+   "url": "https://www.youtube.com/shorts/2wq4faMntiY",
+   "published": "2026-12-10T11:28:36.000Z",
+   "summary": "The creator shows four personal AI agent uses of increasing oddness: finding home addresses from real-estate videos, filing a restaurant refund complaint by email, and stopping EV charging sessions after four free hours. He says he uses the Grockbot agent but that any of these can be built in other agents.",
+   "tags": []
+  },
+  {
+   "id": "yt-9aeOhs3EvxM",
+   "creator": "George Wang (snackoverflowgeorge)",
+   "kind": "short",
+   "title": "Paged at 2 a.m. Now what?",
+   "url": "https://www.youtube.com/shorts/9aeOhs3EvxM",
+   "published": "2026-12-10T06:46:10.000Z",
+   "summary": "The speaker promotes Resolve AI, a production incident SRE agent that helps investigate pages by tracing errors back to specific code changes. It can first run alongside an engineer and later handle routine alerts, escalating only when it cannot find the root cause. A three-month trial offer is mentioned.",
+   "tags": []
+  },
+  {
+   "id": "yt--CpzxgwgSQg",
+   "creator": "Nick Saraev",
+   "kind": "video",
+   "title": "The World's Shortest Course on Surviving the AI Economy",
+   "url": "https://www.youtube.com/watch?v=-CpzxgwgSQg",
+   "published": "2026-12-09T21:49:12.000Z",
+   "summary": "The speaker argues that AI will match humans at most paid work around 2027 to 2030 and offers five survival rules. The rules are to favor work that is hard to verify with an answer key, build trust and taste in public, lean into human-made artisanal value, own assets rather than just sell skills, and use AI to do more work rather than less.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-E8QSQ_rITKY",
+   "creator": "Prompt Engineering",
+   "kind": "short",
+   "title": "Gemini Agent - Minis",
+   "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
+   "published": "2026-12-09T21:43:36.000Z",
+   "summary": "The video describes Google expanding its Gemini agent to businesses of all sizes and introducing minis, specialized standing-task agents built on it. Personal minis work only for one user with the files they share, while team minis get their own email address and need approval before sensitive actions. Minis are in preview, and the transcript's model names are garbled.",
+   "tags": []
+  },
+  {
+   "id": "yt-aJn5xVMKpGc",
+   "creator": "Wanderloots",
+   "kind": "video",
+   "title": "NEW Hermes Desktop App? 🧠 Everything You Need to Know to Get Started",
+   "url": "https://www.youtube.com/watch?v=aJn5xVMKpGc",
+   "published": "2026-12-09T16:41:09.000Z",
+   "summary": "A walkthrough of Hermes Agent 1.0's redesigned desktop and web app, which renames sessions to chats, profiles to agents, cron jobs to routines, and gateways to machines. It shows the new agent-workspace layout, inbox-style filtering, cross-machine group chats, and a mapping of the old features to the new UI. The creator argues the underlying agent architecture stays the same while the interface changes.",
+   "tags": [
+    "harnesses"
+   ]
+  }
+ ]
+}

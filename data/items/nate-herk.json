@@ -1,0 +1,21 @@
+[
+ {
+  "id": "yt-tDE2FVehUw4",
+  "kind": "video",
+  "title": "Master 97% of Claude Duet in Under 23 Minutes",
+  "url": "https://www.youtube.com/watch?v=tDE2FVehUw4",
+  "published": "2026-12-11T03:26:57.000Z",
+  "source": "transcript",
+  "summary": "A walkthrough of Claude Duet, Anthropic's always-on proactive assistant that runs in the cloud across web, phone, and Mac. It covers the interface (Everything chat, Tasks, Make, Channels, Sessions), a calendar-scheduler test, a cloud browser, and an approval-gated purchase through Link. It closes with advice on context, skills, routines, and rules, and the creator's view that Duet suits quick admin tasks while Claude Code stays the main work tool.",
+  "points": [
+   "Duet has a shared task list, channels that share one memory, and a cloud browser, and it works across web and phone.",
+   "Purchases through Link need per-order approval and a spending cap, and the creator says prompt-based rules are weaker than tool-level limits.",
+   "Skills are reusable recipes saved to the Claude account, and they improve when you give feedback and ask for updates.",
+   "The tool is slow and sometimes breaks on sites, and it can't yet make calls, send texts, or reach every site."
+  ],
+  "opinion": "Duet is best for admin work done away from the desk, Claude Code remains his daily driver, and he would start agents on drafts and cheap, reversible actions only.",
+  "tags": [
+   "harnesses"
+  ]
+ }
+]

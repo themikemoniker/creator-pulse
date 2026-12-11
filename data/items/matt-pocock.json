@@ -1,0 +1,21 @@
+[
+ {
+  "id": "yt-jVBlkOF8sHk",
+  "kind": "video",
+  "title": "Watch me ship a 21,000-line feature with mattpocock/skills",
+  "url": "https://www.youtube.com/watch?v=jVBlkOF8sHk",
+  "published": "2026-11-18T17:01:17.000Z",
+  "source": "transcript",
+  "summary": "Matt Pocock walks through shipping a large feature in his course-video-manager app using his skills repo, focusing on the grill-with-docs skill for domain modeling and the retro skill for reviewing a huge merged PR and turning findings into improvements. He builds a thumbnail feature that lets him draw diagrams around his face, then uses retro to file issues against his skills and codebase.",
+  "points": [
+   "Grill-with-docs aligns on the domain language (glossary, ADRs) before any code is written, and the human stays in charge of when to stop grilling.",
+   "Prototyping several editing surfaces is the best way to settle feel-based UI questions before committing to a design.",
+   "The retro skill reviews large sessions and PRs, producing issues that improve the skills and the repo, and it surfaced a comment audit that pushed for replacing workarounds with design fixes.",
+   "Human review is most valuable at the start (alignment) and end (taste and coding standards), with agents doing the middle."
+  ],
+  "opinion": "Grilling and alignment on language before building make agent output more predictable, and comments can act as a fig leaf that lets workarounds proliferate.",
+  "tags": [
+   "harnesses"
+  ]
+ }
+]
