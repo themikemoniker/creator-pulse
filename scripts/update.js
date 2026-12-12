@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs, promisify } from 'node:util';
 import { hash, parseBlog, parseYouTube, stripHtml } from '../src/lib/feeds.js';
 import { fetchInstagram, readToken } from '../src/lib/instagram.js';
+import { importMuse } from '../src/lib/muse.js';
 import { batches, clip, cutoffFor, interleave, needsProfile } from '../src/lib/queue.js';
 import { latest, listDir, loadSite, readJson, writeJson } from '../src/lib/store.js';
 import { buildProfile, summarizeItems } from '../src/lib/summarize.js';
@@ -24,6 +25,7 @@ const { values: opt } = parseArgs({
   options: { limit: { type: 'string', default: '15' }, 'dry-run': { type: 'boolean' }, 'no-push': { type: 'boolean' } },
 });
 const apifyEnv = join(homedir(), '.config/creator-pulse/apify.env');
+const museFile = process.env.PULSE_MUSE_FILE ?? join(homedir(), 'agents-broker/shared/instagram/ig-latest.json');
 const BACKFILL = 5;
 const MAX_PROFILES = 8;
 
@@ -61,7 +63,7 @@ async function entriesFor(creator) {
 // Adds the text to summarize. Returns null to try again on a later run.
 async function withContent(item, state, youtube) {
   if (item.kind === 'paste') return { ...item, content: clip(item.text), source: 'pasted text' };
-  if (item.kind === 'instagram') return { ...item, content: clip(item.text || '(no caption)', 4000), source: 'caption' };
+  if (item.kind === 'instagram') return { ...item, content: clip(item.text || '(no caption)', 4000), source: item.via ?? 'caption' };
   if (item.video) {
     if (youtube.blocked) return null;
     try {
@@ -107,6 +109,12 @@ async function main() {
       console.log(`Instagram: ${await fetchInstagram({ creators: site.creators, state, token, inbox })} new post(s).`);
       await writeJson(stateFile, state);
     } else console.log(`Instagram skipped: no APIFY_TOKEN in ${apifyEnv}`);
+  }
+
+  if (!opt['dry-run']) {
+    const have = new Set(Object.values(site.items).flat().map((i) => i.id));
+    const n = await importMuse({ file: museFile, creators: site.creators, have, inbox });
+    console.log(n === null ? `Muse Instagram file not found: ${museFile}` : `Muse Instagram: ${n} new reel(s).`);
   }
 
   const pastes = [];

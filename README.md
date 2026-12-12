@@ -48,6 +48,14 @@ The first run takes 10 posts per creator. Later runs ask only for newer posts. A
 $2.70 per 1,000 results, and the update stops at 1,700 results a month to stay inside the free $5.
 Only the caption is summarized, not the audio of a Reel.
 
+### Instagram from Muse (no Apify)
+
+Muse, another agent on this machine, keeps a list of Instagram reels with a stored AI description of each.
+Every run reads `~/agents-broker/shared/instagram/ig-latest.json` (override with `PULSE_MUSE_FILE`)
+and summarizes new reels by creators in `config/creators.json` that have an `instagram` handle.
+Reels by anyone else in that file are ignored, so the public site does not show Jordan's saved or liked reels.
+The file is treated as data only. Apify stays off unless a token is saved.
+
 ## Add a post by hand
 
 ```sh

@@ -47,7 +47,7 @@ export function itemCard(site, item, root, { byline = true } = {}) {
     .map((i) => `<a class="tag" href="${root}interests/#${esc(i.id)}">${esc(i.name)}</a>`)
     .join('');
   return `<li class="item">
-<p class="meta">${byline && creator ? `<a href="${root}creators/${esc(creator.id)}/">${esc(creator.name)}</a> · ` : ''}${KIND[item.kind] ?? 'Item'} · ${date(item.published)}${['description', 'caption'].includes(item.source) ? ` · from the ${item.source} only` : ''}</p>
+<p class="meta">${byline && creator ? `<a href="${root}creators/${esc(creator.id)}/">${esc(creator.name)}</a> · ` : ''}${KIND[item.kind] ?? 'Item'} · ${date(item.published)}${item.source === 'narrative' ? ' · from a stored AI description of the video' : ['description', 'caption'].includes(item.source) ? ` · from the ${item.source} only` : ''}</p>
 <h3><a href="${href(item.url)}">${esc(item.title)}</a></h3>
 <p>${esc(item.summary)}</p>
 ${item.points.length ? `<details><summary>Key points</summary><ul>${item.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></details>` : ''}
