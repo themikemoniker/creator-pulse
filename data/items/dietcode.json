@@ -1,5 +1,21 @@
 [
  {
+  "id": "yt-8yxuLdKOE-8",
+  "kind": "short",
+  "title": "Softmax Explained Simply | ML Interview Question",
+  "url": "https://www.youtube.com/shorts/8yxuLdKOE-8",
+  "published": "2026-12-12T13:46:50.000Z",
+  "source": "transcript",
+  "summary": "The video explains the softmax function as exponentiating each score and dividing by the sum, so outputs fall between 0 and 1 and add up to 1. It says softmax is used for attention scores and argues that the exponential amplifies small differences between values.",
+  "points": [
+   "Softmax divides each exponentiated score by the sum of all exponentiated scores, giving values between 0 and 1 that sum to 1.",
+   "It is used to compute attention scores in transformer models.",
+   "The exponential function grows rapidly, so small differences between inputs become large differences in output."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-jUUFv_KzRy0",
   "kind": "video",
   "title": "Temperature, Softmax, Top-K, Top-P: LLM Decoding Explained Simply | AI Terms Ep 04",

@@ -1,7 +1,59 @@
 {
- "generatedAt": "2026-12-12T15:20:27.286Z",
+ "generatedAt": "2026-12-12T18:21:21.007Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-1PNnzfwVQKM",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "You can change your life in 12 months #shorts",
+   "url": "https://www.youtube.com/shorts/1PNnzfwVQKM",
+   "published": "2026-12-12T17:39:35.000Z",
+   "summary": "A short promo in which the creator walks through a month-by-month view of their year, from starting an AI agency to committing to their team. The message is that a year can meaningfully change your life.",
+   "tags": []
+  },
+  {
+   "id": "yt-CZhuY1fInqc",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Bigger goals in 2027 #shorts",
+   "url": "https://www.youtube.com/shorts/CZhuY1fInqc",
+   "published": "2026-12-12T17:08:50.000Z",
+   "summary": "A very short clip with a fragment of speech over music that refers to a star. The transcript is too thin to tell what it is about.",
+   "tags": []
+  },
+  {
+   "id": "yt-C0xtVzL2gpw",
+   "creator": "Nick Saraev",
+   "kind": "video",
+   "title": "you need to check this out (3d world building with astra)",
+   "url": "https://www.youtube.com/watch?v=C0xtVzL2gpw",
+   "published": "2026-12-12T16:58:38.000Z",
+   "summary": "A YouTube creator demos a 3D explorable environment, a dilapidated pool or sauna in an old factory, that they say was designed entirely in \"GPT-6.3 Astra\" and runs directly in a Chrome browser with no download. They credit developer Thomas Rickard, whose goal was a clean-room global illumination implementation, and say the model helped with C++ optimizations, GLSL shading, and custom HDR. The creator argues that creatives should embrace AI rather than fear it.",
+   "tags": []
+  },
+  {
+   "id": "yt-sFx6-HDgqmI",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Half the news is AI news now and the kids know it #shorts",
+   "url": "https://www.youtube.com/shorts/sFx6-HDgqmI",
+   "published": "2026-12-12T16:36:20.000Z",
+   "summary": "The creator argues that AI now makes up a large share of general news and that young people are well aware of its impact. They bring up the release of Astra 6.3 and people mocking a figure named Clavicular, and they question whether Sam Altman is closely tuned into these discussions.",
+   "tags": []
+  },
+  {
+   "id": "yt-j14IAAuqPyY",
+   "creator": "Wanderloots",
+   "kind": "short",
+   "title": "The NEW Hermes? 🤯 Hermes Agent 1.0 Release (out of beta) #agenticai #hermesagent #ai",
+   "url": "https://www.youtube.com/shorts/j14IAAuqPyY",
+   "published": "2026-12-12T15:57:55.000Z",
+   "summary": "The video introduces Hermes Agent 1.0, which has left beta and has a redesigned interface. It promises to explain what changed, how older features map to the new design, and how to keep existing workflows while using the new features.",
+   "tags": [
+    "harnesses"
+   ]
+  },
   {
    "id": "yt-U7WKccxFb2I",
    "creator": "exit node",
@@ -13,6 +65,16 @@
    "tags": [
     "harnesses"
    ]
+  },
+  {
+   "id": "yt-8yxuLdKOE-8",
+   "creator": "Dietcode",
+   "kind": "short",
+   "title": "Softmax Explained Simply | ML Interview Question",
+   "url": "https://www.youtube.com/shorts/8yxuLdKOE-8",
+   "published": "2026-12-12T13:46:50.000Z",
+   "summary": "The video explains the softmax function as exponentiating each score and dividing by the sum, so outputs fall between 0 and 1 and add up to 1. It says softmax is used for attention scores and argues that the exponential amplifies small differences between values.",
+   "tags": []
   },
   {
    "id": "yt-9Y47m4aZknY",
@@ -498,58 +560,6 @@
    "url": "https://www.youtube.com/shorts/G4uGLzUTuG4",
    "published": "2026-12-10T19:04:44.000Z",
    "summary": "The creator runs LM Studio's arm64 Linux build with CUDA on an RTX Spark laptop as a proof of concept. Token generation speed was about 61 tokens per second on battery, dropped to about 15 when plugged in, and returned to about 67 when unplugged again, with balanced power mode in both cases.",
-   "tags": []
-  },
-  {
-   "id": "yt-ysOB0AcDkWQ",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "AI is binary. Get replaced or do the replacing #shorts",
-   "url": "https://www.youtube.com/shorts/ysOB0AcDkWQ",
-   "published": "2026-12-10T17:37:13.000Z",
-   "summary": "A short promo says AI is a binary choice: you either get replaced by AI or you do the replacing and profit. It claims industry money is flowing into AI and that few people understand the urgency.",
-   "tags": []
-  },
-  {
-   "id": "yt-2cVnzx6ztJo",
-   "creator": "Theo (t3.gg)",
-   "kind": "video",
-   "title": "Google Fixed Your Antigravity Sub (Kinda)",
-   "url": "https://www.youtube.com/watch?v=2cVnzx6ztJo",
-   "published": "2026-12-10T17:30:39.000Z",
-   "summary": "Google AI Ultra subscriptions can now be used in third-party harnesses such as Pi and Hermes Agent, as part of a 30-day pilot. The presenter explains how AI labs limit subscriptions by who uses them, where they can be used, and how much usage they include, and says Google's third-party quota is a small monthly bucket, which he found to be about $200 of usage.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-7IGQlhmLZKI",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "She talks to AI more than me #shorts",
-   "url": "https://www.youtube.com/shorts/7IGQlhmLZKI",
-   "published": "2026-12-10T17:06:41.000Z",
-   "summary": "A short comedic clip where people banter about someone talking to AI more than their partner, with a car that isn't moving as the joke. It contains no substantive discussion of AI.",
-   "tags": []
-  },
-  {
-   "id": "yt-L_qBgNj7Aso",
-   "creator": "Christian Johnston",
-   "kind": "short",
-   "title": "How to Prevent AI Psychosis: One Word Can Shift ChatGPT's Answer",
-   "url": "https://www.youtube.com/shorts/L_qBgNj7Aso",
-   "published": "2026-12-10T17:04:29.000Z",
-   "summary": "The speaker argues that chatbots work by predicting the next word, so a single word in a prompt can shift the answer a lot, and this bias can lead to harmful advice and even AI psychosis. They suggest using an anti-bias skill and sharing the warning with others.",
-   "tags": []
-  },
-  {
-   "id": "yt-7Us-S4qoEUA",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "This is your competition. Ask them what 2% of 100 is #shorts",
-   "url": "https://www.youtube.com/shorts/7Us-S4qoEUA",
-   "published": "2026-12-10T16:35:01.000Z",
-   "summary": "A short clip shows people in Miami failing to answer \"what's 2% of 100?\" The creator uses this to argue that basic skills are rare and that the competition is weaker than people assume.",
    "tags": []
   }
  ]

@@ -1,53 +1,59 @@
 {
- "overview": "Wanderloots makes hands-on videos about building with AI agents, mainly the Hermes agent and Google AI Studio. Their stated view is that an agent-first setup holds up as interfaces change, and that planning with an agent before executing works better. They also favor self-hosting one agent and reaching it from every device over cloud chat tools.",
+ "overview": "Wanderloots makes short videos about agentic AI tools, mostly centered on Hermes Agent 1.0 and how to self-host it, reach it from devices, and wire it into coding workflows. Their views lean toward practical setup: build an agent system once and keep it flexible, plan before executing, and use AI to improve over time. Several items are feature walkthroughs and show little opinion beyond those themes.",
  "opinions": [
   {
-   "text": "Building with an agent-first mindset produces a system that stays future-proof even when the UI changes. They argue the underlying architecture of Hermes stays the same while the interface gets redesigned.",
-   "ids": [
-    "yt-aJn5xVMKpGc"
-   ]
-  },
-  {
-   "text": "Self-hosting one agent and reaching it from every device is more useful than cloud chat tools. They say a single setup lets them control all their agents from a phone.",
+   "text": "Self-hosting one agent and reaching it from every device is more useful than cloud chat tools, and a single setup can control all agents from a phone.",
    "ids": [
     "yt-6oRKoHsyxnE"
    ]
   },
   {
-   "text": "Planning with an agent before executing is better than jumping straight into building.",
+   "text": "Build an agent setup once and swap the underlying coding harness as the best option changes, rather than locking the workflow to one tool.",
+   "ids": [
+    "yt-BDdy1MamCfE"
+   ]
+  },
+  {
+   "text": "An agent-first design stays future-proof even when the UI changes, since the underlying architecture persists.",
+   "ids": [
+    "yt-aJn5xVMKpGc"
+   ]
+  },
+  {
+   "text": "Google AI Studio is one of the best ways to build apps and is a good starting point for beginners, and it is always better to plan with an agent before executing.",
    "ids": [
     "yt-M5OkGrbBqFk"
    ]
   },
   {
-   "text": "Google AI Studio is one of the best ways to build apps, and they recommend it to beginners.",
+   "text": "AI is one of the most powerful tools ever invented, and using it to improve over time is one of the most interesting use cases.",
    "ids": [
-    "yt-M5OkGrbBqFk"
+    "yt-8AUUsY0-tRo"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Hermes Agent 1.0's redesigned app renames sessions to chats, profiles to agents, cron jobs to routines, and gateways to machines, and adds cross-machine group chats and inbox-style filtering.",
-   "id": "yt-aJn5xVMKpGc"
-  },
-  {
-   "text": "To reach a self-hosted Hermes agent from a phone, serve Hermes web access over a Tailscale private network and add a username and password. A research task started on desktop then continues in sync on mobile.",
+   "text": "Hermes web access can be served over a Tailscale private network with a username and password added, letting a task started on desktop continue in sync on a phone.",
    "id": "yt-6oRKoHsyxnE"
   },
   {
-   "text": "Linking a Google AI Studio app to GitHub with two-way sync lets the same project move between Antigravity, Codex, Claude Code, and Hermes, with a handoff file passed between agents.",
+   "text": "Linking a Google AI Studio app to GitHub with two-way sync lets the same project move between Claude Code, Codex, Hermes, and other agents and back into AI Studio.",
    "id": "yt-M5OkGrbBqFk"
   },
   {
-   "text": "Apps built in AI Studio can be published through Cloud Run, or deployed from GitHub to Vercel or Netlify.",
-   "id": "yt-M5OkGrbBqFk"
+   "text": "A dedicated coding agent can run in a Docker terminal backend with a mounted project folder, delegate implementation to the Codex CLI, and use a Kanban board with human approval gates.",
+   "id": "yt-BDdy1MamCfE"
   },
   {
-   "text": "The video includes a mapping of old Hermes features to their new UI locations, which helps existing users find where things moved.",
+   "text": "Hermes Agent 1.0 renamed sessions to chats, profiles to agents, cron jobs to routines, and gateways to machines, with a mapping from old features to the new UI.",
    "id": "yt-aJn5xVMKpGc"
+  },
+  {
+   "text": "Hermes Agent 1.0 has left beta with a redesigned interface, and the release covers how older features map to the new design and how to keep existing workflows.",
+   "id": "yt-j14IAAuqPyY"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T09:23:55.940Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-12T18:21:21.006Z"
 }
