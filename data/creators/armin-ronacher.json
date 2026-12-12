@@ -1,59 +1,53 @@
 {
- "overview": "Armin Ronacher's recent items cover AI and systems programming. On AI, they find it genuinely empowering and use it daily, but argue it carries moral costs that often fall on people who don't benefit from it, and they ask for nuanced debate rather than sides. A satirical piece about a solo-run company also suggests that AI tools let one person do the work of many while making niches easy for others to copy. The third item is a Rust argument that mutex poisoning should be removed from the default Mutex.",
+ "overview": "Armin Ronacher's items describe AI as genuinely empowering: they use it daily, including for troubleshooting far beyond coding, but they also see significant moral costs that fall on people who don't benefit, and they want that debated with nuance. The rest of the items cover Rust's mutex poisoning design and a hobby project using voice models. The \"What is Codemode\" item is written by Mario Zechner, not Armin, so it is left out of the opinions and highlights below.",
  "opinions": [
   {
-   "text": "AI is genuinely empowering and the author uses it every day, but it carries significant moral costs, many borne by people who won't benefit from it.",
+   "text": "AI is genuinely empowering and they use it every day, but it carries significant moral costs, many borne by people who won't benefit from it. They think the debate should be held with nuance rather than by picking sides.",
    "ids": [
     "web-cfc8c46c5c2d"
    ]
   },
   {
-   "text": "AI should be discussed with nuance rather than as opposing camps or hatred; the author wants room for competing views in the debate.",
+   "text": "Coding agents are useful well beyond software work. Models have been very good at debugging networking equipment, and the author has used an agent to troubleshoot routers and modems.",
    "ids": [
-    "web-cfc8c46c5c2d"
+    "web-237b8443c9bc"
    ]
   },
   {
-   "text": "AI tools let a single person work alone at a scale that used to need a team, but the same tools make a niche easy for others to copy, so such businesses may become leaner or fail.",
-   "ids": [
-    "web-9433cc75a7ef"
-   ]
-  },
-  {
-   "text": "Rust's mutex poisoning does more harm than good: it should be removed from the default std::sync::Mutex, with an opt-in Poison<T> wrapper for the rare cases that need it.",
+   "text": "Rust's mutex poisoning does more harm than good. It should be removed from the default std::sync::Mutex or made opt-in through a wrapper such as Poison<T>, and making lock() panic instead would be the worst option.",
    "ids": [
     "web-1287fbaba097"
    ]
   },
   {
-   "text": "Making lock() panic instead of returning a poisoning error would be the worst option for Rust's mutex design.",
+   "text": "Voice-cloned models can be pushed further than expected. Instructed cloned voices, such as a 'sad' delivery reused from a cloned embedding, came out better than the author anticipated and are good enough for distinctive game voice-overs.",
    "ids": [
-    "web-1287fbaba097"
+    "web-e2dff6563e91"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Mutex poisoning makes later lock() calls return an error after a panic while the lock is held; the piece cites real cases where this caused deadlocks, outages, and failed recovery, and notes the standard library and ecosystem already largely ignore it.",
+   "text": "When an agent changes the router, it can cut off its own internet access. Routing through iPhone USB tethering, ranked above Wi-Fi, keeps the agent online while the Mac still reaches the router over Wi-Fi.",
+   "id": "web-237b8443c9bc"
+  },
+  {
+   "text": "Rust mutex poisoning has caused real deadlocks, outages, and failed recoveries, and the standard library and wider ecosystem already largely ignore it.",
    "id": "web-1287fbaba097"
   },
   {
-   "text": "Using Princess Mononoke's Irontown conflict, the author frames AI as a tool that empowers its users while imposing costs on others.",
-   "id": "web-cfc8c46c5c2d"
+   "text": "In Qwen3-TTS, a cloned speaker embedding can be reused in the CustomVoice model so that style instructions like 'sad' apply to the cloned voice.",
+   "id": "web-e2dff6563e91"
   },
   {
-   "text": "In the satirical Bob's Company piece, three remaining engineers review large volumes of AI-generated pull requests sent on weekends, showing how AI can shift work onto a small team.",
-   "id": "web-9433cc75a7ef"
+   "text": "Asking an agent to review network settings fixed a problematic IPv6 setup, and a Netgear Orbi UI error was traced to hidden inputs.",
+   "id": "web-237b8443c9bc"
   },
   {
-   "text": "The proposed fix is an opt-in Poison<T> wrapper, keeping poisoning for the rare code that needs it while the default Mutex drops it.",
-   "id": "web-1287fbaba097"
-  },
-  {
-   "text": "The author asks for a conversation about AI that makes room for nuance, not hatred.",
+   "text": "Princess Mononoke's Irontown conflict, with its competing factions and neutral figure Ashitaka, is used as a lens on how a tool can empower its users while imposing costs on others.",
    "id": "web-cfc8c46c5c2d"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T15:23:36.805Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-12T19:41:15.724Z"
 }

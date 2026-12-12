@@ -1,5 +1,62 @@
 [
  {
+  "id": "ig-Dg04OipOm69",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/Dg04OipOm69/",
+  "published": "2026-12-11T15:13:09.000Z",
+  "source": "narrative",
+  "summary": "The presenter argues people should stop typing and use fast speech-to-text dictation, recommending Cohere's Transcribe Nano model as very fast and running locally through Hammerspoon without a paid service. He says Apple's on-device dictation is lackluster by comparison.",
+  "points": [
+   "Dictation is much faster than typing for getting ideas onto a page or into an agent.",
+   "Cohere's Transcribe Nano is shown transcribing in near real time in a split-screen demo.",
+   "Apple's on-device dictation is described as lackluster, which is why it is not recommended.",
+   "Many commenters reportedly installed the Cohere model and are happy with it."
+  ],
+  "opinion": "Dictation is much faster than typing for getting work done and feeding ideas into an AI agent.",
+  "tags": [
+   "speech"
+  ]
+ },
+ {
+  "id": "ig-DgyByWTT8CQ",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/DgyByWTT8CQ/",
+  "published": "2026-12-10T12:38:38.000Z",
+  "source": "narrative",
+  "summary": "The presenter reassures a viewer with a 32GB Apple Silicon machine that useful local models still fit, explaining that quantization and a smaller KV cache or context length help. He suggests Qwen 3 27B at Q5 on 32GB, recommends OMLX or MLX, and says an upcoming Qwen 4 27B model should also fit.",
+  "points": [
+   "A 35B-parameter model like Qwen 4 would need Q2 quantization to fit in 32GB.",
+   "Qwen 3 27B at Q5 can run on a 32GB M-series Mac.",
+   "He suggests OMLX or MLX on Apple Silicon, while noting things may have changed.",
+   "An upcoming Qwen 4 27B model is expected to fit in 32GB and be smarter than a similar-size dense model, though slower."
+  ],
+  "opinion": "32GB of unified memory is enough to run capable local models, so owners should not be discouraged.",
+  "tags": [
+   "m1-max"
+  ]
+ },
+ {
+  "id": "ig-DgvzjiMhIY8",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/DgvzjiMhIY8/",
+  "published": "2026-12-09T16:00:53.000Z",
+  "source": "narrative",
+  "summary": "The presenter says users no longer need to type because free, near-instant dictation runs on any computer. He contrasts paid services like Whisper Flow with the original open-weight Whisper and recommends NVIDIA's Parakeet and Cohere's Transcribe 2 Nano as faster, better alternatives available free on Hugging Face.",
+  "points": [
+   "Parakeet is about 650M parameters and Cohere Transcribe 2 Nano is about 450M parameters.",
+   "The models can be set up with a simple Python script and Hammerspoon.",
+   "The models are free to use from Hugging Face, with no payment required.",
+   "Viewers are encouraged to have their own AI agents build personal dictation programs."
+  ],
+  "opinion": "Viewers should use their own AI agents to build personal dictation tools instead of paying for dictation services.",
+  "tags": [
+   "speech"
+  ]
+ },
+ {
   "id": "yt-ldLc7_ETHKE",
   "kind": "short",
   "title": "November 13, 2026",

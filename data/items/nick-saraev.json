@@ -54,6 +54,25 @@
   "tags": []
  },
  {
+  "id": "ig-Dgw7LmUAH5t",
+  "kind": "instagram",
+  "title": "Comment \"CODING\" to get this free Microsoft plugin that cuts your AI coding usag",
+  "url": "https://www.instagram.com/reel/Dgw7LmUAH5t/",
+  "published": "2026-12-10T02:20:56.000Z",
+  "source": "narrative",
+  "summary": "The presenter promotes Microsoft's free open-source TokenEconomizer, which saves successful agent actions as reusable micro-skills and removes unused tools from requests to lower Claude Code token costs. He shows a chart claiming cost per session drops 18.4 to 30.9 percent over six sessions.",
+  "points": [
+   "Without it, Claude Code repeatedly relearned how to run pytest across sessions, costing money each time.",
+   "Saved micro-skills such as running tests with python -m pytest load automatically in later sessions.",
+   "Unused tools are stripped from requests to save tokens.",
+   "The chart's claimed savings are 18.4 to 30.9 percent lower cost per session over six sessions."
+  ],
+  "opinion": "",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt--CpzxgwgSQg",
   "kind": "video",
   "title": "The World's Shortest Course on Surviving the AI Economy",

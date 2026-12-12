@@ -16,6 +16,22 @@
   "tags": []
  },
  {
+  "id": "ig-DgvViEvTyxt",
+  "kind": "instagram",
+  "title": "I built AI agents that handle the annoying parts of my life 🤖😈",
+  "url": "https://www.instagram.com/reel/DgvViEvTyxt/",
+  "published": "2026-12-09T11:33:02.000Z",
+  "source": "narrative",
+  "summary": "The presenter describes three AI agents he uses for everyday hassles: one looks up sale history and pricing for real estate links, one pursues restaurant refunds by emailing support, and one stops his EV charging session at the 4-hour free limit. He says his preferred tool is Grok Bot, which he notes is not sponsored.",
+  "points": [
+   "Home Price Watch takes a property link, extracts the address, and replies with sale history and current pricing.",
+   "Personal Refunds emails support with a receipt photo, follows up persistently, and secured two free meal vouchers.",
+   "EV Charger Bot stops the public charger session at exactly the 4-hour free limit to avoid a $20 fee."
+  ],
+  "opinion": "He presents these agent setups as clever automation hacks and prefers Grok Bot as his tool.",
+  "tags": []
+ },
+ {
   "id": "yt-bbxprJHH-5U",
   "kind": "video",
   "title": "4 Things I Wish I Knew Before Quitting My Job to Build My Own Apps",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:21:21.007Z",
+ "generatedAt": "2026-12-12T19:41:22.657Z",
  "windowHours": 48,
  "items": [
   {
@@ -137,6 +137,18 @@
    "published": "2026-12-12T00:38:16.000Z",
    "summary": "A short clip in which the speaker turns down a club night to play with GPT-6.3 Astra. He says it levels the playing field so people can build things like an MCP without developers, and he canceled a vacation to keep experimenting.",
    "tags": []
+  },
+  {
+   "id": "web-237b8443c9bc",
+   "creator": "Armin Ronacher",
+   "kind": "post",
+   "title": "Debugging Routers",
+   "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+   "published": "2026-12-12T00:00:00.000Z",
+   "summary": "The author uses Pi, a terminal coding agent, for troubleshooting beyond coding, including finding ISP credentials on a rental modem and fixing a Netgear Orbi UI error caused by hidden inputs. Changing the router can cut off the agent's internet access, so they route internet through iPhone USB tethering with that service ranked above Wi-Fi, while the Mac still reaches the router over Wi-Fi. They also had the agent review network settings, which fixed a problematic IPv6 setup.",
+   "tags": [
+    "harnesses"
+   ]
   },
   {
    "id": "yt-bOHh6oA6YwA",
@@ -362,6 +374,18 @@
    "tags": []
   },
   {
+   "id": "ig-Dg04OipOm69",
+   "creator": "ashabuilds",
+   "kind": "instagram",
+   "title": "Reel by @ashabuilds",
+   "url": "https://www.instagram.com/reel/Dg04OipOm69/",
+   "published": "2026-12-11T15:13:09.000Z",
+   "summary": "The presenter argues people should stop typing and use fast speech-to-text dictation, recommending Cohere's Transcribe Nano model as very fast and running locally through Hammerspoon without a paid service. He says Apple's on-device dictation is lackluster by comparison.",
+   "tags": [
+    "speech"
+   ]
+  },
+  {
    "id": "yt-GmUQQ-BYD1s",
    "creator": "Jake Van Clief",
    "kind": "short",
@@ -551,16 +575,6 @@
    "tags": [
     "harnesses"
    ]
-  },
-  {
-   "id": "yt-G4uGLzUTuG4",
-   "creator": "Alex Ziskind",
-   "kind": "short",
-   "title": "NVIDIA Didn't Want Me to Do This… Linux on RTX Spark",
-   "url": "https://www.youtube.com/shorts/G4uGLzUTuG4",
-   "published": "2026-12-10T19:04:44.000Z",
-   "summary": "The creator runs LM Studio's arm64 Linux build with CUDA on an RTX Spark laptop as a proof of concept. Token generation speed was about 61 tokens per second on battery, dropped to about 15 when plugged in, and returned to about 67 when unplugged again, with balanced power mode in both cases.",
-   "tags": []
   }
  ]
 }

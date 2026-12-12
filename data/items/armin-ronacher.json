@@ -1,5 +1,24 @@
 [
  {
+  "id": "web-237b8443c9bc",
+  "kind": "post",
+  "title": "Debugging Routers",
+  "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+  "published": "2026-12-12T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author uses Pi, a terminal coding agent, for troubleshooting beyond coding, including finding ISP credentials on a rental modem and fixing a Netgear Orbi UI error caused by hidden inputs. Changing the router can cut off the agent's internet access, so they route internet through iPhone USB tethering with that service ranked above Wi-Fi, while the Mac still reaches the router over Wi-Fi. They also had the agent review network settings, which fixed a problematic IPv6 setup.",
+  "points": [
+   "Pi runs in a terminal, so it works on remote servers and in recovery consoles.",
+   "The agent found the modem's credentials in plain text on its HTML status page within a minute.",
+   "If the agent's own internet depends on the router it is changing, it can lose access to its token source. Prioritizing iPhone USB tethering in the network service order avoids this.",
+   "The agent found poor networking choices and fixed the IPv6 configuration the author had not wanted to tackle."
+  ],
+  "opinion": "Models have been very good at debugging networking equipment, and agents are useful for troubleshooting tasks well beyond coding.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "web-9433cc75a7ef",
   "kind": "post",
   "title": "Bob’s Company",

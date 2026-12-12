@@ -1,55 +1,68 @@
 {
- "overview": "ashabuilds makes videos about running AI locally and choosing hardware for it. Their recent items focus on local inference, hardware trade-offs, and benchmarking, with a clear preference for local, self-run models. They also take a position on AI regulation, arguing it should target frontier labs rather than small local models.",
+ "overview": "ashabuilds posts short reels and longer videos about building with local and open-weight AI. Their recurring themes are free, local tooling (dictation, local models on consumer hardware) and skepticism of headline speed numbers, especially for agent and harness workloads. They also argue that regulation should focus on frontier labs rather than small local models.",
  "opinions": [
   {
-   "text": "Local AI is worth getting more people to run on their own machines, and small local models should not be the target of regulation.",
+   "text": "Dictation beats typing for getting work done and feeding ideas to an AI agent, and it can be free and local rather than a paid service.",
    "ids": [
-    "yt-ldLc7_ETHKE"
+    "ig-Dg04OipOm69",
+    "ig-DgvzjiMhIY8"
    ]
   },
   {
-   "text": "Regulation should focus on large frontier labs, since AI accidents are a serious risk to people's lives, while small models people run themselves are a different category, like pocket knives versus ballistics.",
+   "text": "Viewers should build their own dictation tools with AI agents instead of paying for dictation services.",
    "ids": [
-    "yt-ldLc7_ETHKE"
+    "ig-DgvzjiMhIY8"
    ]
   },
   {
-   "text": "For agent and harness work, memory capacity matters more than raw speed, so a 128 GB Strix Halo machine is a better buy than a faster 96 GB Mac Studio because it can fit a larger mixture-of-experts model.",
+   "text": "Consumer hardware, including 32GB Apple Silicon machines, is enough for useful local models when quantization and context length are tuned, so owners should not be discouraged.",
+   "ids": [
+    "ig-DgyByWTT8CQ"
+   ]
+  },
+  {
+   "text": "For agent and harness work, time to first token (prefill) matters more than tokens-per-second decode speed, and speed claims are misleading unless quality is also checked.",
+   "ids": [
+    "yt-u0sZXWDCo8Q",
+    "yt-aDpy_Cj3fLM",
+    "yt-zLj76SZZmpc"
+   ]
+  },
+  {
+   "text": "For local AI, fitting a larger model matters more than raw speed, so a 128 GB Strix Halo machine is a better buy than a faster 96 GB Mac Studio.",
    "ids": [
     "yt-Nt5j3x-59EU"
    ]
   },
   {
-   "text": "Tokens-per-second decode speed is a misleading headline benchmark for long-prompt workloads; time to first token better reflects real user experience.",
+   "text": "Regulation should target large frontier labs, not small models people run locally, and more people should run local AI.",
    "ids": [
-    "yt-u0sZXWDCo8Q"
-   ]
-  },
-  {
-   "text": "Time to first token is probably the most important metric the field needs to benchmark against.",
-   "ids": [
-    "yt-u0sZXWDCo8Q"
+    "yt-ldLc7_ETHKE"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "With agent harnesses loading around 18,000 or more tokens of context, the model must read the whole prompt before responding, so time to first token matters more than decode tokens per second.",
-   "id": "yt-u0sZXWDCo8Q"
+   "text": "Switching from Vulkan to HIP on AMD ROCm cut time to first token from about 55 s to 19.4 s on the same hardware, with decode speed unchanged.",
+   "id": "yt-aDpy_Cj3fLM"
   },
   {
-   "text": "A head-to-head of a 96 GB M3 Ultra Mac Studio and a 128 GB Framework Desktop (Strix Halo) across decode speed, model fit, time to first token, output quality, and MLX/caching effects.",
+   "text": "A community llama.cpp fork recreates much of the prefill gain, and DFlash speculative decoding lowered decode speed at long context.",
+   "id": "yt-zLj76SZZmpc"
+  },
+  {
+   "text": "Cohere's Transcribe Nano is recommended as a fast, local dictation model run through Hammerspoon, with no paid service needed.",
+   "id": "ig-Dg04OipOm69"
+  },
+  {
+   "text": "Qwen 3 27B at Q5 is suggested for 32GB machines, using MLX or OMLX, with quantization and a smaller KV cache or context length to fit.",
+   "id": "ig-DgyByWTT8CQ"
+  },
+  {
+   "text": "A transcript compares a 96 GB M3 Ultra Mac Studio with a 128 GB Strix Halo box across decode speed, model fit, time to first token, and output quality.",
    "id": "yt-Nt5j3x-59EU"
-  },
-  {
-   "text": "The Strix Halo box is recommended for agent and harness work because its extra memory fits a larger mixture-of-experts model that runs faster despite lower memory bandwidth.",
-   "id": "yt-Nt5j3x-59EU"
-  },
-  {
-   "text": "Argues regulation should target large frontier labs rather than small models people run locally on their own computers.",
-   "id": "yt-ldLc7_ETHKE"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T15:24:16.382Z"
+ "itemCount": 8,
+ "builtAt": "2026-12-12T19:41:22.655Z"
 }
