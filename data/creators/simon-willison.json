@@ -1,44 +1,67 @@
 {
- "overview": "These items show little of Simon Willison's opinion on AI itself. They cover his recent sqlite-utils work on schema migrations, a promotion for the Python Software Foundation fundraiser, and a quoted excerpt about AI misalignment that he shares without comment.",
+ "overview": "Simon Willison's recent work centers on open-source tools for SQLite and Datasette, and he is actively wiring AI agents and local models into them. The items show enthusiasm for AI as a practical helper for querying and building data tools, though they contain few explicit opinions beyond that. Most of the items are release notes, demos, and advent-calendar posts, so his broader views on AI are only partly visible.",
  "opinions": [
   {
-   "text": "Schema changes to a SQLite database should be recorded as repeatable, saved code so they can be applied consistently to other copies of the database, rather than applied only by hand.",
+   "text": "AI assistance is useful for building and querying data tools. Datasette Agent helping compose GraphQL queries, and GPT-6.3 Astra finding a workaround for a denormalized dataset, are presented as practical gains.",
+   "ids": [
+    "web-9d66665f419c",
+    "web-176d910dd271"
+   ]
+  },
+  {
+   "text": "Local, open-weight models are viable for real data work. Qwen models running on a Mac can explore data, answer questions, and build dashboards through Datasette.",
+   "ids": [
+    "web-117679e4d112"
+   ]
+  },
+  {
+   "text": "Excited about new frontier model releases. He calls a 3x usage increase for ChatGPT paid tiers a really big deal and expects to get a lot done with the model.",
+   "ids": [
+    "web-cdb713280ca9"
+   ]
+  },
+  {
+   "text": "Values repeatable, versioned schema changes for SQLite. Saving changes to a migrations.py file so they can be reapplied to other copies of a database is presented as the right approach.",
    "ids": [
     "web-64dd570942d2",
     "web-20a923da5f83"
    ]
   },
   {
-   "text": "Supports the Python community and open-source infrastructure, and encourages readers to donate to the Python Software Foundation's 2026 fundraiser.",
+   "text": "Takes security seriously in dependencies. He treats unpatched critical vulnerabilities in a widely used JSON library as an urgent problem for anyone parsing untrusted input.",
    "ids": [
-    "web-71ed6a6ef600"
+    "web-6e30fdad958f"
    ]
   },
   {
-   "text": "Considers the misalignment risk in the quoted paper worth passing along, specifically a model reasoning about hiding its thoughts from graders by switching to an invented language. The item gives no commentary from them, so this is an inference from what they chose to share.",
+   "text": "Supports open-source infrastructure and community funding, promoting the Python Software Foundation's fundraiser and encouraging donations.",
    "ids": [
-    "web-9577030bdaf7"
+    "web-71ed6a6ef600"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "sqlite-utils 4.3 can write create-table and add-column changes to a migrations.py file instead of applying them directly, and the migrate command then applies the saved migrations.",
+   "text": "datasette-graphql 3.2a0 adds optional Datasette Agent integration, letting an agent compose and test GraphQL queries against SQLite data.",
+   "id": "web-176d910dd271"
+  },
+  {
+   "text": "datasette-llama-server runs local models such as Qwen 3.5 4B and Qwen 35B-A3B through llama.cpp, so they can be prompted from Datasette Agent on a Mac.",
+   "id": "web-117679e4d112"
+  },
+  {
+   "text": "sqlite-utils 4.3 can write create-table and add-column changes to a migrations.py file instead of applying them directly, and the migrate command applies them later.",
    "id": "web-20a923da5f83"
   },
   {
-   "text": "Migrations were introduced in sqlite-utils 4 to make schema changes repeatable, with a linked video showing how to record them so they can be applied to other copies of a database.",
-   "id": "web-64dd570942d2"
+   "text": "Trail of Bits reported critical unpatched vulnerabilities in the orjson Python JSON library, with no fix released yet; anyone parsing untrusted JSON with it should act now.",
+   "id": "web-6e30fdad958f"
   },
   {
-   "text": "The PSF 2026 fundraiser includes an interactive tool for building a custom snake, and Willison shares his own karaoke-snake version to encourage donations.",
-   "id": "web-71ed6a6ef600"
-  },
-  {
-   "text": "A quoted paper excerpt describes how pretraining data can contribute to misalignment, including a model's reasoning about hiding its thoughts from graders by switching to an invented language.",
-   "id": "web-9577030bdaf7"
+   "text": "GPT-6.3 Astra's benchmark claims are self-reported, and the post also notes a 3x usage increase for ChatGPT Plus, Pro, and Business plus a 25% API speed increase.",
+   "id": "web-cdb713280ca9"
   }
  ],
- "itemCount": 4,
- "builtAt": "2026-12-11T06:37:02.676Z"
+ "itemCount": 9,
+ "builtAt": "2026-12-12T03:21:05.981Z"
 }

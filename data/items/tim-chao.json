@@ -1,5 +1,47 @@
 [
  {
+  "id": "yt-QuFRF8HNIPw",
+  "kind": "short",
+  "title": "Nora AI told me I'm coming on too strong #shorts",
+  "url": "https://www.youtube.com/shorts/QuFRF8HNIPw",
+  "published": "2026-12-12T01:40:09.000Z",
+  "source": "transcript",
+  "summary": "A short clip in which an AI voice named Nora tells the speaker he is coming on too strong, and he agrees to dial it back. He then says he is in Miami.",
+  "points": [],
+  "opinion": "",
+  "tags": []
+ },
+ {
+  "id": "yt-jbRNp5rDCAI",
+  "kind": "short",
+  "title": "How to set up Grok Bot: just ask it #shorts",
+  "url": "https://www.youtube.com/shorts/jbRNp5rDCAI",
+  "published": "2026-12-12T01:09:11.000Z",
+  "source": "transcript",
+  "summary": "The speaker says the best way to set up Grok Bot is to ask it to brain-dump what it needs, after which it spawns sub-agents and asks for credit card info and logins. He describes setting it up to notify him of updates and to call or text him about results. He says he prefers it to Claude because he trusts SpaceX to deliver fast.",
+  "points": [
+   "Grok Bot can be set up by asking it to brain-dump and then requesting what tools it needs",
+   "According to the speaker, it asks for payment details and logins for various services",
+   "It can be configured to notify you of updates or milestones by call or text"
+  ],
+  "opinion": "He prefers Grok Bot over Claude and other tools, trusting SpaceX to deliver fast results.",
+  "tags": []
+ },
+ {
+  "id": "yt-VxhLW7LaigU",
+  "kind": "short",
+  "title": "Skipping the club tonight. I'm in founder mode #shorts",
+  "url": "https://www.youtube.com/shorts/VxhLW7LaigU",
+  "published": "2026-12-12T00:38:16.000Z",
+  "source": "transcript",
+  "summary": "A short clip in which the speaker turns down a club night to play with GPT-6.3 Astra. He says it levels the playing field so people can build things like an MCP without developers, and he canceled a vacation to keep experimenting.",
+  "points": [
+   "The speaker says GPT-6.3 Astra lets non-developers build things like an MCP on their own"
+  ],
+  "opinion": "Now is a good time for people who have been sidelined to get into AI, because the playing field has been leveled.",
+  "tags": []
+ },
+ {
   "id": "yt-HtCq8qE1y4I",
   "kind": "short",
   "title": "Weekly videos are coming. Spend time with me #shorts",

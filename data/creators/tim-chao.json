@@ -1,45 +1,67 @@
 {
- "overview": "Tim Chao's recent items are mostly short promotional videos that treat AI as a business opportunity. They argue that early movers can profit by selling custom AI builds, and that the choice is to replace people or be replaced. Several items are brief comedic clips with no real discussion of AI, and the headline revenue figure is the creator's own claim in a promo, not verified.",
+ "overview": "Tim Chao's recent Shorts treat AI mainly as a business opportunity. He argues that the window is open now, that people who were sidelined can get in because AI lets non-developers build, and that selling custom AI solutions to businesses is where the money is. Much of the feed is promotional, and it mixes sales pitches, lifestyle clips, and jokes, so the opinions are stated more often than they are explained.",
  "opinions": [
   {
-   "text": "AI is a land grab, and early movers who sell custom AI agent solutions to businesses can earn very large sums.",
+   "text": "AI is a land grab: early movers who take aggressive action and sell custom AI solutions to businesses can earn very large sums, and mindset matters more than technical skill.",
    "ids": [
-    "yt-tQ3w1Q_Urv4"
+    "yt-tQ3w1Q_Urv4",
+    "yt-ysOB0AcDkWQ"
    ]
   },
   {
-   "text": "Mindset and aggressive action matter more than technical skill for succeeding in AI sales.",
-   "ids": [
-    "yt-tQ3w1Q_Urv4"
-   ]
-  },
-  {
-   "text": "AI is a binary choice: you either get replaced by AI or you do the replacing, and most people underestimate how urgent this is.",
+   "text": "AI leaves no middle ground: people either get replaced by AI or use it to do the replacing, and few people understand how urgent this is.",
    "ids": [
     "yt-ysOB0AcDkWQ"
    ]
   },
   {
-   "text": "Competition is weaker than people assume, because basic skills are rarer than they expect.",
+   "text": "The playing field has been leveled. People who were sidelined can now build things like MCP tools without being developers, so this is a good time to start.",
+   "ids": [
+    "yt-VxhLW7LaigU"
+   ]
+  },
+  {
+   "text": "Basic skills are rare, so the competition is weaker than people assume.",
    "ids": [
     "yt-7Us-S4qoEUA"
+   ]
+  },
+  {
+   "text": "He prefers Grok Bot to Claude and other tools, and trusts SpaceX to deliver results quickly. He recommends setting it up by asking it to brain-dump what it needs.",
+   "ids": [
+    "yt-jbRNp5rDCAI"
+   ]
+  },
+  {
+   "text": "In sales, he favors a casual 'operator in the trenches' persona over a polished suit look, and he benefits from people assuming he is a developer.",
+   "ids": [
+    "yt-4G--BNJoHeo",
+    "yt-UtNWeeW5OzM"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "The model pitched in this video is subcontracting developers to deliver $50K–$500K custom AI agent deals. The headline figures ($1.8M in deals, about $250K MRR in four months) are self-reported in a promotional piece and should be treated as unverified.",
+   "text": "Setup tip for Grok Bot: ask it to brain-dump what it needs. It then spawns sub-agents and requests credentials, and can be configured to notify or call you about results.",
+   "id": "yt-jbRNp5rDCAI"
+  },
+  {
+   "text": "Promotional content claims custom AI agent deals of $50K to $500K can be won by early movers who subcontract developers, and cites about $1.8M in closed deals within four months.",
    "id": "yt-tQ3w1Q_Urv4"
   },
   {
-   "text": "The replace-or-be-replaced framing is a sales hook. It pushes urgency without describing what work is actually being automated or how.",
-   "id": "yt-ysOB0AcDkWQ"
+   "text": "The speaker says AI now lets people without developer skills build things like MCP integrations, leveling the playing field for those previously sidelined.",
+   "id": "yt-VxhLW7LaigU"
   },
   {
-   "text": "The claim that competition is weak rests on a single informal street clip, not on market data.",
-   "id": "yt-7Us-S4qoEUA"
+   "text": "A sales professional describes deliberately playing up an 'operator in the trenches' persona and using people's assumption that he is a developer to his advantage.",
+   "id": "yt-4G--BNJoHeo"
+  },
+  {
+   "text": "The creator plans weekly videos with a videographer, covering a lifestyle channel alongside business content such as client interviews and AI courses.",
+   "id": "yt-HtCq8qE1y4I"
   }
  ],
- "itemCount": 5,
- "builtAt": "2026-12-11T09:23:36.596Z"
+ "itemCount": 12,
+ "builtAt": "2026-12-12T03:21:15.116Z"
 }

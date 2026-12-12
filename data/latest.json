@@ -1,7 +1,47 @@
 {
- "generatedAt": "2026-12-12T00:20:47.089Z",
+ "generatedAt": "2026-12-12T03:21:15.117Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-_fzxZ2YcVmw",
+   "creator": "Jake Van Clief",
+   "kind": "video",
+   "title": "The last moat in AI is gone?",
+   "url": "https://www.youtube.com/watch?v=_fzxZ2YcVmw",
+   "published": "2026-12-12T03:00:40.000Z",
+   "summary": "This is an interview with Joe, creator of Constellations and Dark Square, and the title asks whether the last moat in AI is gone. The description contains only the framing and a link to his work, so the discussion itself isn't available.",
+   "tags": []
+  },
+  {
+   "id": "yt-QuFRF8HNIPw",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Nora AI told me I'm coming on too strong #shorts",
+   "url": "https://www.youtube.com/shorts/QuFRF8HNIPw",
+   "published": "2026-12-12T01:40:09.000Z",
+   "summary": "A short clip in which an AI voice named Nora tells the speaker he is coming on too strong, and he agrees to dial it back. He then says he is in Miami.",
+   "tags": []
+  },
+  {
+   "id": "yt-jbRNp5rDCAI",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "How to set up Grok Bot: just ask it #shorts",
+   "url": "https://www.youtube.com/shorts/jbRNp5rDCAI",
+   "published": "2026-12-12T01:09:11.000Z",
+   "summary": "The speaker says the best way to set up Grok Bot is to ask it to brain-dump what it needs, after which it spawns sub-agents and asks for credit card info and logins. He describes setting it up to notify him of updates and to call or text him about results. He says he prefers it to Claude because he trusts SpaceX to deliver fast.",
+   "tags": []
+  },
+  {
+   "id": "yt-VxhLW7LaigU",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Skipping the club tonight. I'm in founder mode #shorts",
+   "url": "https://www.youtube.com/shorts/VxhLW7LaigU",
+   "published": "2026-12-12T00:38:16.000Z",
+   "summary": "A short clip in which the speaker turns down a club night to play with GPT-6.3 Astra. He says it levels the playing field so people can build things like an MCP without developers, and he canceled a vacation to keep experimenting.",
+   "tags": []
+  },
   {
    "id": "yt-bOHh6oA6YwA",
    "creator": "Momus Digital",
@@ -10,6 +50,16 @@
    "url": "https://www.youtube.com/shorts/bOHh6oA6YwA",
    "published": "2026-12-11T23:54:09.000Z",
    "summary": "The creator lays out a timeline of Jensen Huang's public statements on Nvidia chips diverted to China, set against what Nvidia allegedly knew at the time, including its handling of the Singapore company Mega Speed. He also describes a method for checking a DeepSeek model's origin, based on the random-number batch sizes a GPU produces when it starts training, which he says points to Nvidia B200 or B300 hardware.",
+   "tags": []
+  },
+  {
+   "id": "web-9d66665f419c",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "published": "2026-12-11T23:52:35.000Z",
+   "summary": "A video shows the datasette-graphql plugin, which adds a GraphQL endpoint for querying SQLite data in Datasette. The latest release adds Datasette Agent support so AI can help construct those queries. The demo includes GPT-6.3 Astra finding a workaround for a denormalized pelican dataset.",
    "tags": []
   },
   {
@@ -33,6 +83,26 @@
    "tags": [
     "harnesses"
    ]
+  },
+  {
+   "id": "web-cdb713280ca9",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "published": "2026-12-11T22:30:41.000Z",
+   "summary": "The post covers OpenAI's GPT-6.3 Astra, citing self-reported benchmarks that put it ahead of Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about a tenth of the cost per task. It also notes a 3x usage increase for ChatGPT Plus, Pro, and Business users, a 25% API speed increase, and new audio, video, and long-running reasoning features.",
+   "tags": []
+  },
+  {
+   "id": "web-176d910dd271",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "datasette-graphql 3.2a0",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "published": "2026-12-11T21:16:05.000Z",
+   "summary": "This is the release note for datasette-graphql 3.2a0, which adds optional Datasette Agent integration. When installed alongside Datasette Agent, the plugin gives the agent tools to compose and test GraphQL queries. The release is demonstrated in a linked video.",
+   "tags": []
   },
   {
    "id": "yt-HtCq8qE1y4I",
@@ -549,28 +619,6 @@
    "published": "2026-12-10T06:46:10.000Z",
    "summary": "The speaker promotes Resolve AI, a production incident SRE agent that helps investigate pages by tracing errors back to specific code changes. It can first run alongside an engineer and later handle routine alerts, escalating only when it cannot find the root cause. A three-month trial offer is mentioned.",
    "tags": []
-  },
-  {
-   "id": "web-71ed6a6ef600",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "PSF Fundraiser campaign for 2026",
-   "url": "https://simonwillison.net/2026/Dec/10/donate/",
-   "published": "2026-12-10T01:39:20.000Z",
-   "summary": "Simon Willison's blog post promotes the Python Software Foundation's 2026 fundraiser, which includes an interactive tool for making a custom snake. He shares his own karaoke-snake version and encourages donations.",
-   "tags": []
-  },
-  {
-   "id": "yt-KLRIjQHptxo",
-   "creator": "Jake Van Clief",
-   "kind": "video",
-   "title": "Stop Building AI Agents. One Folder Helped Me Make $753,000 in 3 Months",
-   "url": "https://www.youtube.com/watch?v=KLRIjQHptxo",
-   "published": "2026-12-10T00:33:15.000Z",
-   "summary": "The creator argues that a well-organized folder of markdown files and documents, read by any AI model, can replace many agent workflows, custom tools, and LMS-style software. He demos a brand-asset folder for a client's company and a coaching-student folder, with a root agents.md that maps the folder and points the model to the right files. He also says a shared folder on Google Drive or his own platform lets a team point their own AI models at the same work.",
-   "tags": [
-    "harnesses"
-   ]
   }
  ]
 }
