@@ -1,5 +1,40 @@
 [
  {
+  "id": "yt-XubpWLQbqZg",
+  "kind": "short",
+  "title": "GPT-6.3 Astra is the 3d KING",
+  "url": "https://www.youtube.com/shorts/XubpWLQbqZg",
+  "published": "2026-12-11T23:29:37.000Z",
+  "source": "transcript",
+  "summary": "The creator demonstrates GPT-6.3 Astra connected to Higgsfield and Blender, using it to animate thousands of pins to match a video clip, build a 3D scene, and create a small driving game. He also says Astra edited the whole video.",
+  "points": [
+   "Astra matched a Higgsfield clip by animating over 20,000 metal pins in Blender.",
+   "It produced a 3D scene with a whale swimming across floating TV screens and a game called Last Flight.",
+   "The creator says Astra also edited the video itself."
+  ],
+  "opinion": "The creator calls GPT-6.3 Astra the king of 3D and says it is an insane 3D animator when paired with the right tools.",
+  "tags": []
+ },
+ {
+  "id": "yt-c8Y0PckYY-s",
+  "kind": "video",
+  "title": "I Tested GPT-6.3 Astra. What You Need to Know.",
+  "url": "https://www.youtube.com/watch?v=c8Y0PckYY-s",
+  "published": "2026-12-11T22:46:48.000Z",
+  "source": "transcript",
+  "summary": "The creator tests a newly released OpenAI model, called \"GPT-6.3 Astra\" in the transcript, across knowledge work, creative 3D and video generation with Higgsfield and Blender, web design, and video editing. He reports the time and API cost of each task and calls the model a big step up from its predecessor, well-rounded, and efficient. He still rates Claude Opus 5.5 higher for design.",
+  "points": [
+   "Per the benchmarks he cites, the model placed first on 7 of 9 OpenAI-shared evals and came in at a much lower cost per task than the rivals he names (about $4.40 versus roughly $14 and $50).",
+   "Given an open-ended \"get me unblocked\" prompt in Codex, it found a replay-deadline mismatch between the sales page and the email sequence and built a live slide calculator without being asked.",
+   "With creative freedom, it produced 3D and video outputs in under about 10 minutes each for a few dollars of API usage, averaging around 16 minutes and $7.50 per run across his experiments.",
+   "Its web design sites were clean but less creative than Opus, and its 3D editing taste was good while its general design taste was weaker."
+  ],
+  "opinion": "He thinks the model is a big jump over its predecessor and that giving it room to work (\"get out of their way and let them cook\") beats micromanaging, though Claude Opus 5.5 is still his pick for design.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-5AqzDrkdgh0",
   "kind": "short",
   "title": "GPT-6.3 Astra Is Here!",

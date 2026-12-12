@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-11T21:22:32.589Z",
+ "generatedAt": "2026-12-12T00:20:47.089Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-bOHh6oA6YwA",
+   "creator": "Momus Digital",
+   "kind": "short",
+   "title": "How banned Nvidia chips get into China #nvidia #jensenhuang #deepseek #ai #tech",
+   "url": "https://www.youtube.com/shorts/bOHh6oA6YwA",
+   "published": "2026-12-11T23:54:09.000Z",
+   "summary": "The creator lays out a timeline of Jensen Huang's public statements on Nvidia chips diverted to China, set against what Nvidia allegedly knew at the time, including its handling of the Singapore company Mega Speed. He also describes a method for checking a DeepSeek model's origin, based on the random-number batch sizes a GPU produces when it starts training, which he says points to Nvidia B200 or B300 hardware.",
+   "tags": []
+  },
+  {
+   "id": "yt-XubpWLQbqZg",
+   "creator": "Nate Herk",
+   "kind": "short",
+   "title": "GPT-6.3 Astra is the 3d KING",
+   "url": "https://www.youtube.com/shorts/XubpWLQbqZg",
+   "published": "2026-12-11T23:29:37.000Z",
+   "summary": "The creator demonstrates GPT-6.3 Astra connected to Higgsfield and Blender, using it to animate thousands of pins to match a video clip, build a 3D scene, and create a small driving game. He also says Astra edited the whole video.",
+   "tags": []
+  },
+  {
+   "id": "yt-c8Y0PckYY-s",
+   "creator": "Nate Herk",
+   "kind": "video",
+   "title": "I Tested GPT-6.3 Astra. What You Need to Know.",
+   "url": "https://www.youtube.com/watch?v=c8Y0PckYY-s",
+   "published": "2026-12-11T22:46:48.000Z",
+   "summary": "The creator tests a newly released OpenAI model, called \"GPT-6.3 Astra\" in the transcript, across knowledge work, creative 3D and video generation with Higgsfield and Blender, web design, and video editing. He reports the time and API cost of each task and calls the model a big step up from its predecessor, well-rounded, and efficient. He still rates Claude Opus 5.5 higher for design.",
+   "tags": [
+    "harnesses"
+   ]
+  },
   {
    "id": "yt-HtCq8qE1y4I",
    "creator": "Tim Chao",
@@ -539,40 +571,6 @@
    "tags": [
     "harnesses"
    ]
-  },
-  {
-   "id": "web-117679e4d112",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-   "published": "2026-12-09T23:56:27.000Z",
-   "summary": "datasette-llama-server is a new Datasette plugin that runs local models through a llama.cpp llama-server subprocess, so they can be prompted via Datasette Agent. The video demonstrates Qwen 3.5 4B and a larger Qwen 35B-A3B model exploring data, answering questions, and building a custom dashboard with Datasette Apps, all on a Mac.",
-   "tags": [
-    "m1-max"
-   ]
-  },
-  {
-   "id": "yt--CpzxgwgSQg",
-   "creator": "Nick Saraev",
-   "kind": "video",
-   "title": "The World's Shortest Course on Surviving the AI Economy",
-   "url": "https://www.youtube.com/watch?v=-CpzxgwgSQg",
-   "published": "2026-12-09T21:49:12.000Z",
-   "summary": "The speaker argues that AI will match humans at most paid work around 2027 to 2030 and offers five survival rules. The rules are to favor work that is hard to verify with an answer key, build trust and taste in public, lean into human-made artisanal value, own assets rather than just sell skills, and use AI to do more work rather than less.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-E8QSQ_rITKY",
-   "creator": "Prompt Engineering",
-   "kind": "short",
-   "title": "Gemini Agent - Minis",
-   "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
-   "published": "2026-12-09T21:43:36.000Z",
-   "summary": "The video describes Google expanding its Gemini agent to businesses of all sizes and introducing minis, specialized standing-task agents built on it. Personal minis work only for one user with the files they share, while team minis get their own email address and need approval before sensitive actions. Minis are in preview, and the transcript's model names are garbled.",
-   "tags": []
   }
  ]
 }

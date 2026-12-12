@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-bOHh6oA6YwA",
+  "kind": "short",
+  "title": "How banned Nvidia chips get into China #nvidia #jensenhuang #deepseek #ai #tech",
+  "url": "https://www.youtube.com/shorts/bOHh6oA6YwA",
+  "published": "2026-12-11T23:54:09.000Z",
+  "source": "transcript",
+  "summary": "The creator lays out a timeline of Jensen Huang's public statements on Nvidia chips diverted to China, set against what Nvidia allegedly knew at the time, including its handling of the Singapore company Mega Speed. He also describes a method for checking a DeepSeek model's origin, based on the random-number batch sizes a GPU produces when it starts training, which he says points to Nvidia B200 or B300 hardware.",
+  "points": [
+   "Huang said in May 2025 there was no evidence of AI chip diversion, and the creator claims the U.S. was already investigating Mega Speed at that point.",
+   "The creator says Nvidia's top lawyer told Huang right away when Mega Speed was added to the no-sale list, and that the lawyer later could not recall exact GPU counts before Congress.",
+   "In December, Huang wrote that recent reporting appears to confirm Nvidia chips have been diverted to China.",
+   "The creator says DeepSeek V4 Flash's batch-size fingerprint matches B200 or B300 GPUs, but notes that renting from another country could explain it, so it does not prove smuggling."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-9S2flc6CQEY",
   "kind": "video",
   "title": "How Banned Nvidia Chips Actually Get Into China",
