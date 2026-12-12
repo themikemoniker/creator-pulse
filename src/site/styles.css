@@ -71,6 +71,12 @@ summary { cursor: pointer; font-weight: 700; font-size: .9rem; }
 .tag { padding: 3px 12px; border-radius: 99px; background: var(--raised); font: 600 .8rem var(--display); text-decoration: none; }
 a { overflow-wrap: anywhere; }
 
+.days { list-style: none; padding: 0; margin: 0; }
+.days a { display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid var(--line); text-decoration: none; }
+.days a:hover strong { text-decoration: underline; }
+.days strong { font-family: var(--display); font-size: 1.05rem; }
+.days span { color: var(--muted); font-size: .9rem; }
+
 @media (max-width: 640px) {
   header { height: 52px; padding: 0 16px; }
   main { padding-inline: 16px; padding-bottom: 96px; }

@@ -5,10 +5,14 @@ const ENTITIES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ENTITIES[c]);
 const href = (url) => (/^https?:\/\//i.test(url) ? esc(url) : '#');
 const date = (iso) => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/Chicago' });
+// Days follow the same clock as the dates shown on items.
+export const dayOf = (iso) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+const longDay = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const monthOf = (day) => new Date(`${day}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const KIND = { video: 'Video', short: 'Short', post: 'Post', paste: 'Pasted post', instagram: 'Instagram' };
 
 function layout({ title, root, page, body }) {
-  const nav = [['home', '', 'Creators'], ['interests', 'interests/', 'Interests']]
+  const nav = [['home', '', 'Creators'], ['digest', 'digest/', 'Digest'], ['interests', 'interests/', 'Interests']]
     .map(([id, path, label]) => `<a href="${root}${path || './'}"${id === page ? ' aria-current="page"' : ''}>${label}</a>`)
     .join('');
   return `<!doctype html>
@@ -117,5 +121,62 @@ ${own.length ? `<ul class="items">${own.map((i) => itemCard(site, i, '../')).joi
     root: '../',
     page: 'interests',
     body: `<h1>Interests</h1>\n<p class="actions">${jump}</p>\n${sections.join('\n')}`,
+  });
+}
+
+// Items grouped by the day they were published, newest day first.
+export function digestDays(site) {
+  const days = new Map();
+  for (const item of allItems(site)) {
+    const day = dayOf(item.published);
+    if (!days.has(day)) days.set(day, []);
+    days.get(day).push(item);
+  }
+  return [...days].map(([day, items]) => ({ day, items }));
+}
+
+export function digestIndexPage(site, days = digestDays(site)) {
+  const name = (id) => site.creators.find((c) => c.id === id)?.name ?? id;
+  const months = new Map();
+  for (const d of days) {
+    const m = monthOf(d.day);
+    if (!months.has(m)) months.set(m, []);
+    months.get(m).push(d);
+  }
+  const sections = [...months].map(([month, list]) => `<h2 class="section">${esc(month)}</h2>
+<ul class="days">${list.map(({ day, items }) => {
+    const who = [...new Set(items.map((i) => i.creator))].map(name);
+    return `<li><a href="${esc(day)}/"><strong>${esc(longDay(day))}</strong><span>${items.length} item${items.length === 1 ? '' : 's'} · ${esc(who.slice(0, 4).join(', '))}${who.length > 4 ? ` and ${who.length - 4} more` : ''}</span></a></li>`;
+  }).join('\n')}</ul>`);
+  return layout({
+    title: 'Digest archive · Creator Pulse',
+    root: '../',
+    page: 'digest',
+    body: `<h1>Digest archive</h1>
+<p>Everything summarized, one page per day it was published. The newest day is first.</p>
+${days.length ? sections.join('\n') : '<p class="empty">Nothing yet.</p>'}`,
+  });
+}
+
+export function digestDayPage(site, days, index) {
+  const { day, items } = days[index];
+  const root = '../../';
+  const newer = days[index - 1];
+  const older = days[index + 1];
+  const pager = [
+    older && `<a class="button" href="../${esc(older.day)}/">Older: ${esc(date(`${older.day}T12:00:00Z`))}</a>`,
+    `<a class="button" href="../">All days</a>`,
+    newer && `<a class="button" href="../${esc(newer.day)}/">Newer: ${esc(date(`${newer.day}T12:00:00Z`))}</a>`,
+  ].filter(Boolean).join(' ');
+  const creators = new Set(items.map((i) => i.creator)).size;
+  return layout({
+    title: `${longDay(day)} · Creator Pulse`,
+    root,
+    page: 'digest',
+    body: `<h1>${esc(longDay(day))}</h1>
+<p>${items.length} item${items.length === 1 ? '' : 's'} from ${creators} creator${creators === 1 ? '' : 's'}.</p>
+<p class="actions">${pager}</p>
+<ul class="items">${items.map((i) => itemCard(site, i, root)).join('\n')}</ul>
+<p class="actions">${pager}</p>`,
   });
 }

@@ -4,7 +4,7 @@ import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { build } from '../scripts/build.js';
-import { itemCard } from '../src/render.js';
+import { dayOf, itemCard } from '../src/render.js';
 import { loadSite } from '../src/lib/store.js';
 
 test('escapes item data and refuses script links', () => {
@@ -35,4 +35,16 @@ test('builds the real data into a complete site', async (t) => {
   assert.ok(Array.isArray(JSON.parse(await read('latest.json')).items));
   assert.ok(creators >= 25);
   await read('creators/simon-willison/index.html');
+  const archive = await read('digest/index.html');
+  const site = await loadSite(join(import.meta.dirname, '..'));
+  const newest = Object.values(site.items).flat().map((i) => i.published).sort().at(-1);
+  if (newest) {
+    assert.ok(archive.includes(`href="${dayOf(newest)}/"`));
+    assert.match(await read(`digest/${dayOf(newest)}/index.html`), /All days/);
+  }
+});
+
+test('days follow the site clock', () => {
+  assert.equal(dayOf('2026-12-12T03:00:00Z'), '2026-12-11');
+  assert.equal(dayOf('2026-12-12T15:00:00Z'), '2026-12-12');
 });
