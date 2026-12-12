@@ -1,65 +1,68 @@
 {
- "overview": "The creator \"exit node\" posts short takes on AI's effect on software careers and how engineers should use it. Their views center on AI automating routine work (including job hunting), skepticism about old engineering job titles as code-writing shifts, and a push to judge AI use by quality and deliberate process rather than output volume. They also argue that people should form their own AI opinions from their own workflows rather than borrowing from YouTubers.",
+ "overview": "The creator \"exit node\" makes short videos about AI-assisted software development, junior engineer careers, and the job market. Their views are mixed and sometimes self-correcting: they have reversed earlier takes on Pi and on not reading AI-generated code, and they argue that developers should understand their code and form their own AI opinions. They also express skepticism about measuring success by output volume and about the claim that writing code is obsolete.",
  "opinions": [
   {
-   "text": "AI can automate most of the job hunting process, from scraping and ranking postings to tailoring resumes for each listing.",
+   "text": "Developers should read and understand AI-generated code, though not necessarily every line. The creator reversed an earlier stance that people shouldn't read it.",
    "ids": [
-    "yt-5NzlUUIM_ZI"
+    "yt-kG1zF420TvE",
+    "yt-9Y47m4aZknY"
    ]
   },
   {
-   "text": "Writing code has been largely removed from the software lifecycle, so traditional titles like 'full-stack engineer' no longer reflect the work and the industry is being reorganized.",
+   "text": "Publicly admitting and correcting past opinions is a normal and healthy way to learn, as shown by reversing a prior harsh take on Pi.",
    "ids": [
-    "yt-ZBxAyN-ex8s"
+    "yt-9Y47m4aZknY",
+    "yt-kG1zF420TvE"
    ]
   },
   {
-   "text": "Output volume is a poor measure of success when LLMs can generate huge code changes; quality, careful investigation, and improving processes matter more.",
+   "text": "Output volume is a poor measure of success when LLMs can generate large code changes; quality, careful investigation, and process improvement matter more.",
    "ids": [
-    "yt-tz--1ujOhGI"
+    "yt-tz--1ujOhGI",
+    "yt-8iSxloz08gQ"
    ]
   },
   {
-   "text": "The key question is whether AI is used to be lazy or to make a real difference, and deliberate process should be valued over quantity.",
+   "text": "The AI-driven job market problems for juniors are not caused by AI itself. Companies should keep hiring and mentoring junior engineers, since seniors need them for knowledge transfer.",
    "ids": [
-    "yt-tz--1ujOhGI"
+    "yt-wa6q5Me_M5k"
    ]
   },
   {
-   "text": "People should form their own AI opinions based on their own agentic engineering workflow instead of borrowing views from YouTubers, since workflows differ and diverge the deeper you go.",
+   "text": "People should form their own AI opinions based on their own workflow rather than borrowing them from YouTubers.",
    "ids": [
     "yt-YVRjd5bpNHU"
    ]
   },
   {
-   "text": "A large applicant count reflects volume rather than candidate quality; a graduate role drawing about 3,000 applications a day says little about how strong the pool is.",
+   "text": "AI can automate most of the job-hunting process, and the creator has built tools to do so.",
    "ids": [
-    "yt-8iSxloz08gQ"
+    "yt-5NzlUUIM_ZI"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "A creator built a tool for his wife's EU job search that scrapes boards by location and role, ranks postings, and tailors her resume keywords per listing.",
+   "text": "The creator now advises developers to read and understand AI-generated code, admitting viewers were right, with a goal of understanding their codebases better.",
+   "id": "yt-kG1zF420TvE"
+  },
+  {
+   "text": "Beginners are advised to repeatedly tear down and restart projects, since making mistakes quickly is how they learn what a good final product looks like.",
+   "id": "yt-QYdUhuvvImk"
+  },
+  {
+   "text": "A principal engineer argues cutting junior hiring is shortsighted because seniors need juniors for knowledge transfer, and predicts a hiring rebound around 2026 to 2027.",
+   "id": "yt-wa6q5Me_M5k"
+  },
+  {
+   "text": "A personal project is one you keep returning to and refining, unlike an assignment forced by a teacher; the creator's video editor, iterated on for about two and a half months, is an example.",
+   "id": "yt--I9jR9fKPwc"
+  },
+  {
+   "text": "A tool built for a spouse scrapes job boards by location and role, ranks postings, and tailors resume keywords to each listing.",
    "id": "yt-5NzlUUIM_ZI"
-  },
-  {
-   "text": "A principal engineer argues that huge AI-generated code changes make output volume a misleading success metric, and that careful investigation and process improvement matter more.",
-   "id": "yt-tz--1ujOhGI"
-  },
-  {
-   "text": "The speaker urges engineers to stop calling themselves full-stack engineers, arguing that code-writing has been removed from much of the software lifecycle.",
-   "id": "yt-ZBxAyN-ex8s"
-  },
-  {
-   "text": "Around 3,000 daily applications for an entry-level graduate software role reflects volume, not candidate quality.",
-   "id": "yt-8iSxloz08gQ"
-  },
-  {
-   "text": "The speaker advises forming AI opinions from your own agentic workflow rather than adopting YouTubers' views.",
-   "id": "yt-YVRjd5bpNHU"
   }
  ],
- "itemCount": 5,
- "builtAt": "2026-12-11T09:23:42.955Z"
+ "itemCount": 10,
+ "builtAt": "2026-12-12T09:20:34.037Z"
 }

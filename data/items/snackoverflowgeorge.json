@@ -1,5 +1,21 @@
 [
  {
+  "id": "yt-Ldsj4q6udBk",
+  "kind": "short",
+  "title": "I got paged at my first Kraken game",
+  "url": "https://www.youtube.com/shorts/Ldsj4q6udBk",
+  "published": "2026-12-12T08:12:15.000Z",
+  "source": "transcript",
+  "summary": "The creator, at his first Seattle Kraken hockey game, uses Resolve AI, an AI SRE agent meant to work autonomously, to handle a deployment and paging while he watches. He reports it handled the deployments while he checked on it, and says it was helpful. The Kraken lost 4-3.",
+  "points": [
+   "Resolve AI is an AI site reliability engineering agent that handles deployments and incident pages.",
+   "The creator checked its work during the game rather than handing off fully.",
+   "He says it was very helpful on its first use for him."
+  ],
+  "opinion": "Resolve AI was super helpful during his first use of it.",
+  "tags": []
+ },
+ {
   "id": "yt-9aeOhs3EvxM",
   "kind": "short",
   "title": "Paged at 2 a.m. Now what?",

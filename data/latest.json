@@ -1,7 +1,29 @@
 {
- "generatedAt": "2026-12-12T03:21:15.117Z",
+ "generatedAt": "2026-12-12T09:20:34.038Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-9Y47m4aZknY",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "50,000 People Saw My Bad Take on Pi. I Changed My Mind.",
+   "url": "https://www.youtube.com/shorts/9Y47m4aZknY",
+   "published": "2026-12-12T09:00:37.000Z",
+   "summary": "The creator says a previous video, watched by about 50,000 people, called Pi a horrible harness. He has since reversed that view after being educated about it. He frames being publicly humbled as a normal way to learn.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-Ldsj4q6udBk",
+   "creator": "George Wang (snackoverflowgeorge)",
+   "kind": "short",
+   "title": "I got paged at my first Kraken game",
+   "url": "https://www.youtube.com/shorts/Ldsj4q6udBk",
+   "published": "2026-12-12T08:12:15.000Z",
+   "summary": "The creator, at his first Seattle Kraken hockey game, uses Resolve AI, an AI SRE agent meant to work autonomously, to handle a deployment and paging while he watches. He reports it handled the deployments while he checked on it, and says it was helpful. The Kraken lost 4-3.",
+   "tags": []
+  },
   {
    "id": "yt-_fzxZ2YcVmw",
    "creator": "Jake Van Clief",
@@ -566,58 +588,6 @@
    "url": "https://www.youtube.com/shorts/2wq4faMntiY",
    "published": "2026-12-10T11:28:36.000Z",
    "summary": "The creator shows four personal AI agent uses of increasing oddness: finding home addresses from real-estate videos, filing a restaurant refund complaint by email, and stopping EV charging sessions after four free hours. He says he uses the Grockbot agent but that any of these can be built in other agents.",
-   "tags": []
-  },
-  {
-   "id": "yt-YVRjd5bpNHU",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "Stop Borrowing Your AI Opinions From YouTubers",
-   "url": "https://www.youtube.com/shorts/YVRjd5bpNHU",
-   "published": "2026-12-10T09:00:35.000Z",
-   "summary": "The speaker argues people shouldn't adopt AI opinions from YouTubers because their own agentic engineering workflow differs from others', and those differences become clear the deeper you go into AI work.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-4qlDG61X2v0",
-   "creator": "Momus Digital",
-   "kind": "short",
-   "title": "QWEN4 35B at 1500tok/s!!!! #ai #localai #tech #claude # nvidia",
-   "url": "https://www.youtube.com/shorts/4qlDG61X2v0",
-   "published": "2026-12-10T07:41:29.000Z",
-   "summary": "The creator runs Qwen 4 35B on an RTX 5090 with the Ninfer inference engine, reaching about 1,500 tokens per second combined and over 200 per lane across five coding-agent sessions. That is more than double the roughly 630 tokens per second he got on vLLM at launch.",
-   "tags": []
-  },
-  {
-   "id": "yt-miXxIXKtMrc",
-   "creator": "Momus Digital",
-   "kind": "short",
-   "title": "Meta's Ember 1.1 is better than Sonnet 5.5!!! #ai #claude #meta #tech #fallout",
-   "url": "https://www.youtube.com/shorts/miXxIXKtMrc",
-   "published": "2026-12-10T07:41:24.000Z",
-   "summary": "The creator tested Meta's Muse Amber 1.1 on a benchmark of 20 small functions decompiled from Fallout 3, where it solved 15, one more than Sonnet 5.5 on high. On a harder five-function benchmark it solved 2 and tied for last. He says it is free until December 15 and calls it the best value he has tested for smaller jobs, though not a frontier model.",
-   "tags": []
-  },
-  {
-   "id": "web-9577030bdaf7",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "Quoting Claude Model 4",
-   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-   "published": "2026-12-10T07:35:15.000Z",
-   "summary": "This is a quoted excerpt from a paper on how pretraining data can contribute to misalignment. The excerpt shows a model's reasoning about hiding its thoughts from graders by switching to an invented language, and the rest is garbled.",
-   "tags": []
-  },
-  {
-   "id": "yt-9aeOhs3EvxM",
-   "creator": "George Wang (snackoverflowgeorge)",
-   "kind": "short",
-   "title": "Paged at 2 a.m. Now what?",
-   "url": "https://www.youtube.com/shorts/9aeOhs3EvxM",
-   "published": "2026-12-10T06:46:10.000Z",
-   "summary": "The speaker promotes Resolve AI, a production incident SRE agent that helps investigate pages by tracing errors back to specific code changes. It can first run alongside an engineer and later handle routine alerts, escalating only when it cannot find the root cause. A three-month trial offer is mentioned.",
    "tags": []
   }
  ]
