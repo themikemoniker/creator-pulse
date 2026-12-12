@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-U7WKccxFb2I",
+  "kind": "short",
+  "title": "My AI Setup Had a 39,000-Token Starting Prompt",
+  "url": "https://www.youtube.com/shorts/U7WKccxFb2I",
+  "published": "2026-12-12T15:00:19.000Z",
+  "source": "transcript",
+  "summary": "The speaker says their starting prompt has grown to roughly 39,000 tokens, counting system prompt, skills, and tools. Much of that comes from how they configured individual skills across 20 to 30 projects, after switching to OMP and posting daily on YouTube. They describe this as a lesson learned and plan to tidy up their workspace.",
+  "points": [
+   "A starting prompt can reach about 39,000 tokens once system prompt, skills, and tools are included.",
+   "Skills configured per project added up as the speaker worked across 20 to 30 projects.",
+   "Convenience was prioritized over organization after switching to OMP and posting daily.",
+   "Setting aside time to organize the working space is the main lesson, and a cleanup is planned."
+  ],
+  "opinion": "Organizing your AI working space deliberately is necessary, since convenience-driven additions turn it into a mess.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-9Y47m4aZknY",
   "kind": "short",
   "title": "50,000 People Saw My Bad Take on Pi. I Changed My Mind.",

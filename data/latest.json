@@ -1,7 +1,19 @@
 {
- "generatedAt": "2026-12-12T12:20:05.903Z",
+ "generatedAt": "2026-12-12T15:20:27.286Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-U7WKccxFb2I",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "My AI Setup Had a 39,000-Token Starting Prompt",
+   "url": "https://www.youtube.com/shorts/U7WKccxFb2I",
+   "published": "2026-12-12T15:00:19.000Z",
+   "summary": "The speaker says their starting prompt has grown to roughly 39,000 tokens, counting system prompt, skills, and tools. Much of that comes from how they configured individual skills across 20 to 30 projects, after switching to OMP and posting daily on YouTube. They describe this as a lesson learned and plan to tidy up their workspace.",
+   "tags": [
+    "harnesses"
+   ]
+  },
   {
    "id": "yt-9Y47m4aZknY",
    "creator": "exit node",
@@ -538,36 +550,6 @@
    "url": "https://www.youtube.com/shorts/7Us-S4qoEUA",
    "published": "2026-12-10T16:35:01.000Z",
    "summary": "A short clip shows people in Miami failing to answer \"what's 2% of 100?\" The creator uses this to argue that basic skills are rare and that the competition is weaker than people assume.",
-   "tags": []
-  },
-  {
-   "id": "yt-6zrkJr0UfD4",
-   "creator": "Jake Van Clief",
-   "kind": "short",
-   "title": "You are already a programmer",
-   "url": "https://www.youtube.com/shorts/6zrkJr0UfD4",
-   "published": "2026-12-10T15:06:24.000Z",
-   "summary": "The speaker argues that writing prompts and building AI workflows (folders, markdown instruction files) is already programming, just at a higher level of abstraction. He concludes that people should learn software fundamentals rather than AI-specific skills.",
-   "tags": []
-  },
-  {
-   "id": "yt-8iSxloz08gQ",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "3,000 Job Applicants a Day Doesn't Mean 3,000 Strong Candidates",
-   "url": "https://www.youtube.com/shorts/8iSxloz08gQ",
-   "published": "2026-12-10T15:00:21.000Z",
-   "summary": "The speaker says an entry-level graduate software engineering role received about 3,000 applications a day. They argue that a large applicant count reflects volume, not candidate quality.",
-   "tags": []
-  },
-  {
-   "id": "yt-tz--1ujOhGI",
-   "creator": "exit node",
-   "kind": "video",
-   "title": "Are You an AI Pioneer or a Useful Idiot?",
-   "url": "https://www.youtube.com/watch?v=tz--1ujOhGI",
-   "published": "2026-12-10T14:30:04.000Z",
-   "summary": "A principal software engineer reflects on whether his heavy AI use is genuine innovation or laziness, and argues that output volume is a poor measure of success when LLMs can generate huge code changes. He says quality, careful investigation, and improving processes matter more, and he admits to personal doubts about his worth and direction.",
    "tags": []
   }
  ]
