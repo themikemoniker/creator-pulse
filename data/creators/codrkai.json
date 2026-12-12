@@ -1,57 +1,62 @@
 {
- "overview": "codrkai makes short hands-on videos about running AI tools locally, mainly on their own machine rather than through hosted services. They are openly enthusiastic about what these tools can do, calling a local voice clone \"pretty insane\" and saying an AI agent setup was \"pretty cool.\" Their recent items are practical walkthroughs, so their views come through in their reactions and setup choices more than in any broader argument about AI.",
+ "overview": "codrkai makes short, hands-on AI tutorials and demos, mostly about running tools locally or setting up assistants. They are openly enthusiastic about new releases and agent tools, but the items contain little analysis of AI's broader risks or trade-offs. Their stated views are mainly about which setups they find impressive or worth using.",
  "opinions": [
   {
-   "text": "Believes capable AI tools can run locally on a personal computer, without relying on a cloud service. Voicebox runs voice cloning on the user's machine, and the Hermes agent is pointed at a local Ollama endpoint.",
+   "text": "Running AI models locally on your own machine is worth doing. They praise a local voice-cloning app and set up a desktop agent against a local Ollama endpoint.",
    "ids": [
     "yt-4jhKTubc8pc",
-    "yt-MDThgu7vqZA"
+    "yt-MDThgu7vqZA",
+    "ig-Dgqs3dNJmzv"
    ]
   },
   {
-   "text": "Is very enthusiastic about the Hermes agent, especially its desktop version, and considers it a standout AI agent tool.",
-   "ids": [
-    "yt-MDThgu7vqZA"
-   ]
-  },
-  {
-   "text": "Finds the quality of AI voice cloning impressive. After a 30-second sample, the generated speech sounded good to them.",
-   "ids": [
-    "yt-4jhKTubc8pc"
-   ]
-  },
-  {
-   "text": "Thinks setting up AI tools yourself is worthwhile, but acknowledges it takes real effort. Their Hermes walkthrough mentions that installing ComfyUI through the agent took about half an hour.",
+   "text": "They are enthusiastic about AI agents and assistants, calling the Hermes agent epic and treating a Jarvis-style assistant as a fun build.",
    "ids": [
     "yt-MDThgu7vqZA",
-    "yt-BLMXjqRNZyE"
+    "yt-u2nILpatqqY"
    ]
   },
   {
-   "text": "Wants to make Python-based AI apps approachable for beginners, walking through each step from installing Python to deactivating the virtual environment.",
+   "text": "Connecting Claude to a tool should go through a purpose-built integration with limited permissions, not open-ended access. They recommend an Obsidian-specific MCP server because it keeps Claude to defined read and write functions.",
    "ids": [
-    "yt-BLMXjqRNZyE"
+    "yt-L_6IS_YhdJ0"
+   ]
+  },
+  {
+   "text": "Coding agents such as Claude Code are a practical way to set up projects. In their assistant walkthrough, Claude Code installs requirements and runs the app for the viewer.",
+   "ids": [
+    "yt-u2nILpatqqY"
+   ]
+  },
+  {
+   "text": "They value models that answer without refusals. They present an uncensored (abliterated) model's reply as proof that it is uncensored.",
+   "ids": [
+    "ig-Dgqs3dNJmzv"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Step-by-step Mac guide for running a Python app such as ComfyUI: install Python, create and activate a virtual environment, install requirements.txt, run main.py, then stop and deactivate.",
-   "id": "yt-BLMXjqRNZyE"
-  },
-  {
-   "text": "Voicebox is a free desktop app for cloning your voice locally. It needs a 30-second sample and uses the Qwen TTS 1.7B model to generate speech.",
+   "text": "Voicebox is a free desktop app that clones your voice locally from a 30-second recording, using the Qwen TTS 1.7B model for generation.",
    "id": "yt-4jhKTubc8pc"
   },
   {
-   "text": "Hermes agent can be installed with a single curl command in the terminal, connected to a login, and pointed at a local Ollama endpoint.",
+   "text": "Hermes Agent can be installed with a single curl command and pointed at a local Ollama endpoint, which lets it run without a cloud model.",
    "id": "yt-MDThgu7vqZA"
   },
   {
-   "text": "Using Hermes to install ComfyUI took about half an hour, which gives a realistic sense of how long agent-driven setup can take.",
-   "id": "yt-MDThgu7vqZA"
+   "text": "An Obsidian-specific MCP server limits Claude to a defined set of file read and write functions, which keeps access safer and more organized than general access.",
+   "id": "yt-L_6IS_YhdJ0"
+  },
+  {
+   "text": "A free Gemini API key from Google AI Studio can power a Jarvis-style assistant project set up on a Mac with Claude Code.",
+   "id": "yt-u2nILpatqqY"
+  },
+  {
+   "text": "Running a Python app follows a repeatable pattern: create and activate a virtual environment, install requirements.txt, then run main.py.",
+   "id": "yt-BLMXjqRNZyE"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T15:24:23.913Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-12T21:21:36.748Z"
 }

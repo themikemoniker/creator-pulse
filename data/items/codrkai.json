@@ -1,5 +1,22 @@
 [
  {
+  "id": "ig-Dgqs3dNJmzv",
+  "kind": "instagram",
+  "title": "Qwen 4 has been released, let's give it a try 🔥🙌",
+  "url": "https://www.instagram.com/reel/Dgqs3dNJmzv/",
+  "published": "2026-12-07T16:26:54.000Z",
+  "source": "narrative",
+  "summary": "The creator demonstrates downloading an abliterated Qwen 4 35B model from Hugging Face, running it with the Strata desktop app, and connecting it to a chat harness app at localhost. He shows a sample response to a prompt about a girlfriend being a spy, which he presents as proof the model is uncensored.",
+  "points": [
+   "Searches Hugging Face for abliterated Qwen 4 35B variants",
+   "Installs the Strata desktop app from GitHub with a terminal command",
+   "Connects a local OpenAI-compatible endpoint at localhost:8080/v1 to a harness app",
+   "Shows a stereotype-heavy response as evidence of the uncensored model"
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-BLMXjqRNZyE",
   "kind": "short",
   "title": "HOW TO RUN PYTHON APPS #python #appdevelopment #coding",

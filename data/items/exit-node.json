@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-IwQyHsjSdMc",
+  "kind": "short",
+  "title": "Let Robots Review Your PRs Before Humans Do",
+  "url": "https://www.youtube.com/shorts/IwQyHsjSdMc",
+  "published": "2026-12-12T21:00:32.000Z",
+  "source": "transcript",
+  "summary": "The speaker recommends removing the human from the first pass of PR review. Robots would review each PR and the human would only approve code that has already passed automated review, instead of waiting on a slow pipeline that can take about half an hour per PR.",
+  "points": [
+   "Let automated review handle each PR first",
+   "Humans only give the final approval on robot-approved code",
+   "This avoids waiting on slow background pipeline runs for each PR",
+   "Apply the same approach to your own published PRs"
+  ],
+  "opinion": "He recommends having robots handle PR review before humans, and he does this for his own PRs.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-U7WKccxFb2I",
   "kind": "short",
   "title": "My AI Setup Had a 39,000-Token Starting Prompt",

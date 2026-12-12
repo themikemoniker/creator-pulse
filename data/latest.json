@@ -1,7 +1,49 @@
 {
- "generatedAt": "2026-12-12T19:41:22.657Z",
+ "generatedAt": "2026-12-12T21:21:36.749Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-5EoO41EAMO0",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "2027 is the year to take your big swing #shorts",
+   "url": "https://www.youtube.com/shorts/5EoO41EAMO0",
+   "published": "2026-12-12T21:06:42.000Z",
+   "summary": "A short urging people to think big for 2027. The speaker argues that AI gives so much leverage that a few people can build a billion-dollar company.",
+   "tags": []
+  },
+  {
+   "id": "yt-IwQyHsjSdMc",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Let Robots Review Your PRs Before Humans Do",
+   "url": "https://www.youtube.com/shorts/IwQyHsjSdMc",
+   "published": "2026-12-12T21:00:32.000Z",
+   "summary": "The speaker recommends removing the human from the first pass of PR review. Robots would review each PR and the human would only approve code that has already passed automated review, instead of waiting on a slow pipeline that can take about half an hour per PR.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-L_8kBzkvbKc",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Few understand #shorts",
+   "url": "https://www.youtube.com/shorts/L_8kBzkvbKc",
+   "published": "2026-12-12T20:35:35.000Z",
+   "summary": "A very short clip about a dinner with friends that touches on hunger, mindset, and work ethic.",
+   "tags": []
+  },
+  {
+   "id": "yt-DzDZk7BEb_U",
+   "creator": "Dietcode",
+   "kind": "short",
+   "title": "What Is an LLM? Explained With a Parrot 🦜 #shorts",
+   "url": "https://www.youtube.com/shorts/DzDZk7BEb_U",
+   "published": "2026-12-12T19:32:31.000Z",
+   "summary": "A parrot analogy explains how a language model works. A model is trained on a large dataset and predicts the next word, and training on a much larger dataset turns a small language model into a large one.",
+   "tags": []
+  },
   {
    "id": "yt-1PNnzfwVQKM",
    "creator": "Tim Chao",
@@ -517,61 +559,6 @@
    "url": "https://www.youtube.com/watch?v=CKlWmLQtst0",
    "published": "2026-12-10T22:06:20.000Z",
    "summary": "The creator announces that their platform (titled EdubaWare in the video, and referred to by several spellings in the transcript) entered open alpha on December 10 and walks through signup, uploading a zip of a folder structure, and deploying it as a shared workspace. The platform lets teams chat with an AI agent over shared files, manage per-user permissions and invites, version templates, and connect models, secrets, and MCP servers.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-Fd7MnS-TzPI",
-   "creator": "NeuralNine",
-   "kind": "short",
-   "title": "What Are The Highest Paying ML Skills?",
-   "url": "https://www.youtube.com/shorts/Fd7MnS-TzPI",
-   "published": "2026-12-10T21:01:38.000Z",
-   "summary": "The speaker reviews a dataset of ML skills ranked by pay and notes that recommendation systems pay the most, which matters to him because his master's thesis is on recommender systems. He is surprised that DevOps, MLOps, cloud, Docker, and Terraform pay less than he expected.",
-   "tags": []
-  },
-  {
-   "id": "yt-ZBxAyN-ex8s",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "Stop Calling Yourself a Full-Stack Engineer",
-   "url": "https://www.youtube.com/shorts/ZBxAyN-ex8s",
-   "published": "2026-12-10T21:00:15.000Z",
-   "summary": "The speaker tells people to stop calling themselves full-stack engineers just because the title once paid well. He says the industry is being reorganized because writing code, a core part of the software lifecycle, has been largely removed.",
-   "tags": []
-  },
-  {
-   "id": "yt-nYWAxlgWXec",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Real spill on paying for AI infrastructure #shorts",
-   "url": "https://www.youtube.com/shorts/nYWAxlgWXec",
-   "published": "2026-12-10T20:41:39.000Z",
-   "summary": "A very short, fragmentary clip joking about whether someone will really spend money on the speaker, followed by a remark about the mini bar. It does not describe AI infrastructure costs in any substance.",
-   "tags": []
-  },
-  {
-   "id": "yt-IGstfS_zynQ",
-   "creator": "Digital Spaceport",
-   "kind": "video",
-   "title": "ID Required for Local AI?!",
-   "url": "https://www.youtube.com/watch?v=IGstfS_zynQ",
-   "published": "2026-12-10T20:10:03.000Z",
-   "summary": "A creator argues that the TRACE Act and similar proposals would require identity verification (KYC) to download open-weight models or AI-related code, which he says would not stop cyber attackers but would instead enable tracking, licensing, and corporate control over AI. He urges viewers to contact their representatives and to keep building and running local AI. The transcript is rambling and includes many unsupported claims, such as that Anthropic is funding regulatory capture and that frontier labs have far more advanced internal models.",
-   "tags": [
-    "m1-max",
-    "gpu-16gb"
-   ]
-  },
-  {
-   "id": "yt-pSZLoGH0uWc",
-   "creator": "Christian Johnston",
-   "kind": "short",
-   "title": "Comment “Dashboard” for the free setup",
-   "url": "https://www.youtube.com/shorts/pSZLoGH0uWc",
-   "published": "2026-12-10T20:02:04.000Z",
-   "summary": "The creator describes a personal dashboard for running many Claude Code sessions without the terminal. It includes a queue of sessions waiting on the user, decision cards, read/hidden states, task tracking, links to project tools like ClickUp or Monday, and watchers that monitor email and texts for replies.",
    "tags": [
     "harnesses"
    ]

@@ -1,5 +1,21 @@
 [
  {
+  "id": "yt-DzDZk7BEb_U",
+  "kind": "short",
+  "title": "What Is an LLM? Explained With a Parrot 🦜 #shorts",
+  "url": "https://www.youtube.com/shorts/DzDZk7BEb_U",
+  "published": "2026-12-12T19:32:31.000Z",
+  "source": "transcript",
+  "summary": "A parrot analogy explains how a language model works. A model is trained on a large dataset and predicts the next word, and training on a much larger dataset turns a small language model into a large one.",
+  "points": [
+   "Models are trained on large datasets by repeated exposure",
+   "They generate output by predicting the next word",
+   "Scaling the training data turns a language model into a large language model"
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-8yxuLdKOE-8",
   "kind": "short",
   "title": "Softmax Explained Simply | ML Interview Question",

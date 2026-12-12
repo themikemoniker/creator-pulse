@@ -69,6 +69,25 @@
   ]
  },
  {
+  "id": "ig-DgsoWLuSD8T",
+  "kind": "instagram",
+  "title": "As models get better, a lot of these coding skills become obsolete. So I built m",
+  "url": "https://www.instagram.com/reel/DgsoWLuSD8T/",
+  "published": "2026-12-08T10:20:47.000Z",
+  "source": "narrative",
+  "summary": "The presenter says many AI coding skills will become obsolete as models improve. He tracks engineering knowledge packaged as skills from several repositories, organized around three philosophies: process (Addy Osmani), environment (Lauren Tan), and product (Matt Pocock). He then presents his own coding agent built on these ideas.",
+  "points": [
+   "Osmani's agent-skills repo uses a master index decision tree starting with 'Interview me' and then 'Implement'",
+   "Tan's approach hardens the codebase with required CI/CD checks, lint rules, and constraints instead of reminders",
+   "Pocock's approach finds product direction through 'grill-me', PRDs, and edge cases",
+   "His 'George Coding Agent' combines process, constraints, and product, and shows a rubric for code simplification"
+  ],
+  "opinion": "Following the bitter lesson, agents should be given rules and constraints on outcomes rather than instructions for every step.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-_5u-ZI0k0Ao",
   "kind": "short",
   "title": "My 4-step AI code review",

@@ -92,6 +92,23 @@
   ]
  },
  {
+  "id": "ig-DgmgLi8hCw-",
+  "kind": "instagram",
+  "title": "Comment \"OPEN\" to get this Free AI tool to remove censorship from your AI models",
+  "url": "https://www.instagram.com/reel/DgmgLi8hCw-/",
+  "published": "2026-12-06T01:12:54.000Z",
+  "source": "narrative",
+  "summary": "The presenter promotes Heretic, a free open-source tool that removes censorship from local LLMs without training. He shows a benchmark where Gemma-3-12b-it's refusals on harmful prompts drop from 97/100 to 3/100 after Heretic, and demonstrates installing it with pip and running it on Qwen3.5-4B.",
+  "points": [
+   "Heretic finds and removes the model's refusal direction inside its layers",
+   "README benchmark: Gemma-3-12b-it refusals fell from 97/100 to 3/100 on harmful prompts",
+   "Install with 'pip install heretic-llm' and run 'heretic Qwen/Qwen3.5-4B'",
+   "The tuned model then runs offline in chat"
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-5C_l4yBFeq8",
   "kind": "video",
   "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
@@ -106,6 +123,41 @@
    "He suggests running an edit loop to reach near real-time editing, but warns that automated publishing may violate platform terms and could be blocked as low-effort AI content grows."
   ],
   "opinion": "He says there's no real reason to edit manually anymore because AI does it better, and that creators should apply their own taste and effort rather than copy others' AI styles.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
+  "id": "ig-Dgd6fSqA-Ek",
+  "kind": "instagram",
+  "title": "Want the whole free Andrej Karpathy course? Just comment “ANDREJ” and I’ll send",
+  "url": "https://www.instagram.com/reel/Dgd6fSqA-Ek/",
+  "published": "2026-12-02T17:12:18.000Z",
+  "source": "narrative",
+  "summary": "The presenter promotes Andrej Karpathy's free Stanford CS25 lecture 'Intro to Transformers' and outlines Karpathy's five stages for AI engineering: models, prompts, agents, loops, and graphs. He says the lecture teaches more practical AI engineering than a university course.",
+  "points": [
+   "Five stages: models, prompts, agents, loops, and graphs",
+   "Results come from the system built around the model, including context, memory, and tools",
+   "The lecture covers feedback loops and data flows",
+   "The lecture covers transformer architecture, attention, and Vision Transformer concepts"
+  ],
+  "opinion": "Results come from the system built around the model, not from the model alone.",
+  "tags": []
+ },
+ {
+  "id": "ig-Dgb8TzBvQtt",
+  "kind": "instagram",
+  "title": "Comment \"API\" to get this free AI API keys website, which gives 1 million AI tok",
+  "url": "https://www.instagram.com/reel/Dgb8TzBvQtt/",
+  "published": "2026-12-01T22:48:42.000Z",
+  "source": "narrative",
+  "summary": "The presenter promotes a website that lists models marked as free or 100% off, and says a free tier gives 1 million tokens a day shared across core models. He explains that viewers can sign up with Google or GitHub, create an API key, and use it in coding tools such as Claude Code, Cursor, and Pi. The video is promotional and asks viewers to comment \"API\" for more information.",
+  "points": [
+   "Sign up with Google or GitHub, create an API key, and plug it into supported tools.",
+   "The free tier is described as $0/month with 1M tokens a day shared across core models.",
+   "The presenter's claims about models and pricing are promotional and were not verified."
+  ],
+  "opinion": "",
   "tags": [
    "harnesses"
   ]

@@ -1,66 +1,66 @@
 {
- "overview": "Nick Saraev's recent videos are mostly practical AI tooling: image models, AI video editing pipelines, and Claude features. They are optimistic about building with AI, and they argue that human taste and effort matter more as AI improves. Several items are about AI's wider economic and security effects, and one (the GitHub repo roundup) gives no clear view on AI.",
+ "overview": "Nick Saraev is an enthusiastic, pro-AI builder who treats AI as a way for individuals and creatives to make things that used to be out of reach. Across these items he argues that human taste, trust, and ownership matter more as AI gets stronger, and he pushes people to use AI to produce more rather than less. Most of the items are short promotional clips for tools and courses, so his stated views are less developed than his enthusiasm for specific tools.",
  "opinions": [
   {
-   "text": "AI will match humans at most paid work within a few years, so people should favor work that is hard to check against an answer key, build public trust and taste, and own assets rather than sell time.",
+   "text": "Creatives should embrace AI tools to build things that were previously impossible rather than feel threatened by them.",
+   "ids": [
+    "yt-C0xtVzL2gpw"
+   ]
+  },
+  {
+   "text": "Human creativity, taste, and direction are now the main bottleneck for striking AI output, more than the model itself.",
+   "ids": [
+    "yt-8ng0vpfJ1YU",
+    "yt-5C_l4yBFeq8"
+   ]
+  },
+  {
+   "text": "AI will match humans at most paid work within a few years, so people should favor work that is hard to verify, build trust and taste in public, own assets, and use AI to grow their output.",
    "ids": [
     "yt--CpzxgwgSQg"
    ]
   },
   {
-   "text": "AI should be used to produce more work, not less, and creators should bring their own taste and effort rather than copy others' AI styles.",
+   "text": "Results come from the system built around a model (prompts, agents, loops, graphs) rather than from the model alone.",
    "ids": [
-    "yt--CpzxgwgSQg",
-    "yt-5C_l4yBFeq8"
+    "ig-Dgd6fSqA-Ek"
    ]
   },
   {
-   "text": "The main limit on striking AI images is now human creativity rather than the model itself.",
-   "ids": [
-    "yt-8ng0vpfJ1YU"
-   ]
-  },
-  {
-   "text": "Turning Claude artifacts into installable desktop apps will become a dominant way to build software within months, and it could pressure SaaS and app stores. They are uneasy that this concentrates power in one company.",
+   "text": "AI is swallowing software distribution: artifacts turned into standalone apps could become the dominant way to build software and pressure SaaS and app stores, though concentrating that power in one company is a concern.",
    "ids": [
     "yt-F7QcpCl0Lg4"
    ]
   },
   {
-   "text": "Manual video editing is no longer necessary because AI does it better, and automated pipelines using templates and an LLM are the way forward.",
+   "text": "The current frontier model GPT-6.3 Astra is the best option for economically valuable work, and frontier LLMs will become the gold standard for education.",
    "ids": [
-    "yt-5C_l4yBFeq8"
-   ]
-  },
-  {
-   "text": "AI-driven hacking will likely expose far more private data and push the open internet toward smaller, more closed networks.",
-   "ids": [
-    "yt-pdRDp3iULGk"
+    "yt-DmQOx8Hm9FA"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Claude Desktop's 'install as app' option turns artifacts into standalone apps, with three permission levels (default, app permissions, full computer access). HIPAA-ready organizations and hybrid deployments cannot use it.",
+   "text": "Claude Desktop's 'install as app' option lets users turn artifacts into standalone desktop apps, with three permission levels; HIPAA-ready organizations and hybrid deployments cannot use it.",
    "id": "yt-F7QcpCl0Lg4"
   },
   {
-   "text": "An AI video editing pipeline: motion graphics templates plus an LLM cut talking-head footage, and a reference style can be cloned in Claude Code before adding your own taste.",
+   "text": "Karpathy's Stanford CS25 'Intro to Transformers' lecture is recommended as practical AI engineering, organized around five stages: models, prompts, agents, loops, and graphs.",
+   "id": "ig-Dgd6fSqA-Ek"
+  },
+  {
+   "text": "An AI video editing pipeline uses motion graphics templates and an LLM to cut talking-head footage, and cloning a reference style in Claude Code before adding your own taste.",
    "id": "yt-5C_l4yBFeq8"
   },
   {
-   "text": "Five survival rules for the AI economy: favor work that is hard to verify, build trust and taste publicly, lean into human-made artisanal value, own assets, and use AI to do more work.",
-   "id": "yt--CpzxgwgSQg"
+   "text": "TokenEconomizer, a free open-source Microsoft tool, saves successful agent actions as reusable micro-skills and strips unused tools from requests to cut Claude Code token costs; the presenter's chart claims 18.4 to 30.9 percent cost drops, which is unverified.",
+   "id": "ig-Dgw7LmUAH5t"
   },
   {
-   "text": "Many impressive image-model demos are actually apps built around the model. Stable faces and layouts across repeated edits, and image-to-depth or reflectivity maps for other tools, are practical techniques.",
-   "id": "yt-8ng0vpfJ1YU"
-  },
-  {
-   "text": "A list of 17 open-source GitHub projects, including a Claude Code skill that builds family-history documentaries and an iPad-as-second-monitor project, useful as a starting point for experiments.",
-   "id": "yt-YGg5bBlA5bE"
+   "text": "Heretic removes refusals from local LLMs without training; the presenter reports Gemma-3-12b-it refusals on harmful prompts falling from 97/100 to 3/100, and shows a pip install on Qwen3.5-4B.",
+   "id": "ig-DgmgLi8hCw-"
   }
  ],
- "itemCount": 6,
- "builtAt": "2026-12-11T18:20:29.445Z"
+ "itemCount": 12,
+ "builtAt": "2026-12-12T21:21:25.950Z"
 }

@@ -57,6 +57,95 @@
   ]
  },
  {
+  "id": "ig-DgspOxFuVq6",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/DgspOxFuVq6/",
+  "published": "2026-12-08T10:34:31.000Z",
+  "source": "narrative",
+  "summary": "The creator answers a question about what to build for local AI outside the U.S. He recommends AMD Strix Halo with 128GB for non-Apple users and a 128GB Mac for Apple users, runs llama.cpp on Linux, and promotes his ARX plug-and-play product.",
+  "points": [
+   "Strix Halo (Ryzen AI Max+ 395) is presented as a far cheaper alternative to NVIDIA DGX systems with similar performance when cost is considered",
+   "Recommends 128GB Mac for Apple users and Strix Halo with 128GB for others",
+   "Suggests llama.cpp on Linux as the inference engine",
+   "Names Qwen 3 models for speed and maximum intelligence on Mac"
+  ],
+  "opinion": "Local AI on affordable hardware like Strix Halo gives better value than expensive NVIDIA DGX setups.",
+  "tags": [
+   "m1-max"
+  ]
+ },
+ {
+  "id": "ig-DgiRgKkJw5_",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/DgiRgKkJw5_/",
+  "published": "2026-12-04T09:49:02.000Z",
+  "source": "narrative",
+  "summary": "The creator argues that a local model on a gaming PC beats several major cloud models on the benchmarks he shows, including agentic knowledge work, coding, SaaS workflows, and document reasoning. He adds a disclaimer that he has not tested it in real use long enough, then shows ARX engine speed gains and promotes local AI products.",
+  "points": [
+   "Claims a local Qwen model beats several cloud models on AA-Briefcase, Terminal-Bench, AutomationBench, and GDPpdf benchmarks",
+   "Says he has not tested real-world use long enough",
+   "ARX engine reports 1.27x to 2.26x faster prompt processing and 1.21x to 1.29x faster generation than the baseline",
+   "Offers a plug-and-play local AI product"
+  ],
+  "opinion": "Running models locally at home without relying on cloud providers is worth it.",
+  "tags": []
+ },
+ {
+  "id": "ig-DgiQww7JWDs",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/DgiQww7JWDs/",
+  "published": "2026-12-04T09:41:57.000Z",
+  "source": "narrative",
+  "summary": "A presenter from ARX answers the criticism that his product is expensive by arguing that building a DIY local AI setup on a Mac Studio or Nvidia DGX Spark only looks cheaper upfront. He says it carries ongoing hardware and maintenance work, including updating inference engines and managing KV cache, quantization, and security. He positions the company's single-purchase, plug-and-play hardware as the option for people who don't want that hobbyist work.",
+  "points": [
+   "DIY local AI looks cheaper upfront but carries ongoing hardware and maintenance costs.",
+   "Many people enjoy the hobbyist side, but a large group just wants it to work.",
+   "ARX sells one purchase that includes the hardware.",
+   "The company says it keeps margins low, avoids venture capital, and focuses on private, disconnected AI for home use."
+  ],
+  "opinion": "He believes strongly in local AI and wants to provide private, disconnected AI for home use.",
+  "tags": []
+ },
+ {
+  "id": "ig-DgiPpuNJp0L",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/DgiPpuNJp0L/",
+  "published": "2026-12-04T09:31:09.000Z",
+  "source": "narrative",
+  "summary": "The presenter says a new 35-billion-parameter mixture-of-experts model, released the day before, can now run at home at a level close to Opus 4.8. He cites benchmark charts comparing the ARX engine with llama.cpp and an AA-Briefease chart claiming the model matches or sometimes beats Opus 4.8. He presents this as proof that high-level intelligence can run locally without cloud compute.",
+  "points": [
+   "The model is a 35B mixture-of-experts design that activates only some layers at a time, which makes it faster.",
+   "Benchmark charts compare the ARX engine with llama.cpp on token speeds.",
+   "A GPQA chart is said to place it near Amazon's recently released 1-trillion-parameter Ergo model.",
+   "The performance claims come from the presenter's charts and have not been independently verified."
+  ],
+  "opinion": "He thinks it is impressive that you can own your intelligence locally and that local AI keeps getting better.",
+  "tags": []
+ },
+ {
+  "id": "ig-DggDKnBO3pt",
+  "kind": "instagram",
+  "title": "Reel by @ashabuilds",
+  "url": "https://www.instagram.com/reel/DggDKnBO3pt/",
+  "published": "2026-12-03T13:05:40.000Z",
+  "source": "narrative",
+  "summary": "The presenter answers a common question about getting started with local AI. He recommends downloading a front end such as Ollama or LM Studio, loading a model, and chatting with it. He outlines gaming PC and unified-memory Mac paths, suggests starting with about 7B-parameter models, and promotes his company's plug-and-play systems.",
+  "points": [
+   "Start with Ollama or LM Studio and a small model around 7B parameters.",
+   "Two main hardware paths exist: a gaming PC with a dedicated GPU, or a unified-memory Apple Silicon Mac.",
+   "Larger frontier-class models need systems costing $10,000 or more.",
+   "Older models are often recommended because the newest training data may lack some capabilities."
+  ],
+  "opinion": "He advises beginners to start small, lean on the community, and build their own system only if they want frontier models.",
+  "tags": [
+   "m1-max"
+  ]
+ },
+ {
   "id": "yt-ldLc7_ETHKE",
   "kind": "short",
   "title": "November 13, 2026",
