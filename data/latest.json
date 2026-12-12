@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:20:34.038Z",
+ "generatedAt": "2026-12-12T12:20:05.903Z",
  "windowHours": 48,
  "items": [
   {
@@ -568,26 +568,6 @@
    "url": "https://www.youtube.com/watch?v=tz--1ujOhGI",
    "published": "2026-12-10T14:30:04.000Z",
    "summary": "A principal software engineer reflects on whether his heavy AI use is genuine innovation or laziness, and argues that output volume is a poor measure of success when LLMs can generate huge code changes. He says quality, careful investigation, and improving processes matter more, and he admits to personal doubts about his worth and direction.",
-   "tags": []
-  },
-  {
-   "id": "yt-iVo-6Zs7DA0",
-   "creator": "Dietcode",
-   "kind": "short",
-   "title": "The 2017 Paper Behind ChatGPT: Attention Explained",
-   "url": "https://www.youtube.com/shorts/iVo-6Zs7DA0",
-   "published": "2026-12-10T11:55:18.000Z",
-   "summary": "The video explains the attention mechanism from the 2017 Transformer paper using the ambiguous sentence about Aryan and Irshad and the pronoun 'his'. Attention is presented as a grid of scores showing how strongly each word relates to the others, which helps resolve meaning in context.",
-   "tags": []
-  },
-  {
-   "id": "yt-2wq4faMntiY",
-   "creator": "Your Average Tech Bro",
-   "kind": "short",
-   "title": "4 ways I use AI agents but each one gets more diabolical #ai",
-   "url": "https://www.youtube.com/shorts/2wq4faMntiY",
-   "published": "2026-12-10T11:28:36.000Z",
-   "summary": "The creator shows four personal AI agent uses of increasing oddness: finding home addresses from real-estate videos, filing a restaurant refund complaint by email, and stopping EV charging sessions after four free hours. He says he uses the Grockbot agent but that any of these can be built in other agents.",
    "tags": []
   }
  ]
