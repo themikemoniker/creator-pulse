@@ -16,6 +16,23 @@
   "tags": []
  },
  {
+  "id": "web-3f095e39711b",
+  "kind": "post",
+  "title": "datasette-auth-atproto 0.1",
+  "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+  "published": "2026-12-12T23:35:39.000Z",
+  "source": "article",
+  "summary": "datasette-auth-atproto 0.1 is a new Datasette plugin that lets users sign in to any Datasette instance with a Bluesky account or other AT Protocol identifier. The sign-in flow uses a handle-style identifier, such as a domain name, to start authentication. The author highlights that it needs no provider-side setup, unlike OAuth with GitHub or Google.",
+  "points": [
+   "Adds Bluesky/AT Protocol sign-in to any Datasette instance.",
+   "Sign-in starts from a URL-like handle, similar to the OpenAI sign-in experience.",
+   "No provider configuration is needed, unlike GitHub or Google OAuth dashboards.",
+   "Installing the plugin is enough to get it working."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "web-9d66665f419c",
   "kind": "post",
   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
