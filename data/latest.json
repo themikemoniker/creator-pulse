@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-13T18:20:23.164Z",
+ "generatedAt": "2026-12-13T21:20:39.690Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-X3MH7k3TfmM",
+   "creator": "Tim Chao",
+   "kind": "video",
+   "title": "No time for small swings. Play with the chips #shorts",
+   "url": "https://www.youtube.com/watch?v=X3MH7k3TfmM",
+   "published": "2026-12-13T21:10:01.000Z",
+   "summary": "A speaker recounts blowing $23,000 on a trip to Mexico City with someone he had just met, and losing $150k gambling in Las Vegas, which he describes as the time of his life. He argues that people today cannot afford to take small swings and must play with the chips to really sit at the table, linking this mindset to how he scaled his business quickly.",
+   "tags": []
+  },
+  {
+   "id": "yt-C5mQp4JEe2U",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Your Resume Skills Section Is for Machines, Not Humans",
+   "url": "https://www.youtube.com/shorts/C5mQp4JEe2U",
+   "published": "2026-12-13T21:00:00.000Z",
+   "summary": "The speaker advises keeping a resume's skills section but placing it at the bottom, since it is mainly for machines and few humans read it. He recommends a well-written three-sentence summary near the top that tells your career as a story so people can place you quickly.",
+   "tags": []
+  },
+  {
+   "id": "yt-UWA0XyIICrA",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "You are biologically incapable of defeating me #shorts",
+   "url": "https://www.youtube.com/shorts/UWA0XyIICrA",
+   "published": "2026-12-13T20:39:12.000Z",
+   "summary": "A short clip with a dramatic line, \"You are biologically incapable of defeating me,\" followed by a reaction. It has no substantive content.",
+   "tags": []
+  },
   {
    "id": "yt-fkAeR8ieK8Y",
    "creator": "Tim Chao",
@@ -366,115 +396,6 @@
    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
    "published": "2026-12-11T22:30:41.000Z",
    "summary": "The post covers OpenAI's GPT-6.3 Astra, citing self-reported benchmarks that put it ahead of Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about a tenth of the cost per task. It also notes a 3x usage increase for ChatGPT Plus, Pro, and Business users, a 25% API speed increase, and new audio, video, and long-running reasoning features.",
-   "tags": []
-  },
-  {
-   "id": "web-176d910dd271",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "datasette-graphql 3.2a0",
-   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "published": "2026-12-11T21:16:05.000Z",
-   "summary": "This is the release note for datasette-graphql 3.2a0, which adds optional Datasette Agent integration. When installed alongside Datasette Agent, the plugin gives the agent tools to compose and test GraphQL queries. The release is demonstrated in a linked video.",
-   "tags": []
-  },
-  {
-   "id": "yt-HtCq8qE1y4I",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Weekly videos are coming. Spend time with me #shorts",
-   "url": "https://www.youtube.com/shorts/HtCq8qE1y4I",
-   "published": "2026-12-11T21:10:14.000Z",
-   "summary": "A creator announces weekly videos with a videographer and talks about a lifestyle-focused channel alongside his business content of client interviews and AI courses. He reflects on moving back to Miami, past financial highs and losses, and wanting to share his daily life with viewers.",
-   "tags": []
-  },
-  {
-   "id": "yt-kG1zF420TvE",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "I Was Wrong About Not Reading AI-Generated Code",
-   "url": "https://www.youtube.com/shorts/kG1zF420TvE",
-   "published": "2026-12-11T21:00:25.000Z",
-   "summary": "The creator admits viewers were right that developers should read AI-generated code, after previously advising not to read it at all. He now wants to find a middle ground and understand his codebases better.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-UtNWeeW5OzM",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Babe, he does not do what I do #shorts",
-   "url": "https://www.youtube.com/shorts/UtNWeeW5OzM",
-   "published": "2026-12-11T20:38:57.000Z",
-   "summary": "The creator contrasts his own AI-related sales and marketing business with another person who also sells AI and runs an agency. He lists the marketing services his company offers and says his approach to fundamentals differs.",
-   "tags": []
-  },
-  {
-   "id": "yt-DmQOx8Hm9FA",
-   "creator": "Nick Saraev",
-   "kind": "video",
-   "title": "GPT‑6.3 Astra Might be The Most Powerful Model Ever Released",
-   "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA",
-   "published": "2026-12-11T20:16:32.000Z",
-   "summary": "A creator reviews the release of GPT-6.3 Astra, citing benchmark figures that put it ahead of Claude Opus 5.5 and other frontier models on several tests, at lower cost per task. He demos its output across a landing page, a 3D animated video, a physics sandbox, a Rube Goldberg simulation, and a simple game, and introduces its new persistent mode for long-running agent work.",
-   "tags": [
-    "harnesses",
-    "speech"
-   ]
-  },
-  {
-   "id": "yt-5AqzDrkdgh0",
-   "creator": "Nate Herk",
-   "kind": "short",
-   "title": "GPT-6.3 Astra Is Here!",
-   "url": "https://www.youtube.com/shorts/5AqzDrkdgh0",
-   "published": "2026-12-11T20:05:43.000Z",
-   "summary": "The creator presents OpenAI's new flagship model, which he calls GPT-6.3 Astra, as smarter, faster, and cheaper than competitors on coding and professional tasks. He says he will test it himself rather than rely on benchmarks, and he currently prefers Opus 5.5.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-wVSwLl4J6v4",
-   "creator": "Christian Johnston",
-   "kind": "short",
-   "title": "Google's Nano Banana 3 Just Cooked Adobe and Canva",
-   "url": "https://www.youtube.com/shorts/wVSwLl4J6v4",
-   "published": "2026-12-11T20:02:30.000Z",
-   "summary": "The video says Google's Nano Banana 3 image model enables precise single-object edits without redrawing the whole image, and can split a flat photo into editable layers that fill in hidden areas. The creator claims this threatens Adobe and Canva and includes a promotional call to action for a Claude skill.",
-   "tags": []
-  },
-  {
-   "id": "yt-yvVo3eq0UKE",
-   "creator": "Theo (t3.gg)",
-   "kind": "video",
-   "title": "holy sh*t, they're back",
-   "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE",
-   "published": "2026-12-11T19:21:30.000Z",
-   "summary": "The creator gives an early-access review of an OpenAI model he calls Astra (6.3), saying it has become his default for most coding threads and that it topped his updated eval. He shows game prototypes and engine ports built with it, and compares its cost, speed, and code-reduction results against Opus, Fable, and Gemini Neon.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-jUUFv_KzRy0",
-   "creator": "Dietcode",
-   "kind": "video",
-   "title": "Temperature, Softmax, Top-K, Top-P: LLM Decoding Explained Simply | AI Terms Ep 04",
-   "url": "https://www.youtube.com/watch?v=jUUFv_KzRy0",
-   "published": "2026-12-11T18:42:44.000Z",
-   "summary": "A part-four explainer in an AI terms series that covers how LLMs pick the next token. It contrasts greedy decoding with stochastic sampling, explains softmax and temperature, and describes Top-K and Top-P filtering. It attributes output variation to probabilistic sampling plus autoregressive cascading, where one changed token alters everything after it.",
-   "tags": []
-  },
-  {
-   "id": "yt-2JkwwF5GUXo",
-   "creator": "Nate Herk",
-   "kind": "short",
-   "title": "Where Do Your Claude Prompts Actually Go?",
-   "url": "https://www.youtube.com/shorts/2JkwwF5GUXo",
-   "published": "2026-12-11T18:32:32.000Z",
-   "summary": "The video traces the path of a Claude prompt from a laptop through Wi-Fi, fiber, many routers, and a data center, then streams the response back. It says the network trip takes only a fraction of a second and that most of the time is spent on the model writing the answer.",
    "tags": []
   }
  ]
