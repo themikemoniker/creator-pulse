@@ -1,5 +1,21 @@
 [
  {
+  "id": "yt-8ccw0DznyRQ",
+  "kind": "video",
+  "title": "15 Mind Blowing Ways to Use Claude in 2027",
+  "url": "https://www.youtube.com/watch?v=8ccw0DznyRQ",
+  "published": "2026-12-13T15:15:57.000Z",
+  "source": "description",
+  "summary": "A video presenting 15 real examples of how people use Claude, from speeding up Wi-Fi and haggling for a car to recovering photos from a corrupt SD card. For each example it shows what the person did and gives the exact prompt so viewers can try it.",
+  "points": [
+   "Examples span home tech (Wi-Fi speed, TV personalization, energy bills), personal life (car haggling, lost Bluetooth devices, DNA history), and career (landing a job after a layoff).",
+   "Each use case comes with the exact prompt used, so viewers can reproduce it.",
+   "Also covers building a game with an 8-year-old and reviving an old gadget."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-XubpWLQbqZg",
   "kind": "short",
   "title": "GPT-6.3 Astra is the 3d KING",

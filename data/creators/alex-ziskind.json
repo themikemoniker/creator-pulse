@@ -1,67 +1,59 @@
 {
- "overview": "Alex Ziskind writes and talks mostly about running AI models locally on personal and prosumer hardware, especially NVIDIA's RTX Spark and DGX Spark systems. Their recent work is hands-on benchmarking: they test vendor claims, measure speed and latency, and report what actually happens. The items show little opinion about AI in general or about building AI products.",
+ "overview": "Alex Ziskind's recent videos focus on hands-on benchmarking of local AI hardware and inference setups, mostly NVIDIA RTX Spark and DGX Spark systems, Apple Silicon Macs, and RTX Pro cards. He is practical and skeptical of headline numbers: he argues that metrics like tokens per second miss what matters, and he tends to recommend specific hardware based on what a single developer actually needs. The items show little commentary on AI beyond local model running and developer tooling.",
  "opinions": [
   {
-   "text": "Local AI is practical on Windows machines people already use, not only on dedicated AI servers. Running LM Studio with CUDA on an RTX Spark laptop is presented as a workable proof of concept.",
+   "text": "Raw tokens per second is an incomplete speed metric; a more useful measure is the time spent waiting per correct answer, since a faster model that fails often can waste more time.",
    "ids": [
-    "yt-wTXFM0jzzpE",
-    "yt-G4uGLzUTuG4"
+    "yt-6W3FUlPMqfw"
    ]
   },
   {
-   "text": "For an individual who wants local AI alongside everyday Windows apps, the ASUS ProArt GR1X is the better pick. The DGX Spark still makes more sense for clustering several units.",
+   "text": "For one person who wants local AI inside the Windows machine they already use, a single-box RTX Spark desktop like the ASUS ProArt GR1X is the better choice, while the DGX Spark remains the pick for clustering multiple units.",
    "ids": [
     "yt-wTXFM0jzzpE"
    ]
   },
   {
-   "text": "Ring topologies for multi-box inference are sound in principle. The real constraint is software that assumes a direct link to every machine, not the cabling itself.",
+   "text": "The ring topology for linking DGX Sparks is sound; the real limit is software that assumes a direct link to every node. He plans to keep using the switch because most of his workloads run as fast or faster on it.",
    "ids": [
     "yt-_2dOE4RiuWg"
    ]
   },
   {
-   "text": "Vendor claims such as 'no switch needed' should be verified with measurements. Alex Ziskind tests them directly and reports results even when they cut against the vendor's message.",
+   "text": "Extra GPU memory mainly allows more concurrent users and agents rather than running new models, and extra CUDA cores mainly speed up prompt processing. The RTX Pro 4500 at 32 GB is a sensible stopping point for a single developer, with more justified for heavy agent use or a shared team card.",
    "ids": [
-    "yt-_2dOE4RiuWg",
-    "yt-G4uGLzUTuG4"
+    "yt-TX-9duOkdIg"
    ]
   },
   {
-   "text": "Pragmatic about infrastructure choices: if a switch performs as well or better for most workloads, keep it rather than switch to a cleverer setup.",
+   "text": "For local AI on a Mac, skip base models and get at least 24 or 32 GB, ideally an M5 Pro or Max, because memory and bandwidth are what matter for AI work; the M6's CPU gains do not change that.",
    "ids": [
-    "yt-_2dOE4RiuWg"
-   ]
-  },
-  {
-   "text": "Power state matters a lot for local inference throughput. Token generation fell from about 61 tokens per second on battery to about 15 when plugged in, then recovered to about 67 when unplugged, with balanced power mode in both cases.",
-   "ids": [
-    "yt-G4uGLzUTuG4"
+    "yt-z3_fR6jBgdI"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Power-state result: token generation was about 61 tokens/s on battery, about 15 plugged in, and about 67 after unplugging again (balanced mode both times).",
-   "id": "yt-G4uGLzUTuG4"
+   "text": "Proposed efficiency metric: minutes of waiting per correct answer. On hard math, a slower 'think twice' variant beat the stock model because the stock model wasted time on runs that never produced an answer.",
+   "id": "yt-6W3FUlPMqfw"
   },
   {
-   "text": "LM Studio's arm64 Linux build with CUDA runs on an RTX Spark laptop, a proof of concept for Linux on that hardware.",
-   "id": "yt-G4uGLzUTuG4"
-  },
-  {
-   "text": "The ASUS ProArt GR1X, with 64 GB of shared memory, ran local models faster than the DGX Spark in the reviewer's tests, with a laptop close behind.",
+   "text": "The ASUS ProArt GR1X (RTX Spark, 64 GB shared memory) reportedly runs local models faster than the DGX Spark, with a laptop close behind.",
    "id": "yt-wTXFM0jzzpE"
   },
   {
-   "text": "After a firmware and system update, a four-DGX-Spark ring matched the network switch on bandwidth and had slightly lower latency.",
+   "text": "After a firmware and system update, a four-DGX-Spark ring matched the network switch on bandwidth with slightly lower latency, but some inference images lost their fast all-reduce path.",
    "id": "yt-_2dOE4RiuWg"
   },
   {
-   "text": "Some inference setups lose their fast all-reduce path on the ring, but a community build written for the ring pushed DeepSeek well ahead of the switch results.",
-   "id": "yt-_2dOE4RiuWg"
+   "text": "LM Studio's arm64 Linux build with CUDA ran on an RTX Spark laptop at about 61 tokens/s on battery, dropped to about 15 when plugged in, and returned to about 67 when unplugged, in balanced power mode.",
+   "id": "yt-G4uGLzUTuG4"
+  },
+  {
+   "text": "The M6 MacBook Pro is about 4% faster on single-core but roughly 20% or more faster on parallel Xcode builds, at a cost of about 30 minutes of battery life and a higher starting price.",
+   "id": "yt-z3_fR6jBgdI"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T06:37:13.703Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-13T15:21:15.944Z"
 }

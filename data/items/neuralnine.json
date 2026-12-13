@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-v7-h4rIkcig",
+  "kind": "short",
+  "title": "RAG Explained In A Nutshell",
+  "url": "https://www.youtube.com/shorts/v7-h4rIkcig",
+  "published": "2026-12-13T13:13:20.000Z",
+  "source": "transcript",
+  "summary": "A short proof-of-concept explains retrieval augmented generation (RAG) using a small list of facts. Documents and a question are embedded into vectors, the closest match is found by dot-product similarity, and that match is passed to the LLM as context to answer the question.",
+  "points": [
+   "Documents are embedded into vectors with an embedding model.",
+   "The question is embedded the same way, and similarity is computed with a dot product.",
+   "The highest-scoring document is injected as context for the LLM.",
+   "The LLM answers using the retrieved context, here correctly identifying the document name."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-azOveTyqgME",
   "kind": "video",
   "title": "Build A Fully Automated AI Video Editor in Python",

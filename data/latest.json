@@ -1,7 +1,61 @@
 {
- "generatedAt": "2026-12-13T12:20:17.362Z",
+ "generatedAt": "2026-12-13T15:21:24.651Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-8ccw0DznyRQ",
+   "creator": "Nate Herk",
+   "kind": "video",
+   "title": "15 Mind Blowing Ways to Use Claude in 2027",
+   "url": "https://www.youtube.com/watch?v=8ccw0DznyRQ",
+   "published": "2026-12-13T15:15:57.000Z",
+   "summary": "A video presenting 15 real examples of how people use Claude, from speeding up Wi-Fi and haggling for a car to recovering photos from a corrupt SD card. For each example it shows what the person did and gives the exact prompt so viewers can try it.",
+   "tags": []
+  },
+  {
+   "id": "yt-KYt_H1ywVG8",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "AI Coding Is Why I'm Pushing to Stop Doing Sprints",
+   "url": "https://www.youtube.com/shorts/KYt_H1ywVG8",
+   "published": "2026-12-13T15:00:05.000Z",
+   "summary": "The speaker argues their company should drop sprints, because splitting large work into epics and tickets for different people causes people to step on each other's work. They suggest instead handing a large chunk of work to an LLM to build a first version, then finishing the last 30 to 40% by hand. They add that this depends on task size, complexity, and how ambitious the goal is.",
+   "tags": []
+  },
+  {
+   "id": "yt-6W3FUlPMqfw",
+   "creator": "Alex Ziskind",
+   "kind": "video",
+   "title": "I’ve Been Timing AI All Wrong",
+   "url": "https://www.youtube.com/watch?v=6W3FUlPMqfw",
+   "published": "2026-12-13T14:54:02.000Z",
+   "summary": "The video argues that tokens per second is an incomplete speed metric and proposes an efficiency measure: minutes of waiting per correct answer. The creator tested stock Qwen 3.8 27B against a modified \"think twice\" variant on a Mac Studio M5 Ultra using 30 math and 40 coding problems. The stock model was faster per token but wasted much of its time on runs that never produced an answer, so the slower variant was more efficient on hard math, while the results were roughly even on coding.",
+   "tags": [
+    "m1-max"
+   ]
+  },
+  {
+   "id": "yt-63vIoQjWhtM",
+   "creator": "Sam Witteveen",
+   "kind": "video",
+   "title": "HARU-122B - Same Voice AI, 30x Bigger Brain",
+   "url": "https://www.youtube.com/watch?v=63vIoQjWhtM",
+   "published": "2026-12-13T14:00:34.000Z",
+   "summary": "The creator tests Haru 122B, a full-duplex open voice model that listens and talks at the same time. It scales the earlier 4B design to 122B parameters, built on Qwen 3.5 122B with 10B active, and is labeled a preview with a V1 promised later. He runs the same character and voice from his 4B test on the bigger model and finds clear gains in conversation and voice likeness, with some instability remaining.",
+   "tags": [
+    "speech"
+   ]
+  },
+  {
+   "id": "yt-v7-h4rIkcig",
+   "creator": "NeuralNine",
+   "kind": "short",
+   "title": "RAG Explained In A Nutshell",
+   "url": "https://www.youtube.com/shorts/v7-h4rIkcig",
+   "published": "2026-12-13T13:13:20.000Z",
+   "summary": "A short proof-of-concept explains retrieval augmented generation (RAG) using a small list of facts. Documents and a question are embedded into vectors, the closest match is found by dot-product similarity, and that match is passed to the LLM as context to answer the question.",
+   "tags": []
+  },
   {
    "id": "yt-pNEE7dxdBm4",
    "creator": "Dietcode",
@@ -464,60 +518,6 @@
    "published": "2026-12-11T16:34:18.000Z",
    "summary": "The creator jokes that he may be the greatest of all time at AI B2B sales because of a deal he is looking at. He says he is under NDA and can't share details.",
    "tags": []
-  },
-  {
-   "id": "ig-Dg04OipOm69",
-   "creator": "ashabuilds",
-   "kind": "instagram",
-   "title": "Reel by @ashabuilds",
-   "url": "https://www.instagram.com/reel/Dg04OipOm69/",
-   "published": "2026-12-11T15:13:09.000Z",
-   "summary": "The presenter argues people should stop typing and use fast speech-to-text dictation, recommending Cohere's Transcribe Nano model as very fast and running locally through Hammerspoon without a paid service. He says Apple's on-device dictation is lackluster by comparison.",
-   "tags": [
-    "speech"
-   ]
-  },
-  {
-   "id": "yt-GmUQQ-BYD1s",
-   "creator": "Jake Van Clief",
-   "kind": "short",
-   "title": "Package your opinion as a plugin for their AI",
-   "url": "https://www.youtube.com/shorts/GmUQQ-BYD1s",
-   "published": "2026-12-11T15:10:44.000Z",
-   "summary": "The creator argues that personal opinions and tribal knowledge can be packaged as AI-readable skills or plugins that shape how someone else's AI works. He suggests selling these packages or giving them away as a lead magnet, comparing them to a WordPress plugin for your AI.",
-   "tags": []
-  },
-  {
-   "id": "yt-QYdUhuvvImk",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "Why Beginners Should Burn Projects Down and Start Again",
-   "url": "https://www.youtube.com/shorts/QYdUhuvvImk",
-   "published": "2026-12-11T15:00:01.000Z",
-   "summary": "The creator recommends that beginners repeatedly tear down and restart their projects. His reasoning is that beginners don't yet know what a good final product looks like, so their job is to make mistakes quickly and iterate.",
-   "tags": []
-  },
-  {
-   "id": "yt-wa6q5Me_M5k",
-   "creator": "exit node",
-   "kind": "video",
-   "title": "Junior Engineers Deserve an Apology",
-   "url": "https://www.youtube.com/watch?v=wa6q5Me_M5k",
-   "published": "2026-12-11T14:30:13.000Z",
-   "summary": "A self-described principal software engineer with 15 years of experience apologizes to junior engineers for the hardships they face, including low pay, long hours, and unrealistic expectations. He argues companies are cutting junior hiring in favor of seniors, which is shortsighted because seniors need juniors to pass on knowledge and fresh perspective. He predicts a hiring rebound after a rough stretch around 2026 to 2027.",
-   "tags": []
-  },
-  {
-   "id": "yt-DaKNvTaKo6U",
-   "creator": "Prompt Engineering",
-   "kind": "video",
-   "title": "Google Just Solved AI Coding's Self-Review Problem?",
-   "url": "https://www.youtube.com/watch?v=DaKNvTaKo6U",
-   "published": "2026-12-11T14:15:13.000Z",
-   "summary": "The video presents Google's open-source \"elephant goldfish\" plugin for coding agents such as Antigravity, Codex, and Claude Code. It splits work between a long-running planning session (the elephant), which writes a design doc but no code, and fresh, memoryless review sessions (the goldfish), which check the doc against the source files. The creator tests this in Antigravity on a small order-service repo and reports that the fresh reviewer caught a false single-server claim more often than the same-chat reviewer.",
-   "tags": [
-    "harnesses"
-   ]
   }
  ]
 }

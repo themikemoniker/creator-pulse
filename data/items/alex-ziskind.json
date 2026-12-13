@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-6W3FUlPMqfw",
+  "kind": "video",
+  "title": "I’ve Been Timing AI All Wrong",
+  "url": "https://www.youtube.com/watch?v=6W3FUlPMqfw",
+  "published": "2026-12-13T14:54:02.000Z",
+  "source": "transcript",
+  "summary": "The video argues that tokens per second is an incomplete speed metric and proposes an efficiency measure: minutes of waiting per correct answer. The creator tested stock Qwen 3.8 27B against a modified \"think twice\" variant on a Mac Studio M5 Ultra using 30 math and 40 coding problems. The stock model was faster per token but wasted much of its time on runs that never produced an answer, so the slower variant was more efficient on hard math, while the results were roughly even on coding.",
+  "points": [
+   "Tokens per second ignores how many tokens a model writes before giving a usable answer; wait time is total tokens divided by speed.",
+   "On the M5 Ultra, stock Qwen 3.8 27B ran at about 61 tokens/s, and the think-twice variant was about 26% slower.",
+   "The think-twice variant scored higher (math 27/30 vs 20/30; coding 25/40 vs 16/40) and wrote about half as many tokens, so it was more efficient on hard math (about 9 vs 11.5 minutes per correct answer).",
+   "Efficiency depends on difficulty: on easy coding problems the extra internal thinking was wasted, and the results were roughly a tie. The test was a single run on one machine with a compressed model, so the numbers may not generalize."
+  ],
+  "opinion": "",
+  "tags": [
+   "m1-max"
+  ]
+ },
+ {
   "id": "yt-G4uGLzUTuG4",
   "kind": "short",
   "title": "NVIDIA Didn't Want Me to Do This… Linux on RTX Spark",

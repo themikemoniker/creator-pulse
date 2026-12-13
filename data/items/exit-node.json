@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-KYt_H1ywVG8",
+  "kind": "short",
+  "title": "AI Coding Is Why I'm Pushing to Stop Doing Sprints",
+  "url": "https://www.youtube.com/shorts/KYt_H1ywVG8",
+  "published": "2026-12-13T15:00:05.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues their company should drop sprints, because splitting large work into epics and tickets for different people causes people to step on each other's work. They suggest instead handing a large chunk of work to an LLM to build a first version, then finishing the last 30 to 40% by hand. They add that this depends on task size, complexity, and how ambitious the goal is.",
+  "points": [
+   "Breaking projects into epics and tickets for parallel people can cause conflicts when the work is AI-assisted.",
+   "A better approach may be to give the LLM a large, self-contained chunk of work.",
+   "Humans then finish the last 30 to 40% of the work.",
+   "Results depend on task size, complexity, and how lofty the goal is; some models do better than others."
+  ],
+  "opinion": "Sprints and ticket-splitting should be dropped in favor of giving large chunks of work to an LLM and finishing it by hand.",
+  "tags": []
+ },
+ {
   "id": "yt-IUXILzKClno",
   "kind": "short",
   "title": "A Home Lab Gets My Attention More Than Most Engineering Candidates",

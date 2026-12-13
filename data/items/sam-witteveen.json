@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-63vIoQjWhtM",
+  "kind": "video",
+  "title": "HARU-122B - Same Voice AI, 30x Bigger Brain",
+  "url": "https://www.youtube.com/watch?v=63vIoQjWhtM",
+  "published": "2026-12-13T14:00:34.000Z",
+  "source": "transcript",
+  "summary": "The creator tests Haru 122B, a full-duplex open voice model that listens and talks at the same time. It scales the earlier 4B design to 122B parameters, built on Qwen 3.5 122B with 10B active, and is labeled a preview with a V1 promised later. He runs the same character and voice from his 4B test on the bigger model and finds clear gains in conversation and voice likeness, with some instability remaining.",
+  "points": [
+   "The 122B model uses the same design as the 4B but has a stability fine-tune on 300 hours of synthetic dialogue, so the comparison is not clean.",
+   "The model card gives no benchmarks, latency numbers, or evals, and warns it can go silent and is not a reliable source of facts.",
+   "Demo results show better reasoning, more expressive voice, and closer resemblance to the character, though it still sometimes falls apart.",
+   "Hardware: the BF16 version needs about 250 GB, the NVFP4 version is about 80 GB and fits on one Blackwell GPU such as an RTX Pro 6000 or B300, and the DGX Spark is listed but was untested."
+  ],
+  "opinion": "He sees the 122B as a real step up from the 4B, but he is skeptical of the 'GPT-3 moment' framing and thinks a traditional pipeline of smaller models with tool calling can be a practical alternative that uses far less memory.",
+  "tags": [
+   "speech"
+  ]
+ },
+ {
   "id": "yt-8YHbaulLXAM",
   "kind": "video",
   "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
