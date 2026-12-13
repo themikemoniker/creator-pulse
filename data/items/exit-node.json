@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-IUXILzKClno",
+  "kind": "short",
+  "title": "A Home Lab Gets My Attention More Than Most Engineering Candidates",
+  "url": "https://www.youtube.com/shorts/IUXILzKClno",
+  "published": "2026-12-13T09:00:32.000Z",
+  "source": "transcript",
+  "summary": "The speaker says he hires almost every engineer he meets who has a home lab, because that is rare among candidates. He recommends cheap Lenovo compact desktops, which offer strong compute (over 10 cores on some models) and are often sold secondhand on eBay. He notes prices have risen from under $100 to roughly $100–200 as bulk resellers sell them off.",
+  "points": [
+   "A home lab is a rare signal of engineering interest that the speaker values when hiring.",
+   "Lenovo compact desktops give good compute for the money, depending on the model.",
+   "Secondhand units from bulk resellers are sold on eBay, often well below new prices.",
+   "Prices have climbed from under $100 to about $100–200 since he bought his."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-IwQyHsjSdMc",
   "kind": "short",
   "title": "Let Robots Review Your PRs Before Humans Do",

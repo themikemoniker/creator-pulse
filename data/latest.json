@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-13T06:20:05.907Z",
+ "generatedAt": "2026-12-13T09:20:23.811Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-IUXILzKClno",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "A Home Lab Gets My Attention More Than Most Engineering Candidates",
+   "url": "https://www.youtube.com/shorts/IUXILzKClno",
+   "published": "2026-12-13T09:00:32.000Z",
+   "summary": "The speaker says he hires almost every engineer he meets who has a home lab, because that is rare among candidates. He recommends cheap Lenovo compact desktops, which offer strong compute (over 10 cores on some models) and are often sold secondhand on eBay. He notes prices have risen from under $100 to roughly $100–200 as bulk resellers sell them off.",
+   "tags": []
+  },
   {
    "id": "web-ebe3f0e51b86",
    "creator": "Simon Willison",
@@ -498,36 +508,6 @@
    "tags": [
     "harnesses"
    ]
-  },
-  {
-   "id": "yt-9S2flc6CQEY",
-   "creator": "Momus Digital",
-   "kind": "video",
-   "title": "How Banned Nvidia Chips Actually Get Into China",
-   "url": "https://www.youtube.com/watch?v=9S2flc6CQEY",
-   "published": "2026-12-11T09:08:01.000Z",
-   "summary": "The video covers how banned Nvidia AI chips reach China, including fake servers, relabeled GPUs, transshipment through third countries, and renting cloud GPUs abroad. It presents a fingerprint test on DeepSeek's open-weight models that it says points to data-center Blackwell chips, then examines what Nvidia and CEO Jensen Huang knew about the Megaspeed investigation and what they said under oath.",
-   "tags": []
-  },
-  {
-   "id": "yt-5NzlUUIM_ZI",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "Job Hunting Is a Pain. I Built AI to Automate Most of It.",
-   "url": "https://www.youtube.com/shorts/5NzlUUIM_ZI",
-   "published": "2026-12-11T09:00:31.000Z",
-   "summary": "The creator built a tool for his wife to job hunt from the US into Europe. It scrapes job boards by location and role, ranks matching postings, and rewrites her resume with keywords tuned for each company's listing.",
-   "tags": []
-  },
-  {
-   "id": "web-6e30fdad958f",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "Unpatched critical vulnerabilities in orjson",
-   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-   "published": "2026-12-11T08:30:19.000Z",
-   "summary": "Trail of Bits reported critical unpatched vulnerabilities in the orjson Python JSON library, and the maintainer did not release a fix. Anyone parsing untrusted JSON with it should act now.",
-   "tags": []
   }
  ]
 }
