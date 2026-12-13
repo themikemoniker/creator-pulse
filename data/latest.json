@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T03:20:09.594Z",
+ "generatedAt": "2026-12-13T06:20:05.907Z",
  "windowHours": 48,
  "items": [
   {
@@ -527,28 +527,6 @@
    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
    "published": "2026-12-11T08:30:19.000Z",
    "summary": "Trail of Bits reported critical unpatched vulnerabilities in the orjson Python JSON library, and the maintainer did not release a fix. Anyone parsing untrusted JSON with it should act now.",
-   "tags": []
-  },
-  {
-   "id": "yt-tDE2FVehUw4",
-   "creator": "Nate Herk",
-   "kind": "video",
-   "title": "Master 97% of Claude Duet in Under 23 Minutes",
-   "url": "https://www.youtube.com/watch?v=tDE2FVehUw4",
-   "published": "2026-12-11T03:26:57.000Z",
-   "summary": "A walkthrough of Claude Duet, Anthropic's always-on proactive assistant that runs in the cloud across web, phone, and Mac. It covers the interface (Everything chat, Tasks, Make, Channels, Sessions), a calendar-scheduler test, a cloud browser, and an approval-gated purchase through Link. It closes with advice on context, skills, routines, and rules, and the creator's view that Duet suits quick admin tasks while Claude Code stays the main work tool.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-tQ3w1Q_Urv4",
-   "creator": "Tim Chao",
-   "kind": "video",
-   "title": "We made $1,887,541 selling AI in 4 months",
-   "url": "https://www.youtube.com/watch?v=tQ3w1Q_Urv4",
-   "published": "2026-12-11T03:26:25.000Z",
-   "summary": "A promotional video from the leader of an AI agency group called AI Frontrunners, who says the group has closed about $1.8M in custom AI build deals, plus roughly $250K in MRR, within four months. He argues that early movers can win large $50K–$500K custom AI agent deals by subcontracting developers, and he pitches his community, mentorship, and coaching as the way to join in.",
    "tags": []
   }
  ]
