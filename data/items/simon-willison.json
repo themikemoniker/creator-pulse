@@ -1,5 +1,21 @@
 [
  {
+  "id": "web-ebe3f0e51b86",
+  "kind": "post",
+  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "published": "2026-12-12T23:54:53.000Z",
+  "source": "article",
+  "summary": "This post introduces datasette-auth-atproto, a new Datasette plugin that adds \"Sign in with Bluesky\" or any other AT Protocol identity to a Datasette instance. It is presented alongside an overview of Datasette's authentication and permissions approach.",
+  "points": [
+   "Unlike datasette-auth-github, it needs no OAuth provider configured with a third-party service.",
+   "Once installed, it works straight away.",
+   "The post links to full documentation on Datasette's authentication and permissions model."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "web-9d66665f419c",
   "kind": "post",
   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
