@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-pNEE7dxdBm4",
+  "kind": "short",
+  "title": "The Problem Attention Solves in LLMs #shorts",
+  "url": "https://www.youtube.com/shorts/pNEE7dxdBm4",
+  "published": "2026-12-13T10:32:02.000Z",
+  "source": "transcript",
+  "summary": "A short video uses the sentence \"Aryan gave Irshad his laptop because his laptop was broken\" to show why ambiguous pronouns are hard for language models. It argues that older RNN-style models struggled with this, and that attention scores solve it by giving each word a weighted list of the other words it depends on.",
+  "points": [
+   "The sentence has two 'his' pronouns that refer to different people, Aryan and Irshad, and context resolves this for humans.",
+   "RNNs struggled with ambiguous references because natural language has many possible readings.",
+   "Attention scores give each word a ranked list of which other words most influence it, such as 90% toward Aryan for the first 'his'.",
+   "The video promises to explain how these per-token attention lists are computed."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-DzDZk7BEb_U",
   "kind": "short",
   "title": "What Is an LLM? Explained With a Parrot 🦜 #shorts",

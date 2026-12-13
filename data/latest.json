@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-13T09:20:23.811Z",
+ "generatedAt": "2026-12-13T12:20:17.362Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-pNEE7dxdBm4",
+   "creator": "Dietcode",
+   "kind": "short",
+   "title": "The Problem Attention Solves in LLMs #shorts",
+   "url": "https://www.youtube.com/shorts/pNEE7dxdBm4",
+   "published": "2026-12-13T10:32:02.000Z",
+   "summary": "A short video uses the sentence \"Aryan gave Irshad his laptop because his laptop was broken\" to show why ambiguous pronouns are hard for language models. It argues that older RNN-style models struggled with this, and that attention scores solve it by giving each word a weighted list of the other words it depends on.",
+   "tags": []
+  },
   {
    "id": "yt-IUXILzKClno",
    "creator": "exit node",
