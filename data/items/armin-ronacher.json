@@ -1,5 +1,22 @@
 [
  {
+  "id": "web-f2c1fc701501",
+  "kind": "post",
+  "title": "A Language For Nobody",
+  "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "published": "2026-12-13T00:00:00.000Z",
+  "source": "article",
+  "summary": "The author argues that agents are now building programming languages for other agents, not just humans designing languages for agents. He points to Anthropic moving services to Rust, a wave of Rust compiler forks aimed at faster builds, and Anomaly's Blood language built largely by agents. He closes by questioning what happens to human language communities when code is written mainly for machines.",
+  "points": [
+   "Rust's type system and borrow checker give agents more verification before runtime, which is why agent-written code is moving toward Rust.",
+   "Rust's slow compile times and large disk usage hurt high-concurrency agent workflows, which has led to many compiler forks, including Astral's agent-optimized one.",
+   "A strong test suite and a known-good reference implementation let agents build and tune new languages or tools, such as reimplementations of fd, jq, and awk.",
+   "Agent-optimized code is token-efficient but often looks unreadable to humans, and language communities may lose the human relationships that sustained them."
+  ],
+  "opinion": "He feels uneasy that machine-made languages may not get the human care, maintenance, and community that long-lived languages have had, and sees the current moment as a schism between human-written, agent-written, and in-between code.",
+  "tags": []
+ },
+ {
   "id": "web-237b8443c9bc",
   "kind": "post",
   "title": "Debugging Routers",

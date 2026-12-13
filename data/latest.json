@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-13T15:21:24.651Z",
+ "generatedAt": "2026-12-13T18:20:23.164Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-fkAeR8ieK8Y",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Private room only. Swear I'm too Hollywood now #shorts",
+   "url": "https://www.youtube.com/shorts/fkAeR8ieK8Y",
+   "published": "2026-12-13T16:39:33.000Z",
+   "summary": "A very short YouTube Short with a joking, rap-style clip about being kicked out of places and feeling too Hollywood. The transcript is mostly lyrics-like lines with music interruptions and nothing about AI or building with AI.",
+   "tags": []
+  },
   {
    "id": "yt-8ccw0DznyRQ",
    "creator": "Nate Herk",
@@ -74,6 +84,16 @@
    "url": "https://www.youtube.com/shorts/IUXILzKClno",
    "published": "2026-12-13T09:00:32.000Z",
    "summary": "The speaker says he hires almost every engineer he meets who has a home lab, because that is rare among candidates. He recommends cheap Lenovo compact desktops, which offer strong compute (over 10 cores on some models) and are often sold secondhand on eBay. He notes prices have risen from under $100 to roughly $100–200 as bulk resellers sell them off.",
+   "tags": []
+  },
+  {
+   "id": "web-f2c1fc701501",
+   "creator": "Armin Ronacher",
+   "kind": "post",
+   "title": "A Language For Nobody",
+   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+   "published": "2026-12-13T00:00:00.000Z",
+   "summary": "The author argues that agents are now building programming languages for other agents, not just humans designing languages for agents. He points to Anthropic moving services to Rust, a wave of Rust compiler forks aimed at faster builds, and Anomaly's Blood language built largely by agents. He closes by questioning what happens to human language communities when code is written mainly for machines.",
    "tags": []
   },
   {
@@ -455,68 +475,6 @@
    "url": "https://www.youtube.com/shorts/2JkwwF5GUXo",
    "published": "2026-12-11T18:32:32.000Z",
    "summary": "The video traces the path of a Claude prompt from a laptop through Wi-Fi, fiber, many routers, and a data center, then streams the response back. It says the network trip takes only a fraction of a second and that most of the time is spent on the model writing the answer.",
-   "tags": []
-  },
-  {
-   "id": "yt-sFh7FKzYMlQ",
-   "creator": "Nate Herk",
-   "kind": "short",
-   "title": "Install A Full, Agentic Marketing Team",
-   "url": "https://www.youtube.com/shorts/sFh7FKzYMlQ",
-   "published": "2026-12-11T18:12:00.000Z",
-   "summary": "The creator promotes GoHighLevel's new MCP server, which lets Claude connect to a CRM so it can build landing pages, email follow-ups, automations, and social posts from plain-language instructions. The video is a sponsored segment with a free trial link.",
-   "tags": []
-  },
-  {
-   "id": "yt-8ng0vpfJ1YU",
-   "creator": "Nick Saraev",
-   "kind": "video",
-   "title": "People Are Using Nano Banana 3 for Wild Things Now",
-   "url": "https://www.youtube.com/watch?v=8ng0vpfJ1YU",
-   "published": "2026-12-11T17:55:42.000Z",
-   "summary": "A creator tours what people are doing with Nano Banana 3, Google's image model, including generating spectrograms that play back as sound, keeping faces and layouts stable across repeated edits, and turning images into depth or reflectivity maps for other tools. He notes that many showcase demos are actually apps built around the model, and he tests thumbnail and carousel generation on his own channel.",
-   "tags": []
-  },
-  {
-   "id": "yt-4G--BNJoHeo",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Suit on sales calls or a tee? Pick your role #shorts",
-   "url": "https://www.youtube.com/shorts/4G--BNJoHeo",
-   "published": "2026-12-11T17:05:31.000Z",
-   "summary": "A sales professional argues about how to dress and present on sales calls, contrasting a polished suit-and-mic-arm approach with his own casual style. He says he plays up an 'operator in the trenches' persona and makes use of people assuming he's a developer.",
-   "tags": []
-  },
-  {
-   "id": "yt-ACICVH_I0i4",
-   "creator": "Christian Johnston",
-   "kind": "short",
-   "title": "Comment TRADE and I'll send you the (FREE) skill.",
-   "url": "https://www.youtube.com/shorts/ACICVH_I0i4",
-   "published": "2026-12-11T17:04:24.000Z",
-   "summary": "The creator gave Claude $500 to day trade for a month and compared the result to the S&P 500. Claude beat the index by only $6, and its trading journal showed it rejected some winning trades because of a long-term investing instruction.",
-   "tags": []
-  },
-  {
-   "id": "yt-azOveTyqgME",
-   "creator": "NeuralNine",
-   "kind": "video",
-   "title": "Build A Fully Automated AI Video Editor in Python",
-   "url": "https://www.youtube.com/watch?v=azOveTyqgME",
-   "published": "2026-12-11T17:00:05.000Z",
-   "summary": "A tutorial that builds an automated AI video editor in Python. It transcribes a recording with faster-whisper, uses an Anthropic model to find retakes and clip candidates, and runs a headless Claude step for custom edits like fades and contrast. The project is deployed on Render with S3 storage, and the creator says he uses a version of it in his own system.",
-   "tags": [
-    "speech"
-   ]
-  },
-  {
-   "id": "yt-yX25krGGlGw",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Biggest deal of my life #shorts",
-   "url": "https://www.youtube.com/shorts/yX25krGGlGw",
-   "published": "2026-12-11T16:34:18.000Z",
-   "summary": "The creator jokes that he may be the greatest of all time at AI B2B sales because of a deal he is looking at. He says he is under NDA and can't share details.",
    "tags": []
   }
  ]
