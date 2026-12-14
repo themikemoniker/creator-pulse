@@ -1,7 +1,27 @@
 {
- "generatedAt": "2026-12-14T00:20:13.412Z",
+ "generatedAt": "2026-12-14T03:20:23.253Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-zfaqJj1TfIg",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Paying taxes feels oddly patriotic #shorts",
+   "url": "https://www.youtube.com/shorts/zfaqJj1TfIg",
+   "published": "2026-12-14T00:42:09.000Z",
+   "summary": "A creator says they are paying over $200,000 in taxes for 2026 and that doing so feels patriotic. They credit the US with letting them build a business quickly and sell to a large market. They also say the payments make them care more about how their tax dollars are spent.",
+   "tags": []
+  },
+  {
+   "id": "web-01e948f56401",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "published": "2026-12-13T23:45:15.000Z",
+   "summary": "Simon Willison announces a `shot-scraper video` command for his shot-scraper CLI, which records a video of actions taken on a website. Actions are described in a YAML format that is meant to be easy for agents to write after reading the command's `--help` output.",
+   "tags": []
+  },
   {
    "id": "web-ae819e39d3f5",
    "creator": "Simon Willison",
@@ -304,46 +324,6 @@
    "url": "https://www.youtube.com/shorts/Ldsj4q6udBk",
    "published": "2026-12-12T08:12:15.000Z",
    "summary": "The creator, at his first Seattle Kraken hockey game, uses Resolve AI, an AI SRE agent meant to work autonomously, to handle a deployment and paging while he watches. He reports it handled the deployments while he checked on it, and says it was helpful. The Kraken lost 4-3.",
-   "tags": []
-  },
-  {
-   "id": "yt-_fzxZ2YcVmw",
-   "creator": "Jake Van Clief",
-   "kind": "video",
-   "title": "The last moat in AI is gone?",
-   "url": "https://www.youtube.com/watch?v=_fzxZ2YcVmw",
-   "published": "2026-12-12T03:00:40.000Z",
-   "summary": "This is an interview with Joe, creator of Constellations and Dark Square, and the title asks whether the last moat in AI is gone. The description contains only the framing and a link to his work, so the discussion itself isn't available.",
-   "tags": []
-  },
-  {
-   "id": "yt-QuFRF8HNIPw",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Nora AI told me I'm coming on too strong #shorts",
-   "url": "https://www.youtube.com/shorts/QuFRF8HNIPw",
-   "published": "2026-12-12T01:40:09.000Z",
-   "summary": "A short clip in which an AI voice named Nora tells the speaker he is coming on too strong, and he agrees to dial it back. He then says he is in Miami.",
-   "tags": []
-  },
-  {
-   "id": "yt-jbRNp5rDCAI",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "How to set up Grok Bot: just ask it #shorts",
-   "url": "https://www.youtube.com/shorts/jbRNp5rDCAI",
-   "published": "2026-12-12T01:09:11.000Z",
-   "summary": "The speaker says the best way to set up Grok Bot is to ask it to brain-dump what it needs, after which it spawns sub-agents and asks for credit card info and logins. He describes setting it up to notify him of updates and to call or text him about results. He says he prefers it to Claude because he trusts SpaceX to deliver fast.",
-   "tags": []
-  },
-  {
-   "id": "yt-VxhLW7LaigU",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Skipping the club tonight. I'm in founder mode #shorts",
-   "url": "https://www.youtube.com/shorts/VxhLW7LaigU",
-   "published": "2026-12-12T00:38:16.000Z",
-   "summary": "A short clip in which the speaker turns down a club night to play with GPT-6.3 Astra. He says it levels the playing field so people can build things like an MCP without developers, and he canceled a vacation to keep experimenting.",
    "tags": []
   }
  ]

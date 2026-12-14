@@ -1,5 +1,21 @@
 [
  {
+  "id": "web-01e948f56401",
+  "kind": "post",
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+  "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "published": "2026-12-13T23:45:15.000Z",
+  "source": "article",
+  "summary": "Simon Willison announces a `shot-scraper video` command for his shot-scraper CLI, which records a video of actions taken on a website. Actions are described in a YAML format that is meant to be easy for agents to write after reading the command's `--help` output.",
+  "points": [
+   "shot-scraper video records a browser session from a YAML list of actions.",
+   "The YAML format is designed so coding agents can write it after reading the help text.",
+   "The feature lets agents produce videos showing what they built or changed."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "web-ae819e39d3f5",
   "kind": "post",
   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
