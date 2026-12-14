@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-14T18:22:47.911Z",
+ "generatedAt": "2026-12-14T21:20:48.683Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-H2-qWMaNCCI",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Ask AI to Build a House. Which House Will You Get?",
+   "url": "https://www.youtube.com/shorts/H2-qWMaNCCI",
+   "published": "2026-12-14T21:00:23.000Z",
+   "summary": "The speaker uses a house-building request to illustrate prompting: a vague prompt like \"build me a house\" yields a random result that may not match what you pictured. Adding detailed requirements, such as floors, bathrooms, and bedrooms, moves the output closer to what you want, though it may still miss.",
+   "tags": []
+  },
+  {
+   "id": "yt-gfbB9Sl8huE",
+   "creator": "Momus Digital",
+   "kind": "video",
+   "title": "I Added Destructible Environments to Fallout: New Vegas With AI",
+   "url": "https://www.youtube.com/watch?v=gfbB9Sl8huE",
+   "published": "2026-12-14T18:44:54.000Z",
+   "summary": "The creator shows a Fallout: New Vegas mod that makes environments destructible: bullets punch holes through wooden walls, fences, and cars, and high-caliber rounds cut chunks out of concrete and rock. He explains that the base game ignores hits on unmarked objects, and that the mod hooks into those hit paths and uses the game's existing mesh and collision tools to rebuild the objects. He built it in about a day with Claude, using the decompiled source as reference, and plans follow-up videos on his ballistics and Fallout 4 gunfeel mods.",
+   "tags": []
+  },
+  {
+   "id": "yt-jkyNtE7BXlc",
+   "creator": "Nate Herk",
+   "kind": "short",
+   "title": "Instant Outbound Campaigns That Actually Work (Here's Why...)",
+   "url": "https://www.youtube.com/shorts/jkyNtE7BXlc",
+   "published": "2026-12-14T18:35:15.000Z",
+   "summary": "The creator gave Claude Code a one-sentence instruction, and it ran an outbound email campaign to 50 business owners using Clay for contact data and signals about each business. The emails were personalized, for example opening with a job posting the business had just made. The creator then packaged the process as a reusable skill for other business types and cities.",
+   "tags": [
+    "harnesses"
+   ]
+  },
   {
    "id": "yt-gAC9Phxuzew",
    "creator": "Tim Chao",
@@ -352,48 +384,6 @@
    "url": "https://www.youtube.com/shorts/LL_knmVcNTs",
    "published": "2026-12-12T22:01:33.000Z",
    "summary": "A creator responds to critics who ask why he posts free videos when he already earns money. He argues that free teaching on YouTube and Instagram is advertising that reaches large audiences cheaply and converts viewers into customers.",
-   "tags": []
-  },
-  {
-   "id": "yt-5EoO41EAMO0",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "2027 is the year to take your big swing #shorts",
-   "url": "https://www.youtube.com/shorts/5EoO41EAMO0",
-   "published": "2026-12-12T21:06:42.000Z",
-   "summary": "A short urging people to think big for 2027. The speaker argues that AI gives so much leverage that a few people can build a billion-dollar company.",
-   "tags": []
-  },
-  {
-   "id": "yt-IwQyHsjSdMc",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "Let Robots Review Your PRs Before Humans Do",
-   "url": "https://www.youtube.com/shorts/IwQyHsjSdMc",
-   "published": "2026-12-12T21:00:32.000Z",
-   "summary": "The speaker recommends removing the human from the first pass of PR review. Robots would review each PR and the human would only approve code that has already passed automated review, instead of waiting on a slow pipeline that can take about half an hour per PR.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-L_8kBzkvbKc",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Few understand #shorts",
-   "url": "https://www.youtube.com/shorts/L_8kBzkvbKc",
-   "published": "2026-12-12T20:35:35.000Z",
-   "summary": "A very short clip about a dinner with friends that touches on hunger, mindset, and work ethic.",
-   "tags": []
-  },
-  {
-   "id": "yt-DzDZk7BEb_U",
-   "creator": "Dietcode",
-   "kind": "short",
-   "title": "What Is an LLM? Explained With a Parrot 🦜 #shorts",
-   "url": "https://www.youtube.com/shorts/DzDZk7BEb_U",
-   "published": "2026-12-12T19:32:31.000Z",
-   "summary": "A parrot analogy explains how a language model works. A model is trained on a large dataset and predicts the next word, and training on a much larger dataset turns a small language model into a large one.",
    "tags": []
   }
  ]

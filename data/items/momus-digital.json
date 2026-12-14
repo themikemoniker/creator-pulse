@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-gfbB9Sl8huE",
+  "kind": "video",
+  "title": "I Added Destructible Environments to Fallout: New Vegas With AI",
+  "url": "https://www.youtube.com/watch?v=gfbB9Sl8huE",
+  "published": "2026-12-14T18:44:54.000Z",
+  "source": "transcript",
+  "summary": "The creator shows a Fallout: New Vegas mod that makes environments destructible: bullets punch holes through wooden walls, fences, and cars, and high-caliber rounds cut chunks out of concrete and rock. He explains that the base game ignores hits on unmarked objects, and that the mod hooks into those hit paths and uses the game's existing mesh and collision tools to rebuild the objects. He built it in about a day with Claude, using the decompiled source as reference, and plans follow-up videos on his ballistics and Fallout 4 gunfeel mods.",
+  "points": [
+   "The base game never breaks walls, barricades, or rocks because they aren't marked breakable, and damage calls on them do nothing.",
+   "Caliber matters: a 9mm dents wood, a 5.56 goes through it, and an anti-material rifle takes a real chunk out of concrete.",
+   "The mod reuses the game's existing shape-building and collision tooling to cut and rebuild objects at runtime, instead of pre-cutting every possible hole.",
+   "Claude ran overnight and was checked against the decompiled code, which it looked up about 190 times in roughly 15 hours of work."
+  ],
+  "opinion": "The creator says AI-assisted modding has been super helpful, and that having Claude work overnight so he wakes up to new things to test is very convenient.",
+  "tags": []
+ },
+ {
   "id": "yt-bOHh6oA6YwA",
   "kind": "short",
   "title": "How banned Nvidia chips get into China #nvidia #jensenhuang #deepseek #ai #tech",

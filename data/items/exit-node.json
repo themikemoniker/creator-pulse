@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-H2-qWMaNCCI",
+  "kind": "short",
+  "title": "Ask AI to Build a House. Which House Will You Get?",
+  "url": "https://www.youtube.com/shorts/H2-qWMaNCCI",
+  "published": "2026-12-14T21:00:23.000Z",
+  "source": "transcript",
+  "summary": "The speaker uses a house-building request to illustrate prompting: a vague prompt like \"build me a house\" yields a random result that may not match what you pictured. Adding detailed requirements, such as floors, bathrooms, and bedrooms, moves the output closer to what you want, though it may still miss.",
+  "points": [
+   "A vague prompt leaves the model to fill gaps with a random interpretation.",
+   "Listing specific requirements narrows the result toward your intent.",
+   "Be as thorough as possible in the prompt.",
+   "Even detailed prompts may not produce exactly what you want."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-QUFN4wcc42Y",
   "kind": "video",
   "title": "AI Makes Bespoke Software Worth Building",

@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-jkyNtE7BXlc",
+  "kind": "short",
+  "title": "Instant Outbound Campaigns That Actually Work (Here's Why...)",
+  "url": "https://www.youtube.com/shorts/jkyNtE7BXlc",
+  "published": "2026-12-14T18:35:15.000Z",
+  "source": "transcript",
+  "summary": "The creator gave Claude Code a one-sentence instruction, and it ran an outbound email campaign to 50 business owners using Clay for contact data and signals about each business. The emails were personalized, for example opening with a job posting the business had just made. The creator then packaged the process as a reusable skill for other business types and cities.",
+  "points": [
+   "Scraping Google Maps typically yields only a phone number and a generic inbox that nobody checks.",
+   "Clay was used to find owners, verify emails, and gather business signals.",
+   "Personalizing around a current business problem, such as a new job posting, is what gets owners to respond.",
+   "The workflow was turned into a skill that can be reused across industries and cities."
+  ],
+  "opinion": "Relevant, signal-based personalization makes outbound email something people actually read, and Claude Code can build the whole system from one sentence.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-A7vPE_5yWxE",
   "kind": "video",
   "title": "The AI Business I'd Start in 2027 With $0",
