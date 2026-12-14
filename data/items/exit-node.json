@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-QUFN4wcc42Y",
+  "kind": "video",
+  "title": "AI Makes Bespoke Software Worth Building",
+  "url": "https://www.youtube.com/watch?v=QUFN4wcc42Y",
+  "published": "2026-12-14T15:10:51.000Z",
+  "source": "transcript",
+  "summary": "The speaker, a principal software engineer at an AI-forward European company, argues that AI makes bespoke, customer-specific software cheap enough to be worth building instead of selling off-the-shelf products. He describes a layered architecture (UI/UX on top, a stable core underneath, and a spec derived from the customer contract) where AI rebuilds the top layer per customer and verifies it with automated and computer-use tests. He uses a woodworking-table analogy throughout and notes that human UX input is the key differentiator.",
+  "points": [
+   "Split the product into layers with simple, testable interfaces between them so changes stay regression-safe and can be checked against a spec.",
+   "Use AI to turn a customer contract into a spec sheet and generate compliance tests, such as security requirements, from it.",
+   "Keep the hardened core shared across customers and let the top layer be customized per customer, using early customers as learning cases.",
+   "Let AI verify its own work with smoke tests or computer use, iterating until it works, with humans handling the last 5% of polish. Human UX input is the main differentiator, since AI alone produces slop without it."
+  ],
+  "opinion": "With AI, bespoke software is now cheap enough that the old trade-off of selling mass-made products because customization is too expensive no longer holds, and unique human input is what separates good results from slop.",
+  "tags": []
+ },
+ {
   "id": "yt-99NsqJqZrQU",
   "kind": "short",
   "title": "Stop Using LinkedIn Easy Apply. Build a Better Job Search.",

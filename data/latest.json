@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-14T09:20:42.343Z",
+ "generatedAt": "2026-12-14T15:20:53.528Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-QUFN4wcc42Y",
+   "creator": "exit node",
+   "kind": "video",
+   "title": "AI Makes Bespoke Software Worth Building",
+   "url": "https://www.youtube.com/watch?v=QUFN4wcc42Y",
+   "published": "2026-12-14T15:10:51.000Z",
+   "summary": "The speaker, a principal software engineer at an AI-forward European company, argues that AI makes bespoke, customer-specific software cheap enough to be worth building instead of selling off-the-shelf products. He describes a layered architecture (UI/UX on top, a stable core underneath, and a spec derived from the customer contract) where AI rebuilds the top layer per customer and verifies it with automated and computer-use tests. He uses a woodworking-table analogy throughout and notes that human UX input is the key differentiator.",
+   "tags": []
+  },
+  {
+   "id": "yt-kT8DLcu-fs4",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "If there is one best way, the AI will absorb it",
+   "url": "https://www.youtube.com/shorts/kT8DLcu-fs4",
+   "published": "2026-12-14T15:09:49.000Z",
+   "summary": "The speaker argues that when a clear best way to do something is known, AI systems eventually absorb it, either through training or by turning it into code or tools. Judgment about when and why to use a given approach, which has no clear reward function, is hard to train or code and is what people will value. The speaker recommends capturing that judgment in markdown instruction files, skills, or prompts.",
+   "tags": []
+  },
+  {
+   "id": "yt-WlCz8NFnyM4",
+   "creator": "Prompt Engineering",
+   "kind": "video",
+   "title": "How to Test AI Agents: A Practical Guide to AI Evals",
+   "url": "https://www.youtube.com/watch?v=WlCz8NFnyM4",
+   "published": "2026-12-14T14:15:09.000Z",
+   "summary": "A practical guide to AI agent evals, using a flight-change support agent as the running example. It covers the difference between model benchmarks and product evals, collecting traces, error analysis, synthetic data, and building trustworthy LLM judges with binary pass/fail scoring and a held-out test set.",
+   "tags": []
+  },
   {
    "id": "yt-99NsqJqZrQU",
    "creator": "exit node",
@@ -301,28 +331,6 @@
    "tags": [
     "harnesses"
    ]
-  },
-  {
-   "id": "yt-U7WKccxFb2I",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "My AI Setup Had a 39,000-Token Starting Prompt",
-   "url": "https://www.youtube.com/shorts/U7WKccxFb2I",
-   "published": "2026-12-12T15:00:19.000Z",
-   "summary": "The speaker says their starting prompt has grown to roughly 39,000 tokens, counting system prompt, skills, and tools. Much of that comes from how they configured individual skills across 20 to 30 projects, after switching to OMP and posting daily on YouTube. They describe this as a lesson learned and plan to tidy up their workspace.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-8yxuLdKOE-8",
-   "creator": "Dietcode",
-   "kind": "short",
-   "title": "Softmax Explained Simply | ML Interview Question",
-   "url": "https://www.youtube.com/shorts/8yxuLdKOE-8",
-   "published": "2026-12-12T13:46:50.000Z",
-   "summary": "The video explains the softmax function as exponentiating each score and dividing by the sum, so outputs fall between 0 and 1 and add up to 1. It says softmax is used for attention scores and argues that the exponential amplifies small differences between values.",
-   "tags": []
   }
  ]
 }

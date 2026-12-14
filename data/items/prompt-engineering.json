@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-WlCz8NFnyM4",
+  "kind": "video",
+  "title": "How to Test AI Agents: A Practical Guide to AI Evals",
+  "url": "https://www.youtube.com/watch?v=WlCz8NFnyM4",
+  "published": "2026-12-14T14:15:09.000Z",
+  "source": "transcript",
+  "summary": "A practical guide to AI agent evals, using a flight-change support agent as the running example. It covers the difference between model benchmarks and product evals, collecting traces, error analysis, synthetic data, and building trustworthy LLM judges with binary pass/fail scoring and a held-out test set.",
+  "points": [
+   "Product evals test your own agent on your own use case, while public benchmarks only help shortlist models.",
+   "Log full traces, including tool results, and read roughly 50–100 of them before writing any evals; start with open coding rather than preset categories.",
+   "Use code checks for clear rules, classifiers or LLM judges for fuzzier failures, and keep judgments binary pass/fail rather than 1–5 scales.",
+   "Validate a judge against hand-labeled data using true positive and true negative rates, and keep a locked test set for the final check."
+  ],
+  "opinion": "Generic metrics like helpfulness or tone scores are not actionable, and evals should be built only for specific, verifiable failures and kept updated as the system sees new data.",
+  "tags": []
+ },
+ {
   "id": "yt-DaKNvTaKo6U",
   "kind": "video",
   "title": "Google Just Solved AI Coding's Self-Review Problem?",

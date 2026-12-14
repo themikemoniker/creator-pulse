@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-kT8DLcu-fs4",
+  "kind": "short",
+  "title": "If there is one best way, the AI will absorb it",
+  "url": "https://www.youtube.com/shorts/kT8DLcu-fs4",
+  "published": "2026-12-14T15:09:49.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that when a clear best way to do something is known, AI systems eventually absorb it, either through training or by turning it into code or tools. Judgment about when and why to use a given approach, which has no clear reward function, is hard to train or code and is what people will value. The speaker recommends capturing that judgment in markdown instruction files, skills, or prompts.",
+  "points": [
+   "Any instruction with an obvious best method tends to become a built-in feature, a tool, or something the model learns to do.",
+   "Markdown instructions can be turned into scripts once the process is well understood.",
+   "Contextual judgment about when and where to apply a method is hard to encode because there is no reward function for it.",
+   "Skills that merely run math are less valuable than knowing when and why to use a specific tool at a specific time."
+  ],
+  "opinion": "People should spend their time capturing their own judgment about how, when, and in what context to use AI tools, because that is hard to train and is what will be valued.",
+  "tags": []
+ },
+ {
   "id": "yt-LL_knmVcNTs",
   "kind": "short",
   "title": "December 12, 2026",
