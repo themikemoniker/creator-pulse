@@ -1,5 +1,39 @@
 [
  {
+  "id": "yt-pqfEYdY6Ono",
+  "kind": "video",
+  "title": "You Already Have Free GPUs With Your Google AI Subscription",
+  "url": "https://www.youtube.com/watch?v=pqfEYdY6Ono",
+  "published": "2026-12-14T15:40:59.000Z",
+  "source": "transcript",
+  "summary": "The creator explains that Google AI subscriptions include Colab GPU compute credits, with roughly 200 credits on the $20 Pro plan and about 1,000 to 2,000 on the Ultra plan, which can be spent on T4, G4, A100, or H100 GPUs. He demonstrates running inference, fine-tuning, and image generation in Colab notebooks, then using the Colab CLI to run scripts and SSH into instances, including from VS Code. He also reports that Pro users mostly fall back to T4 GPUs because higher-tier GPUs are prioritized for Ultra users.",
+  "points": [
+   "Credits expire after 90 days, and actual runtime depends on the GPU type: roughly 20 hours on a G4 or 170 hours on a T4 for the Pro plan.",
+   "GPU access depends on availability, and Pro users often get a T4 instead of the GPU they select.",
+   "The Colab CLI (installed via uv or pip) can run scripts on a chosen GPU, and it can SSH into an instance for use with VS Code Remote SSH.",
+   "Only one session can run at a time on Pro, and sessions should be stopped with the CLI or browser to avoid wasting credits."
+  ],
+  "opinion": "Free GPU compute bundled with an AI subscription is a useful option for people who lack a powerful GPU at home, even though he is critical of Google's customer support.",
+  "tags": []
+ },
+ {
+  "id": "yt-nCrv1uqqysY",
+  "kind": "short",
+  "title": "Multimodal RAG Explained",
+  "url": "https://www.youtube.com/shorts/nCrv1uqqysY",
+  "published": "2026-12-14T13:30:57.000Z",
+  "source": "transcript",
+  "summary": "The video explains multimodal RAG over a folder of images such as a floor plan, robot dimensions, and a revenue chart. Text queries and images are embedded into aligned vector spaces, the closest image is retrieved by dot product, and its bytes are sent as base64 to an Anthropic model, which answered a test question about the Atlas T300's height correctly as 32 cm.",
+  "points": [
+   "Embed images with an image embedding model and queries with an aligned text embedding model, ideally from the same family.",
+   "Retrieve the best image by taking the dot product between the query vector and image vectors.",
+   "Pass the retrieved image to the Claude request as base64-encoded PNG content along with the question.",
+   "In the demo, the model correctly answered the Atlas T300 height as 32 cm from the matched diagram."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-v7-h4rIkcig",
   "kind": "short",
   "title": "RAG Explained In A Nutshell",

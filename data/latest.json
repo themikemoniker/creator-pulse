@@ -1,7 +1,69 @@
 {
- "generatedAt": "2026-12-14T15:20:53.528Z",
+ "generatedAt": "2026-12-14T18:22:47.911Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-gAC9Phxuzew",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Late night energy #shorts",
+   "url": "https://www.youtube.com/shorts/gAC9Phxuzew",
+   "published": "2026-12-14T17:34:36.000Z",
+   "summary": "A very short clip of sung music lyrics with no discussion of AI, coding, or building. There is nothing substantive to summarize.",
+   "tags": []
+  },
+  {
+   "id": "yt-NyKygUqnyn8",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "I love peach bellinis #shorts",
+   "url": "https://www.youtube.com/shorts/NyKygUqnyn8",
+   "published": "2026-12-14T17:03:35.000Z",
+   "summary": "A short clip of sung music lyrics with no discussion of AI, coding, or building. There is nothing substantive to summarize.",
+   "tags": []
+  },
+  {
+   "id": "yt-A7vPE_5yWxE",
+   "creator": "Nate Herk",
+   "kind": "video",
+   "title": "The AI Business I'd Start in 2027 With $0",
+   "url": "https://www.youtube.com/watch?v=A7vPE_5yWxE",
+   "published": "2026-12-14T17:02:39.000Z",
+   "summary": "The creator argues that the best bootstrapped AI business for 2027 is an AI services business: selling implementation and automation work to existing businesses, especially small and growing companies, rather than building AI apps. He backs this with Mark Cuban and Kevin O'Leary's comments, Sequoia's software-to-services spending ratio, and the Anthropic and OpenAI services ventures. He says he got started by doing free and cheap projects, then earned referrals and retainers, and that the advice is to start by talking to people you already know.",
+   "tags": []
+  },
+  {
+   "id": "yt-6RyMZ5Zo7DA",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "They would have gotten away with it too if it wasn't for these sneaky files and folders",
+   "url": "https://www.youtube.com/shorts/6RyMZ5Zo7DA",
+   "published": "2026-12-14T16:31:05.000Z",
+   "summary": "The creator argues that sharing a \"second brain\" or context layer through GitHub forces every user to install Claude, Python scripts, and MCP or CLI tools, and makes pushing updates error-prone. He proposes zipping the existing folder structure and uploading it to a hosted service at chat.aduba.io, which deploys it with versioning, access controls, and a choice of model.",
+   "tags": []
+  },
+  {
+   "id": "yt-O1itPiEfauQ",
+   "creator": "Prompt Engineering",
+   "kind": "short",
+   "title": "DeepSeek V4.1 Flash 1214: Faster, and It Uses Your Computer",
+   "url": "https://www.youtube.com/shorts/O1itPiEfauQ",
+   "published": "2026-12-14T16:22:13.000Z",
+   "summary": "DeepSeek released a new version of its Flash model designed for agentic use, and it is the first DeepSeek model trained for computer use, meaning it can see the screen and operate apps. It calls tools in parallel, finishes a coding benchmark task in about half the time, and raises Terminal Bench scores from about 39 to 61. The model works in Codex and Claude Code, was trained on both Nvidia and Ascend chips, and its weights are on Hugging Face under an MIT license.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-pqfEYdY6Ono",
+   "creator": "NeuralNine",
+   "kind": "video",
+   "title": "You Already Have Free GPUs With Your Google AI Subscription",
+   "url": "https://www.youtube.com/watch?v=pqfEYdY6Ono",
+   "published": "2026-12-14T15:40:59.000Z",
+   "summary": "The creator explains that Google AI subscriptions include Colab GPU compute credits, with roughly 200 credits on the $20 Pro plan and about 1,000 to 2,000 on the Ultra plan, which can be spent on T4, G4, A100, or H100 GPUs. He demonstrates running inference, fine-tuning, and image generation in Colab notebooks, then using the Colab CLI to run scripts and SSH into instances, including from VS Code. He also reports that Pro users mostly fall back to T4 GPUs because higher-tier GPUs are prioritized for Ultra users.",
+   "tags": []
+  },
   {
    "id": "yt-QUFN4wcc42Y",
    "creator": "exit node",
@@ -23,6 +85,16 @@
    "tags": []
   },
   {
+   "id": "yt-Fpz59Qibch4",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Not Reading AI Code Doesn't Mean Not Reviewing the Work",
+   "url": "https://www.youtube.com/shorts/Fpz59Qibch4",
+   "published": "2026-12-14T15:00:26.000Z",
+   "summary": "The creator says that not reading AI-written code does not mean skipping review. Instead, he reviews the outputs through GIFs, videos, and screenshots, and includes them in pull requests so others can absorb the key parts of a project more easily.",
+   "tags": []
+  },
+  {
    "id": "yt-WlCz8NFnyM4",
    "creator": "Prompt Engineering",
    "kind": "video",
@@ -30,6 +102,50 @@
    "url": "https://www.youtube.com/watch?v=WlCz8NFnyM4",
    "published": "2026-12-14T14:15:09.000Z",
    "summary": "A practical guide to AI agent evals, using a flight-change support agent as the running example. It covers the difference between model benchmarks and product evals, collecting traces, error analysis, synthetic data, and building trustworthy LLM judges with binary pass/fail scoring and a held-out test set.",
+   "tags": []
+  },
+  {
+   "id": "yt-zwJm8Nu1ecA",
+   "creator": "Dietcode",
+   "kind": "short",
+   "title": "Byte Pair Encoding Explained | How LLM Tokenizers Work #shorts",
+   "url": "https://www.youtube.com/shorts/zwJm8Nu1ecA",
+   "published": "2026-12-14T14:09:23.000Z",
+   "summary": "A short explanation of byte pair encoding using the words Hug, Hugs, Bug, and Bugs. The method counts frequent adjacent character pairs and merges the most common one (UG, which appears four times) into a single token, which reduces the token count for each word.",
+   "tags": []
+  },
+  {
+   "id": "yt-Cnm1S_POLoI",
+   "creator": "Sam Witteveen",
+   "kind": "video",
+   "title": "Nanbeige4.3-3B vs MiniCPM5-15B-A2.5B: Why the Smaller Model Is Slower",
+   "url": "https://www.youtube.com/watch?v=Cnm1S_POLoI",
+   "published": "2026-12-14T14:00:37.000Z",
+   "summary": "The video compares Nanbeige4.3-3B, a small looped transformer, with MiniCPM 5 15B, a mixture-of-experts model with about 2.5B active parameters, both run through llama.cpp on GPU and CPU. The two reach similar accuracy on the author's small tests, but Nanbeige is much slower because it generates more tokens and runs every token through its layers twice. Its memory use also grows faster at long context, so the smaller file does not mean lower cost.",
+   "tags": [
+    "gpu-16gb"
+   ]
+  },
+  {
+   "id": "yt-rOdwPZjrRAQ",
+   "creator": "IndyDevDan",
+   "kind": "video",
+   "title": "Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide",
+   "url": "https://www.youtube.com/watch?v=rOdwPZjrRAQ",
+   "published": "2026-12-14T14:00:19.000Z",
+   "summary": "Indie Dev Dan argues that engineers should migrate now to hybrid post-quantum cryptography, citing harvest-now-decrypt-later attacks and recent frontier-model findings he says were disclosed by AI labs. He demos a post-quantum migrator skill that a coding agent runs as a read-only sweep of a machine, producing a scorecard of classical algorithms to upgrade. He then shows a \"tiny software factory\" that runs the fixes on a schedule with approval gates, and pitches his paid courses.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-nCrv1uqqysY",
+   "creator": "NeuralNine",
+   "kind": "short",
+   "title": "Multimodal RAG Explained",
+   "url": "https://www.youtube.com/shorts/nCrv1uqqysY",
+   "published": "2026-12-14T13:30:57.000Z",
+   "summary": "The video explains multimodal RAG over a folder of images such as a floor plan, robot dimensions, and a revenue chart. Text queries and images are embedded into aligned vector spaces, the closest image is retrieved by dot product, and its bytes are sent as base64 to an Anthropic model, which answered a test question about the Atlas T300's height correctly as 32 cm.",
    "tags": []
   },
   {
@@ -279,58 +395,6 @@
    "published": "2026-12-12T19:32:31.000Z",
    "summary": "A parrot analogy explains how a language model works. A model is trained on a large dataset and predicts the next word, and training on a much larger dataset turns a small language model into a large one.",
    "tags": []
-  },
-  {
-   "id": "yt-1PNnzfwVQKM",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "You can change your life in 12 months #shorts",
-   "url": "https://www.youtube.com/shorts/1PNnzfwVQKM",
-   "published": "2026-12-12T17:39:35.000Z",
-   "summary": "A short promo in which the creator walks through a month-by-month view of their year, from starting an AI agency to committing to their team. The message is that a year can meaningfully change your life.",
-   "tags": []
-  },
-  {
-   "id": "yt-CZhuY1fInqc",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Bigger goals in 2027 #shorts",
-   "url": "https://www.youtube.com/shorts/CZhuY1fInqc",
-   "published": "2026-12-12T17:08:50.000Z",
-   "summary": "A very short clip with a fragment of speech over music that refers to a star. The transcript is too thin to tell what it is about.",
-   "tags": []
-  },
-  {
-   "id": "yt-C0xtVzL2gpw",
-   "creator": "Nick Saraev",
-   "kind": "video",
-   "title": "you need to check this out (3d world building with astra)",
-   "url": "https://www.youtube.com/watch?v=C0xtVzL2gpw",
-   "published": "2026-12-12T16:58:38.000Z",
-   "summary": "A YouTube creator demos a 3D explorable environment, a dilapidated pool or sauna in an old factory, that they say was designed entirely in \"GPT-6.3 Astra\" and runs directly in a Chrome browser with no download. They credit developer Thomas Rickard, whose goal was a clean-room global illumination implementation, and say the model helped with C++ optimizations, GLSL shading, and custom HDR. The creator argues that creatives should embrace AI rather than fear it.",
-   "tags": []
-  },
-  {
-   "id": "yt-sFx6-HDgqmI",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Half the news is AI news now and the kids know it #shorts",
-   "url": "https://www.youtube.com/shorts/sFx6-HDgqmI",
-   "published": "2026-12-12T16:36:20.000Z",
-   "summary": "The creator argues that AI now makes up a large share of general news and that young people are well aware of its impact. They bring up the release of Astra 6.3 and people mocking a figure named Clavicular, and they question whether Sam Altman is closely tuned into these discussions.",
-   "tags": []
-  },
-  {
-   "id": "yt-j14IAAuqPyY",
-   "creator": "Wanderloots",
-   "kind": "short",
-   "title": "The NEW Hermes? 🤯 Hermes Agent 1.0 Release (out of beta) #agenticai #hermesagent #ai",
-   "url": "https://www.youtube.com/shorts/j14IAAuqPyY",
-   "published": "2026-12-12T15:57:55.000Z",
-   "summary": "The video introduces Hermes Agent 1.0, which has left beta and has a redesigned interface. It promises to explain what changed, how older features map to the new design, and how to keep existing workflows while using the new features.",
-   "tags": [
-    "harnesses"
-   ]
   }
  ]
 }

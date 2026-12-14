@@ -1,61 +1,71 @@
 {
- "overview": "Jake Van Clief argues that AI work is mostly about organizing knowledge and judgment rather than building complex systems. He favors simple folder and markdown structures that any model can read, and he sees value in sharing those setups with teams. Most of his recent items also promote his own hosted platform, so his views on it come from a product owner.",
+ "overview": "Jake Van Clief believes the lasting value in AI work is personal judgment about when and how to use tools, not the underlying models, which they see as largely solved. They favor simple, file-based setups (markdown instructions and organized folders) over agents and custom infrastructure. Their recent videos also promote their own hosted platform, chat.aduba.io (called EdubaWare in one video, in alpha), so their recommendations should be weighed with that commercial interest in mind.",
  "opinions": [
   {
-   "text": "Agents are mostly a waste of time for most people. Organizing work into files and folders that a model can navigate is usually the better approach.",
+   "text": "The underlying AI is mostly solved and will absorb any clearly best-known method. What is worth capturing is the judgment about how, when, and why to apply it, since that has no clear reward function and is hard to train or code.",
    "ids": [
-    "yt-KLRIjQHptxo"
+    "yt-kT8DLcu-fs4",
+    "yt-o-OjcmQGcbU",
+    "yt-GmUQQ-BYD1s"
    ]
   },
   {
-   "text": "People should stop building custom deployments for their AI second brains and use a hosted service to share them. He is promoting his own alpha platform for this.",
+   "text": "Well-organized folders of markdown files that any model can read, with a root instructions file mapping them, usually work better than building agents, custom tools, or LMS-style software. They say agents are mostly a waste of time for most people.",
    "ids": [
-    "yt-ezpYhIwBVDU",
-    "yt-CKlWmLQtst0"
+    "yt-KLRIjQHptxo",
+    "yt-6zrkJr0UfD4"
    ]
   },
   {
-   "text": "Teams should be able to share AI folder setups and sell access to them, with per-user permissions and versioned templates.",
-   "ids": [
-    "yt-CKlWmLQtst0",
-    "yt-KLRIjQHptxo"
-   ]
-  },
-  {
-   "text": "Writing prompts and building AI workflows is already programming at a higher level of abstraction. People should learn software fundamentals rather than AI-specific skills.",
+   "text": "Writing prompts and building AI workflows is already programming at a higher level of abstraction, so people should prioritize software fundamentals over AI-specific skills.",
    "ids": [
     "yt-6zrkJr0UfD4"
    ]
   },
   {
-   "text": "The underlying AI is mostly solved. What people pay for is a person's judgment about when and why to apply tools like MCP.",
+   "text": "Personal opinions and tribal knowledge can be packaged as skills or plugins that shape someone else's AI, and these can be sold or given away as a lead magnet.",
    "ids": [
-    "yt-o-OjcmQGcbU"
+    "yt-GmUQQ-BYD1s",
+    "yt-CKlWmLQtst0"
+   ]
+  },
+  {
+   "text": "Zipping a second-brain or AI folder and deploying it to a hosted service is simpler and more reliable for sharing with others than a GitHub-based setup, which requires installs and makes updates error-prone. The hosted service adds versioning, permissions, and access controls.",
+   "ids": [
+    "yt-6RyMZ5Zo7DA",
+    "yt-ezpYhIwBVDU",
+    "yt-CKlWmLQtst0"
+   ]
+  },
+  {
+   "text": "Free teaching on YouTube and Instagram is advertising that reaches large audiences cheaply and converts viewers into customers.",
+   "ids": [
+    "yt-LL_knmVcNTs"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "The hosted service at chat.aduba.io takes a zipped folder (such as a second-brain or LLM wiki), deploys it with user management and access controls, and allows a bring-your-own API key. It is in alpha.",
-   "id": "yt-ezpYhIwBVDU"
+   "text": "Capture your judgment about when and in what context to use an AI approach in markdown instruction files, skills, or prompts, since that is what is hard to train and worth paying for.",
+   "id": "yt-kT8DLcu-fs4"
   },
   {
-   "text": "A root agents.md file that maps a folder and points the model to the right files is presented as a way to replace many agent workflows. The pattern works with any model, including a shared Google Drive folder.",
+   "text": "Use a root agents.md that maps the folder and points the model to the right files, so one folder of documents can replace many agent workflows.",
    "id": "yt-KLRIjQHptxo"
   },
   {
-   "text": "The EdubaWare platform (also spelled several other ways in the transcript) entered open alpha on December 10. It supports chat over shared files, per-user permissions and invites, versioned templates, and connections for models, secrets, and MCP servers.",
-   "id": "yt-CKlWmLQtst0"
-  },
-  {
-   "text": "Writing prompts and markdown instruction files is framed as programming at a higher level of abstraction, so fundamentals matter more than AI-specific skills.",
+   "text": "Treat prompts and AI workflows as programming at a higher abstraction level; software fundamentals will serve you better than AI-specific tricks.",
    "id": "yt-6zrkJr0UfD4"
   },
   {
-   "text": "Differentiation comes from the judgment behind AI use, such as deciding where and why to use MCP, rather than from the model itself.",
-   "id": "yt-o-OjcmQGcbU"
+   "text": "Sharing a second brain through GitHub forces every user to install Claude, Python scripts, and MCP or CLI tools, and makes pushing updates error-prone; zipping the folder for a hosted deploy is presented as the simpler route.",
+   "id": "yt-6RyMZ5Zo7DA"
+  },
+  {
+   "text": "Package your opinions as an AI-readable plugin or skill that shapes how others' AI works, and use it as a sellable product or a free lead magnet.",
+   "id": "yt-GmUQQ-BYD1s"
   }
  ],
- "itemCount": 5,
- "builtAt": "2026-12-11T09:23:29.635Z"
+ "itemCount": 10,
+ "builtAt": "2026-12-14T18:22:47.909Z"
 }

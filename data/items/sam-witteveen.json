@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-Cnm1S_POLoI",
+  "kind": "video",
+  "title": "Nanbeige4.3-3B vs MiniCPM5-15B-A2.5B: Why the Smaller Model Is Slower",
+  "url": "https://www.youtube.com/watch?v=Cnm1S_POLoI",
+  "published": "2026-12-14T14:00:37.000Z",
+  "source": "transcript",
+  "summary": "The video compares Nanbeige4.3-3B, a small looped transformer, with MiniCPM 5 15B, a mixture-of-experts model with about 2.5B active parameters, both run through llama.cpp on GPU and CPU. The two reach similar accuracy on the author's small tests, but Nanbeige is much slower because it generates more tokens and runs every token through its layers twice. Its memory use also grows faster at long context, so the smaller file does not mean lower cost.",
+  "points": [
+   "Accuracy was nearly identical (MiniCPM 15/15, Nanbeige 14/15), but Nanbeige used about twice as many tokens per problem, so its median time to a correct answer was roughly 3.5x longer on GPU.",
+   "On CPU the gap widened, and in one long-document retrieval test Nanbeige hit the 15-minute limit while MiniCPM finished.",
+   "Nanbeige's KV cache is kept separately for each of its two passes, and MiniCPM uses fewer key/value heads, so at 64K context Nanbeige used more memory (about 15.8 GB vs 11.8 GB) despite a much smaller starting footprint.",
+   "Turning thinking off helped Nanbeige's speed but reduced its accuracy, while MiniCPM got slower with thinking off, so each model needs testing on your own tasks."
+  ],
+  "opinion": "The author says neither model is what they would use for main coding-agent work, that both suit sub-agents where speed matters more than peak intelligence, and that people should run their own evals rather than trust leaderboard scores.",
+  "tags": [
+   "gpu-16gb"
+  ]
+ },
+ {
   "id": "yt-63vIoQjWhtM",
   "kind": "video",
   "title": "HARU-122B - Same Voice AI, 30x Bigger Brain",

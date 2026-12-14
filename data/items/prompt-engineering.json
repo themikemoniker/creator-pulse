@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-O1itPiEfauQ",
+  "kind": "short",
+  "title": "DeepSeek V4.1 Flash 1214: Faster, and It Uses Your Computer",
+  "url": "https://www.youtube.com/shorts/O1itPiEfauQ",
+  "published": "2026-12-14T16:22:13.000Z",
+  "source": "transcript",
+  "summary": "DeepSeek released a new version of its Flash model designed for agentic use, and it is the first DeepSeek model trained for computer use, meaning it can see the screen and operate apps. It calls tools in parallel, finishes a coding benchmark task in about half the time, and raises Terminal Bench scores from about 39 to 61. The model works in Codex and Claude Code, was trained on both Nvidia and Ascend chips, and its weights are on Hugging Face under an MIT license.",
+  "points": [
+   "First DeepSeek model trained for computer use, able to see the screen and work apps.",
+   "Parallel tool calling roughly halves time on a DeepSeek coding benchmark task while scoring higher than the previous version.",
+   "Terminal Bench score reportedly rose from about 39 to 61.",
+   "Weights are free on Hugging Face under MIT, Unsloth plans smaller local versions, and it works in Codex and Claude Code."
+  ],
+  "opinion": "The creator calls this release huge, especially for agentic use cases.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-WlCz8NFnyM4",
   "kind": "video",
   "title": "How to Test AI Agents: A Practical Guide to AI Evals",

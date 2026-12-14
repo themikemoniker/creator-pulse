@@ -1,60 +1,70 @@
 {
- "overview": "IndyDevDan is an enthusiast of agentic engineering who expects local AI to become central. He is betting that local models will reach Opus 5.5-level capability by the end of 2027, and he is spending heavily to test that bet on his own hardware. His recent work focuses on how to scale agents safely, with human oversight, observability, and the surrounding system emphasized over the model itself.",
+ "overview": "IndyDevDan is an enthusiast of agentic engineering who argues that the surrounding system matters more than the model itself. He wants engineers to hand recurring work to agents while keeping humans in oversight through approval gates and observability. He also bets on local models and on post-quantum migration, though some of his claims are promotional and weakly supported.",
  "opinions": [
   {
-   "text": "Local AI is the future. He expects local models to reach Opus 5.5-level capability by the end of 2027, and he is testing this with a roughly $26k M5 Ultra Mac Studio, while admitting the purchase is not yet worth it.",
+   "text": "Engineers should move from being in the loop to being near the loop, letting agents handle recurring work while humans keep oversight through approval gates.",
+   "ids": [
+    "yt-rOdwPZjrRAQ",
+    "yt-PuHDu3Kn8sQ",
+    "yt-GRlcm3wmOqs"
+   ]
+  },
+  {
+   "text": "The system built around the model, such as the harness, agent team structure, and orchestration, matters more than the model. Small teams of specialized agents led by an orchestrator are where the advantage comes from.",
+   "ids": [
+    "yt-hYIymEMB9x4",
+    "yt-PuHDu3Kn8sQ"
+   ]
+  },
+  {
+   "text": "Specialization is the main advantage. Giving each agent one kind of work with its own settings and tools beats a single generic agent.",
+   "ids": [
+    "yt-GRlcm3wmOqs",
+    "yt-hYIymEMB9x4"
+   ]
+  },
+  {
+   "text": "Local AI is the future. He expects local models to reach Opus-level capability by the end of 2027, but he does not yet think a roughly $26k local machine is worth buying.",
    "ids": [
     "yt-NiFJ-ooQJIo",
     "yt-qZ2tkItN5Us"
    ]
   },
   {
-   "text": "You cannot scale or control what you do not understand, so observability into what agents are doing is essential.",
+   "text": "Observability is essential for agentic systems, since you cannot scale or control what you do not understand.",
    "ids": [
     "yt-qZ2tkItN5Us"
    ]
   },
   {
-   "text": "The surrounding system matters more than the model or harness. Engineers should move from being in the loop to being near the loop, keeping humans out of routine work but close enough to approve critical changes.",
+   "text": "Engineers should migrate now to hybrid post-quantum cryptography to counter harvest-now-decrypt-later attacks, and agents can run read-only sweeps to find classical algorithms that need upgrading.",
    "ids": [
-    "yt-PuHDu3Kn8sQ"
-   ]
-  },
-  {
-   "text": "2027 is the 'year of scale,' and the main limit on agentic work is how much the human has to oversee, not raw model capability.",
-   "ids": [
-    "yt-qZ2tkItN5Us"
-   ]
-  },
-  {
-   "text": "He predicts that frontier labs will reach recursive self-improvement, that a swarm-led cyberattack will take down a large company, and that video-game-style environments will become the standard agent benchmark.",
-   "ids": [
-    "yt-qZ2tkItN5Us"
+    "yt-rOdwPZjrRAQ"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Benchmarks on local hardware cover prefill and decode speed, parallel agent capacity, and power draw, which are practical metrics for judging whether local compute is viable for agent workloads.",
-   "id": "yt-NiFJ-ooQJIo"
+   "text": "A read-only post-quantum migrator skill has a coding agent sweep a machine and produce a scorecard of classical algorithms to upgrade, which is a low-risk first step for agent-driven security audits.",
+   "id": "yt-rOdwPZjrRAQ"
   },
   {
-   "text": "The 'meta factory' pattern uses a lead agent, a meta-factory agent that maintains empty templates, and a per-factory owner agent, with human approval gates on critical changes.",
+   "text": "The 'meta factory' pattern: a meta-factory agent maintains empty templates and spins up new tiny software factories from them, with human approval gates on critical changes.",
    "id": "yt-PuHDu3Kn8sQ"
   },
   {
-   "text": "Frames 2027 as the 'year of scale,' where the bottleneck is how much human oversight agent systems require, which makes observability a priority.",
+   "text": "Agentic access parity means the agent can change any setting the user can, combined with budgeted subagents, which is a concrete design principle for agent-configurable tools.",
+   "id": "yt-GRlcm3wmOqs"
+  },
+  {
+   "text": "The Mac Studio benchmark measures prefill speed, decode speed, parallel agent capacity, and power draw, giving a practical framework for judging whether local hardware can run agent workloads.",
+   "id": "yt-NiFJ-ooQJIo"
+  },
+  {
+   "text": "Forecasts for 2027 include a swarm-led cyberattack on a large company, an Opus-class model on a single prosumer machine under about $25k, and video-game-style environments becoming the standard agent benchmark. These are predictions, not established facts.",
    "id": "yt-qZ2tkItN5Us"
-  },
-  {
-   "text": "Demonstrates a workflow where a notes feature is added to a template and a new software factory is spun up from it, showing how reusable templates can speed up building agent-managed projects.",
-   "id": "yt-PuHDu3Kn8sQ"
-  },
-  {
-   "text": "Gives a concrete cost reference point: a 512 GB unified-memory Mac Studio at about $26,000 is his current test of whether owning local compute pays off over time.",
-   "id": "yt-NiFJ-ooQJIo"
   }
  ],
- "itemCount": 3,
- "builtAt": "2026-12-11T12:23:40.705Z"
+ "itemCount": 6,
+ "builtAt": "2026-12-14T18:22:36.982Z"
 }

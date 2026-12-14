@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-A7vPE_5yWxE",
+  "kind": "video",
+  "title": "The AI Business I'd Start in 2027 With $0",
+  "url": "https://www.youtube.com/watch?v=A7vPE_5yWxE",
+  "published": "2026-12-14T17:02:39.000Z",
+  "source": "transcript",
+  "summary": "The creator argues that the best bootstrapped AI business for 2027 is an AI services business: selling implementation and automation work to existing businesses, especially small and growing companies, rather than building AI apps. He backs this with Mark Cuban and Kevin O'Leary's comments, Sequoia's software-to-services spending ratio, and the Anthropic and OpenAI services ventures. He says he got started by doing free and cheap projects, then earned referrals and retainers, and that the advice is to start by talking to people you already know.",
+  "points": [
+   "Businesses spend far more on services than on software (Sequoia's cited ratio is six to one), so the people who set up and run AI tools are where the money is.",
+   "Most of the paid work is plain automation, such as moving data between tools, form-to-CRM pipelines, and document processing, not flashy AI agents.",
+   "Start with your warm network and free or cheap pilot projects to build case studies, then move to retainers; sell the business outcome, not the tool.",
+   "Building apps risks copycats and platform takeover, so earn knowledge of recurring business problems through services first, then productize."
+  ],
+  "opinion": "He believes AI implementation services for businesses are the biggest opportunity going into 2027 and can be started with $0, even without coding skills.",
+  "tags": []
+ },
+ {
   "id": "yt-8ccw0DznyRQ",
   "kind": "video",
   "title": "15 Mind Blowing Ways to Use Claude in 2027",

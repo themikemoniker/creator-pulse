@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-6RyMZ5Zo7DA",
+  "kind": "short",
+  "title": "They would have gotten away with it too if it wasn't for these sneaky files and folders",
+  "url": "https://www.youtube.com/shorts/6RyMZ5Zo7DA",
+  "published": "2026-12-14T16:31:05.000Z",
+  "source": "transcript",
+  "summary": "The creator argues that sharing a \"second brain\" or context layer through GitHub forces every user to install Claude, Python scripts, and MCP or CLI tools, and makes pushing updates error-prone. He proposes zipping the existing folder structure and uploading it to a hosted service at chat.aduba.io, which deploys it with versioning, access controls, and a choice of model.",
+  "points": [
+   "Sharing context layers via GitHub requires every user to install tools and push changes correctly, which causes problems.",
+   "Proposed alternative: zip your existing second-brain folder and upload it to a hosted service.",
+   "The service supports multiple versions, templates, and per-user access control, and lets you pick the model, including a local one later.",
+   "It can be connected through an MCP server so Claude or Codex can control it."
+  ],
+  "opinion": "A zipped folder uploaded to a hosted service is a simpler way to share a second brain than a GitHub-based setup.",
+  "tags": []
+ },
+ {
   "id": "yt-kT8DLcu-fs4",
   "kind": "short",
   "title": "If there is one best way, the AI will absorb it",

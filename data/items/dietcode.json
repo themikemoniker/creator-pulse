@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-zwJm8Nu1ecA",
+  "kind": "short",
+  "title": "Byte Pair Encoding Explained | How LLM Tokenizers Work #shorts",
+  "url": "https://www.youtube.com/shorts/zwJm8Nu1ecA",
+  "published": "2026-12-14T14:09:23.000Z",
+  "source": "transcript",
+  "summary": "A short explanation of byte pair encoding using the words Hug, Hugs, Bug, and Bugs. The method counts frequent adjacent character pairs and merges the most common one (UG, which appears four times) into a single token, which reduces the token count for each word.",
+  "points": [
+   "Start with one token per character, then count frequencies of adjacent pairs.",
+   "Merge the most frequent pair, UG, into one token.",
+   "Token counts drop: Hug from 3 to 2, Hugs from 4 to 3, Bug from 3 to 2, Bugs from 4 to 3.",
+   "The goal is fewer keystrokes or tokens while keeping more context in each word."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-pNEE7dxdBm4",
   "kind": "short",
   "title": "The Problem Attention Solves in LLMs #shorts",

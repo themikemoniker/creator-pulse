@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-rOdwPZjrRAQ",
+  "kind": "video",
+  "title": "Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide",
+  "url": "https://www.youtube.com/watch?v=rOdwPZjrRAQ",
+  "published": "2026-12-14T14:00:19.000Z",
+  "source": "transcript",
+  "summary": "Indie Dev Dan argues that engineers should migrate now to hybrid post-quantum cryptography, citing harvest-now-decrypt-later attacks and recent frontier-model findings he says were disclosed by AI labs. He demos a post-quantum migrator skill that a coding agent runs as a read-only sweep of a machine, producing a scorecard of classical algorithms to upgrade. He then shows a \"tiny software factory\" that runs the fixes on a schedule with approval gates, and pitches his paid courses.",
+  "points": [
+   "Harvest-now-decrypt-later means traffic captured today can be decrypted later, so hybrid post-quantum key exchange matters before quantum computers exist.",
+   "The migrator skill runs read-only sweeps with Claude Code and Pi, then outputs markdown and HTML reports with suggested upgrade commands.",
+   "In the demo, an OpenSSH key exchange was changed to hybrid ML-KEM with X25519 and checked with a proof command.",
+   "He advises vetting any agent skill from the internet before running it, since skills can prompt-inject the agent."
+  ],
+  "opinion": "Engineers should move from being in the loop to near or out of the loop, with agentic systems handling recurring security work while humans stay in oversight.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-NiFJ-ooQJIo",
   "kind": "video",
   "title": "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP",

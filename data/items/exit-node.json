@@ -17,6 +17,22 @@
   "tags": []
  },
  {
+  "id": "yt-Fpz59Qibch4",
+  "kind": "short",
+  "title": "Not Reading AI Code Doesn't Mean Not Reviewing the Work",
+  "url": "https://www.youtube.com/shorts/Fpz59Qibch4",
+  "published": "2026-12-14T15:00:26.000Z",
+  "source": "transcript",
+  "summary": "The creator says that not reading AI-written code does not mean skipping review. Instead, he reviews the outputs through GIFs, videos, and screenshots, and includes them in pull requests so others can absorb the key parts of a project more easily.",
+  "points": [
+   "Not reading code can still come with reviewing the outputs.",
+   "Reviewing via GIFs, videos, and screenshots makes results easy to check.",
+   "Including visual artifacts in PRs helps reviewers understand changes quickly."
+  ],
+  "opinion": "Reviewing visual outputs of AI-built work is a valid substitute for reading every line of code.",
+  "tags": []
+ },
+ {
   "id": "yt-99NsqJqZrQU",
   "kind": "short",
   "title": "Stop Using LinkedIn Easy Apply. Build a Better Job Search.",
