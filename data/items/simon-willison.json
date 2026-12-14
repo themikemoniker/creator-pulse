@@ -1,5 +1,24 @@
 [
  {
+  "id": "web-ae819e39d3f5",
+  "kind": "post",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "published": "2026-12-13T22:16:51.000Z",
+  "source": "article",
+  "summary": "The author reports that OpenAI's GPT-6.3 Astra is especially good at 2D and 3D animation and modeling. He walks through a 30-second AI-slop video that Astra built from generated images plus custom C++, Python, and JavaScript code, then covers a Codex-driven upgrade to a game project, a Blender test, and community 3D demos.",
+  "points": [
+   "Astra made the slop video from six generated triptych images, animated them with a custom C++ engine (including fluid simulation for tears), and added Flite narration, FluidSynth music, and scripted captions.",
+   "Asked to make a game more fun and better looking in Codex, it added an arcade mode and graphics upgrades, and it appears to have a consistent preferred aesthetic for game projects.",
+   "In a Blender test to model a kakapo parrot, the first frame looked good, but the face moved out of sync with the body, and the file was 130MB because it only modeled the visible parts.",
+   "ChatGPT's memory feature silently injected unrequested personal notes (such as the pelican-on-a-bicycle benchmark) into the conversation."
+  ],
+  "opinion": "He says he continues to dislike ChatGPT's memory feature because it injects personal context without being asked, while he finds Astra's creative and 3D abilities impressive.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "web-ebe3f0e51b86",
   "kind": "post",
   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",

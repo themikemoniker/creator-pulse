@@ -1,7 +1,19 @@
 {
- "generatedAt": "2026-12-13T21:20:39.690Z",
+ "generatedAt": "2026-12-14T00:20:13.412Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "web-ae819e39d3f5",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published": "2026-12-13T22:16:51.000Z",
+   "summary": "The author reports that OpenAI's GPT-6.3 Astra is especially good at 2D and 3D animation and modeling. He walks through a 30-second AI-slop video that Astra built from generated images plus custom C++, Python, and JavaScript code, then covers a Codex-driven upgrade to a game project, a Blender test, and community 3D demos.",
+   "tags": [
+    "harnesses"
+   ]
+  },
   {
    "id": "yt-X3MH7k3TfmM",
    "creator": "Tim Chao",
@@ -332,70 +344,6 @@
    "url": "https://www.youtube.com/shorts/VxhLW7LaigU",
    "published": "2026-12-12T00:38:16.000Z",
    "summary": "A short clip in which the speaker turns down a club night to play with GPT-6.3 Astra. He says it levels the playing field so people can build things like an MCP without developers, and he canceled a vacation to keep experimenting.",
-   "tags": []
-  },
-  {
-   "id": "web-237b8443c9bc",
-   "creator": "Armin Ronacher",
-   "kind": "post",
-   "title": "Debugging Routers",
-   "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
-   "published": "2026-12-12T00:00:00.000Z",
-   "summary": "The author uses Pi, a terminal coding agent, for troubleshooting beyond coding, including finding ISP credentials on a rental modem and fixing a Netgear Orbi UI error caused by hidden inputs. Changing the router can cut off the agent's internet access, so they route internet through iPhone USB tethering with that service ranked above Wi-Fi, while the Mac still reaches the router over Wi-Fi. They also had the agent review network settings, which fixed a problematic IPv6 setup.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-bOHh6oA6YwA",
-   "creator": "Momus Digital",
-   "kind": "short",
-   "title": "How banned Nvidia chips get into China #nvidia #jensenhuang #deepseek #ai #tech",
-   "url": "https://www.youtube.com/shorts/bOHh6oA6YwA",
-   "published": "2026-12-11T23:54:09.000Z",
-   "summary": "The creator lays out a timeline of Jensen Huang's public statements on Nvidia chips diverted to China, set against what Nvidia allegedly knew at the time, including its handling of the Singapore company Mega Speed. He also describes a method for checking a DeepSeek model's origin, based on the random-number batch sizes a GPU produces when it starts training, which he says points to Nvidia B200 or B300 hardware.",
-   "tags": []
-  },
-  {
-   "id": "web-9d66665f419c",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "published": "2026-12-11T23:52:35.000Z",
-   "summary": "A video shows the datasette-graphql plugin, which adds a GraphQL endpoint for querying SQLite data in Datasette. The latest release adds Datasette Agent support so AI can help construct those queries. The demo includes GPT-6.3 Astra finding a workaround for a denormalized pelican dataset.",
-   "tags": []
-  },
-  {
-   "id": "yt-XubpWLQbqZg",
-   "creator": "Nate Herk",
-   "kind": "short",
-   "title": "GPT-6.3 Astra is the 3d KING",
-   "url": "https://www.youtube.com/shorts/XubpWLQbqZg",
-   "published": "2026-12-11T23:29:37.000Z",
-   "summary": "The creator demonstrates GPT-6.3 Astra connected to Higgsfield and Blender, using it to animate thousands of pins to match a video clip, build a 3D scene, and create a small driving game. He also says Astra edited the whole video.",
-   "tags": []
-  },
-  {
-   "id": "yt-c8Y0PckYY-s",
-   "creator": "Nate Herk",
-   "kind": "video",
-   "title": "I Tested GPT-6.3 Astra. What You Need to Know.",
-   "url": "https://www.youtube.com/watch?v=c8Y0PckYY-s",
-   "published": "2026-12-11T22:46:48.000Z",
-   "summary": "The creator tests a newly released OpenAI model, called \"GPT-6.3 Astra\" in the transcript, across knowledge work, creative 3D and video generation with Higgsfield and Blender, web design, and video editing. He reports the time and API cost of each task and calls the model a big step up from its predecessor, well-rounded, and efficient. He still rates Claude Opus 5.5 higher for design.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "web-cdb713280ca9",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "GPT-6.3 Astra",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "published": "2026-12-11T22:30:41.000Z",
-   "summary": "The post covers OpenAI's GPT-6.3 Astra, citing self-reported benchmarks that put it ahead of Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about a tenth of the cost per task. It also notes a 3x usage increase for ChatGPT Plus, Pro, and Business users, a 25% API speed increase, and new audio, video, and long-running reasoning features.",
    "tags": []
   }
  ]
