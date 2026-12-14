@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-nqxZ_QeqRK4",
+  "kind": "short",
+  "title": "Astra 6.3 launched: models are splitting",
+  "url": "https://www.youtube.com/shorts/nqxZ_QeqRK4",
+  "published": "2026-12-14T03:31:35.000Z",
+  "source": "transcript",
+  "summary": "The speaker says the Astra 6.3 launch video was made entirely with Astra 6.3, and that the model is noted for much better multimedia work, such as 3D rendering in Blender. He argues AI labs are starting to split models by strength, with industries like airlines, healthcare, and banks needing multimedia tools such as presentation builders.",
+  "points": [
+   "Labs spent the last 10 to 12 months focused on coding models for enterprise customers.",
+   "Labs are now targeting industries that need multimedia output, like presentations.",
+   "Gamma's success is cited as an example of focusing on a single output type.",
+   "A model strong at video editing could capture a large share of marketing budgets."
+  ],
+  "opinion": "He thinks multimedia may be the next lucrative focus for AI models, and he is building his own video agent for social media creators.",
+  "tags": []
+ },
+ {
   "id": "yt-Ldsj4q6udBk",
   "kind": "short",
   "title": "I got paged at my first Kraken game",

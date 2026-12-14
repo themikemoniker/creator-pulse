@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-99NsqJqZrQU",
+  "kind": "short",
+  "title": "Stop Using LinkedIn Easy Apply. Build a Better Job Search.",
+  "url": "https://www.youtube.com/shorts/99NsqJqZrQU",
+  "published": "2026-12-14T09:00:36.000Z",
+  "source": "transcript",
+  "summary": "The speaker says LinkedIn's Easy Apply button rarely leads to serious interviews and mainly collects user data. He recommends building an AI tool that scrapes job boards at relevant companies and rewrites your resume to match each posting, so it gets past applicant tracking systems (ATS) and automated screening.",
+  "points": [
+   "Easy Apply is widely used, so it rarely produces serious interviews.",
+   "Scrape company career pages and job boards for roles that fit your field.",
+   "Tailor the resume to each posting so it clears ATS filters.",
+   "Recruiters often scan resumes quickly, so the match matters most early on."
+  ],
+  "opinion": "Building an AI tool to scrape postings and tailor resumes is \"absolutely the way to do it\" for job searching.",
+  "tags": []
+ },
+ {
   "id": "yt-C5mQp4JEe2U",
   "kind": "short",
   "title": "Your Resume Skills Section Is for Machines, Not Humans",

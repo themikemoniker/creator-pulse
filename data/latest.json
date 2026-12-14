@@ -1,7 +1,27 @@
 {
- "generatedAt": "2026-12-14T03:20:23.253Z",
+ "generatedAt": "2026-12-14T09:20:42.343Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-99NsqJqZrQU",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Stop Using LinkedIn Easy Apply. Build a Better Job Search.",
+   "url": "https://www.youtube.com/shorts/99NsqJqZrQU",
+   "published": "2026-12-14T09:00:36.000Z",
+   "summary": "The speaker says LinkedIn's Easy Apply button rarely leads to serious interviews and mainly collects user data. He recommends building an AI tool that scrapes job boards at relevant companies and rewrites your resume to match each posting, so it gets past applicant tracking systems (ATS) and automated screening.",
+   "tags": []
+  },
+  {
+   "id": "yt-nqxZ_QeqRK4",
+   "creator": "George Wang (snackoverflowgeorge)",
+   "kind": "short",
+   "title": "Astra 6.3 launched: models are splitting",
+   "url": "https://www.youtube.com/shorts/nqxZ_QeqRK4",
+   "published": "2026-12-14T03:31:35.000Z",
+   "summary": "The speaker says the Astra 6.3 launch video was made entirely with Astra 6.3, and that the model is noted for much better multimedia work, such as 3D rendering in Blender. He argues AI labs are starting to split models by strength, with industries like airlines, healthcare, and banks needing multimedia tools such as presentation builders.",
+   "tags": []
+  },
   {
    "id": "yt-zfaqJj1TfIg",
    "creator": "Tim Chao",
@@ -302,28 +322,6 @@
    "url": "https://www.youtube.com/shorts/8yxuLdKOE-8",
    "published": "2026-12-12T13:46:50.000Z",
    "summary": "The video explains the softmax function as exponentiating each score and dividing by the sum, so outputs fall between 0 and 1 and add up to 1. It says softmax is used for attention scores and argues that the exponential amplifies small differences between values.",
-   "tags": []
-  },
-  {
-   "id": "yt-9Y47m4aZknY",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "50,000 People Saw My Bad Take on Pi. I Changed My Mind.",
-   "url": "https://www.youtube.com/shorts/9Y47m4aZknY",
-   "published": "2026-12-12T09:00:37.000Z",
-   "summary": "The creator says a previous video, watched by about 50,000 people, called Pi a horrible harness. He has since reversed that view after being educated about it. He frames being publicly humbled as a normal way to learn.",
-   "tags": [
-    "harnesses"
-   ]
-  },
-  {
-   "id": "yt-Ldsj4q6udBk",
-   "creator": "George Wang (snackoverflowgeorge)",
-   "kind": "short",
-   "title": "I got paged at my first Kraken game",
-   "url": "https://www.youtube.com/shorts/Ldsj4q6udBk",
-   "published": "2026-12-12T08:12:15.000Z",
-   "summary": "The creator, at his first Seattle Kraken hockey game, uses Resolve AI, an AI SRE agent meant to work autonomously, to handle a deployment and paging while he watches. He reports it handled the deployments while he checked on it, and says it was helpful. The Kraken lost 4-3.",
    "tags": []
   }
  ]
