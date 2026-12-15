@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-15T06:20:18.102Z",
+ "generatedAt": "2026-12-15T09:20:40.985Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-7030LRh3thU",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "Bad AI Architecture Makes Every Optimization Break Something Else",
+   "url": "https://www.youtube.com/shorts/7030LRh3thU",
+   "published": "2026-12-15T09:00:07.000Z",
+   "summary": "The speaker says that skipping or rushing the planning phase when building with an LLM leads to tangled code, where modules depend on each other's internals and optimizing one breaks the others. They propose a \"node approach\": ask for an initial plan that keeps each component tightly separated with its own dependencies, and move shared functions into a common folder.",
+   "tags": []
+  },
   {
    "id": "yt-JUIIuGw3VTs",
    "creator": "George Wang (snackoverflowgeorge)",
@@ -10,6 +20,16 @@
    "url": "https://www.youtube.com/shorts/JUIIuGw3VTs",
    "published": "2026-12-15T06:12:44.000Z",
    "summary": "The speaker, a senior FANG software engineer, argues that everyone should understand how AI works because it will affect taxes, government regulation, and careers. He expects companies to start measuring individual AI usage, pointing to Shopify's AI baseline memo, Duolingo's AI push, Meta's token-based measurement, and manager dashboards in tools like Cursor and Claude Code. He also flags AI routing gateways and usage data collection as important, and offers to share his predictions about future AI roles in the comments.",
+   "tags": []
+  },
+  {
+   "id": "yt-U8knr3QNY94",
+   "creator": "Prompt Engineering",
+   "kind": "short",
+   "title": "New Gemini Proactive Agent in the Gemini App",
+   "url": "https://www.youtube.com/shorts/U8knr3QNY94",
+   "published": "2026-12-15T05:15:42.000Z",
+   "summary": "Google has launched a proactive agent in the Gemini app, free to use, that works in one continuous conversation in a new agent tab. It sends a morning rundown from the user's inbox and calendar, handles errands across Gmail, Calendar, and the web, and can call local businesses. It asks for approval before sending messages or making purchases, and is rolling out first in the US, Canada, Australia, and South Korea.",
    "tags": []
   },
   {
@@ -448,16 +468,6 @@
    "url": "https://www.youtube.com/shorts/pNEE7dxdBm4",
    "published": "2026-12-13T10:32:02.000Z",
    "summary": "A short video uses the sentence \"Aryan gave Irshad his laptop because his laptop was broken\" to show why ambiguous pronouns are hard for language models. It argues that older RNN-style models struggled with this, and that attention scores solve it by giving each word a weighted list of the other words it depends on.",
-   "tags": []
-  },
-  {
-   "id": "yt-IUXILzKClno",
-   "creator": "exit node",
-   "kind": "short",
-   "title": "A Home Lab Gets My Attention More Than Most Engineering Candidates",
-   "url": "https://www.youtube.com/shorts/IUXILzKClno",
-   "published": "2026-12-13T09:00:32.000Z",
-   "summary": "The speaker says he hires almost every engineer he meets who has a home lab, because that is rare among candidates. He recommends cheap Lenovo compact desktops, which offer strong compute (over 10 cores on some models) and are often sold secondhand on eBay. He notes prices have risen from under $100 to roughly $100–200 as bulk resellers sell them off.",
    "tags": []
   }
  ]

@@ -1,68 +1,70 @@
 {
- "overview": "The creator \"exit node\" makes short videos about AI-assisted software development, junior engineer careers, and the job market. Their views are mixed and sometimes self-correcting: they have reversed earlier takes on Pi and on not reading AI-generated code, and they argue that developers should understand their code and form their own AI opinions. They also express skepticism about measuring success by output volume and about the claim that writing code is obsolete.",
+ "overview": "exit node is a principal software engineer who builds heavily with AI and talks about it openly, including reversing earlier positions. Their recent items cover architecture and planning for AI-built code, how to review AI output, bespoke software, and job hunting with automation. Views on hiring, careers, and the future of the software role appear too, though less often.",
  "opinions": [
   {
-   "text": "Developers should read and understand AI-generated code, though not necessarily every line. The creator reversed an earlier stance that people shouldn't read it.",
+   "text": "Careful planning and tightly separated, independent modules matter when building with AI. Skipping the planning phase leads to tangled code where optimizing one part breaks another.",
+   "ids": [
+    "yt-7030LRh3thU"
+   ]
+  },
+  {
+   "text": "Developers should understand AI-generated code, though not necessarily read every line. Reviewing visual outputs such as GIFs, videos, and screenshots is a valid way to check AI-built work.",
    "ids": [
     "yt-kG1zF420TvE",
-    "yt-9Y47m4aZknY"
+    "yt-Fpz59Qibch4"
    ]
   },
   {
-   "text": "Publicly admitting and correcting past opinions is a normal and healthy way to learn, as shown by reversing a prior harsh take on Pi.",
+   "text": "AI makes bespoke, customer-specific software cheap enough to build instead of selling mass-made products. Human UX input is what separates good results from slop.",
    "ids": [
-    "yt-9Y47m4aZknY",
-    "yt-kG1zF420TvE"
+    "yt-QUFN4wcc42Y"
    ]
   },
   {
-   "text": "Output volume is a poor measure of success when LLMs can generate large code changes; quality, careful investigation, and process improvement matter more.",
+   "text": "Process should shift toward AI: robots should do the first pass of PR review before humans, and large chunks of work could go to an LLM for a first version, with humans finishing the last part. Sprints and ticket-splitting may be dropped as a result.",
+   "ids": [
+    "yt-IwQyHsjSdMc",
+    "yt-KYt_H1ywVG8"
+   ]
+  },
+  {
+   "text": "Job searching should be automated with AI. Tools that scrape postings and tailor resumes beat LinkedIn Easy Apply, and AI can automate most of the process.",
+   "ids": [
+    "yt-99NsqJqZrQU",
+    "yt-5NzlUUIM_ZI"
+   ]
+  },
+  {
+   "text": "Output volume is a poor measure of AI success; quality, deliberate process, and forming your own opinions from your own workflow matter more. The creator also openly changes their mind when shown they were wrong.",
    "ids": [
     "yt-tz--1ujOhGI",
-    "yt-8iSxloz08gQ"
-   ]
-  },
-  {
-   "text": "The AI-driven job market problems for juniors are not caused by AI itself. Companies should keep hiring and mentoring junior engineers, since seniors need them for knowledge transfer.",
-   "ids": [
-    "yt-wa6q5Me_M5k"
-   ]
-  },
-  {
-   "text": "People should form their own AI opinions based on their own workflow rather than borrowing them from YouTubers.",
-   "ids": [
-    "yt-YVRjd5bpNHU"
-   ]
-  },
-  {
-   "text": "AI can automate most of the job-hunting process, and the creator has built tools to do so.",
-   "ids": [
-    "yt-5NzlUUIM_ZI"
+    "yt-YVRjd5bpNHU",
+    "yt-9Y47m4aZknY"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "The creator now advises developers to read and understand AI-generated code, admitting viewers were right, with a goal of understanding their codebases better.",
-   "id": "yt-kG1zF420TvE"
+   "text": "A layered architecture for bespoke software: a stable core underneath, UI/UX rebuilt per customer on top, and a spec derived from the customer contract, verified with automated and computer-use tests.",
+   "id": "yt-QUFN4wcc42Y"
   },
   {
-   "text": "Beginners are advised to repeatedly tear down and restart projects, since making mistakes quickly is how they learn what a good final product looks like.",
-   "id": "yt-QYdUhuvvImk"
+   "text": "Reviewing AI work through GIFs, videos, and screenshots included in pull requests helps others grasp a project's key parts without reading all the code.",
+   "id": "yt-Fpz59Qibch4"
   },
   {
-   "text": "A principal engineer argues cutting junior hiring is shortsighted because seniors need juniors for knowledge transfer, and predicts a hiring rebound around 2026 to 2027.",
+   "text": "A starting prompt can balloon to about 39,000 tokens from system prompt, skills, and tools; deliberately organizing AI configuration prevents convenience-driven clutter.",
+   "id": "yt-U7WKccxFb2I"
+  },
+  {
+   "text": "Cutting junior hiring is shortsighted, since seniors need juniors to pass on knowledge and bring fresh perspective, and a hiring rebound is expected around 2026 to 2027.",
    "id": "yt-wa6q5Me_M5k"
   },
   {
-   "text": "A personal project is one you keep returning to and refining, unlike an assignment forced by a teacher; the creator's video editor, iterated on for about two and a half months, is an example.",
-   "id": "yt--I9jR9fKPwc"
-  },
-  {
-   "text": "A tool built for a spouse scrapes job boards by location and role, ranks postings, and tailors resume keywords to each listing.",
-   "id": "yt-5NzlUUIM_ZI"
+   "text": "Home labs are a rare signal of engineering candidates, and cheap secondhand Lenovo compact desktops offer strong compute for building one.",
+   "id": "yt-IUXILzKClno"
   }
  ],
- "itemCount": 10,
- "builtAt": "2026-12-12T09:20:34.037Z"
+ "itemCount": 20,
+ "builtAt": "2026-12-15T09:20:40.982Z"
 }

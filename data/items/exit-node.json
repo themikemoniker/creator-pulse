@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-7030LRh3thU",
+  "kind": "short",
+  "title": "Bad AI Architecture Makes Every Optimization Break Something Else",
+  "url": "https://www.youtube.com/shorts/7030LRh3thU",
+  "published": "2026-12-15T09:00:07.000Z",
+  "source": "transcript",
+  "summary": "The speaker says that skipping or rushing the planning phase when building with an LLM leads to tangled code, where modules depend on each other's internals and optimizing one breaks the others. They propose a \"node approach\": ask for an initial plan that keeps each component tightly separated with its own dependencies, and move shared functions into a common folder.",
+  "points": [
+   "Weak planning makes LLM-built code hard to fix, because modules depend on each other's internal functions.",
+   "The LLM may copy shared code into several modules instead of reusing it, which creates a mess.",
+   "Ask for an initial plan with independent packages, each holding the code it needs.",
+   "Put shared functions in a common folder, then optimize each independent module on its own."
+  ],
+  "opinion": "Spending time on planning and keeping modules independent works incredibly well for building with AI.",
+  "tags": []
+ },
+ {
   "id": "yt-H2-qWMaNCCI",
   "kind": "short",
   "title": "Ask AI to Build a House. Which House Will You Get?",

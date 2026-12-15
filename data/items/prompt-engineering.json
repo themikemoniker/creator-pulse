@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-U8knr3QNY94",
+  "kind": "short",
+  "title": "New Gemini Proactive Agent in the Gemini App",
+  "url": "https://www.youtube.com/shorts/U8knr3QNY94",
+  "published": "2026-12-15T05:15:42.000Z",
+  "source": "transcript",
+  "summary": "Google has launched a proactive agent in the Gemini app, free to use, that works in one continuous conversation in a new agent tab. It sends a morning rundown from the user's inbox and calendar, handles errands across Gmail, Calendar, and the web, and can call local businesses. It asks for approval before sending messages or making purchases, and is rolling out first in the US, Canada, Australia, and South Korea.",
+  "points": [
+   "One long conversation replaces separate chats, in a new agent tab.",
+   "A daily morning summary comes from Gmail and Calendar, and the agent stays quiet otherwise unless needed.",
+   "It asks for approval before sending messages or buying anything.",
+   "Initial rollout is limited to four countries, with more promised early next year."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-O1itPiEfauQ",
   "kind": "short",
   "title": "DeepSeek V4.1 Flash 1214: Faster, and It Uses Your Computer",
