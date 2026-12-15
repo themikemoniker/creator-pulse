@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-WdXYtU0VXVU",
+  "kind": "short",
+  "title": "4 RAG Chunking Strategies Every AI Engineer Must Know #shorts",
+  "url": "https://www.youtube.com/shorts/WdXYtU0VXVU",
+  "published": "2026-12-15T15:10:44.000Z",
+  "source": "transcript",
+  "summary": "This short explains four RAG chunking strategies: fixed-size with overlap, recursive splitting by newline then full stop, document structure such as HTML divs or markdown headings, and semantic chunking based on cosine similarity between consecutive lines.",
+  "points": [
+   "Fixed-size chunking can split words or context mid-sentence, so overlap helps.",
+   "Recursive chunking splits by paragraph first, then by sentence when chunks get too large.",
+   "Document-structure chunking uses natural boundaries like HTML divs or markdown headings.",
+   "Semantic chunking breaks where embedding similarity between consecutive lines drops sharply."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-zwJm8Nu1ecA",
   "kind": "short",
   "title": "Byte Pair Encoding Explained | How LLM Tokenizers Work #shorts",

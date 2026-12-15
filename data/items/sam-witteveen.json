@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-wowLtZcHH3Y",
+  "kind": "short",
+  "title": "MiniCPM5-15B-A2.5B",
+  "url": "https://www.youtube.com/shorts/wowLtZcHH3Y",
+  "published": "2026-12-15T14:15:29.000Z",
+  "source": "transcript",
+  "summary": "The speaker tests MiniCPM5-15B-A2.5B, a mixture-of-experts model with 15B total parameters and about 2.5B active per token. It runs over 300 tokens per second on one stream and scored 15/15 on his test, matching Nanbeige's accuracy while answering faster.",
+  "points": [
+   "The model has 15B total parameters, about 2.5B active per token, across 160 small experts.",
+   "Accuracy was similar: MiniCPM scored 15/15 and Nanbeige 14/15.",
+   "Median time to a correct answer was 1.6s for MiniCPM versus 5.8s for Nanbeige.",
+   "Turning off thinking does not automatically make it faster, so test on your own tasks."
+  ],
+  "opinion": "Users should test models like this on their own specific tasks rather than trust general claims.",
+  "tags": [
+   "m1-max"
+  ]
+ },
+ {
   "id": "yt-Cnm1S_POLoI",
   "kind": "video",
   "title": "Nanbeige4.3-3B vs MiniCPM5-15B-A2.5B: Why the Smaller Model Is Slower",

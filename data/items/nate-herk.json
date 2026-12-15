@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-eDxivJuAP6k",
+  "kind": "video",
+  "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
+  "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
+  "published": "2026-12-15T15:57:46.000Z",
+  "source": "transcript",
+  "summary": "The creator tests ChatGPT's Skydive, a Mac-only voice-and-screen agent that works inside or alongside the Codex app. He has it run computer-use tasks such as a calendar invite, a YouTube packaging analysis in Google Sheets, a Canva painting, a tiny city game built in Codex, and a 7-day challenge review. He concludes it is fun and fast for real-time, multi-app tasks but costly, degrades in long sessions, and is a poor fit for work that an API or CLI can do.",
+  "points": [
+   "Skydive listens and watches the screen in real time, so it can act on voice commands and multitask across apps and Codex threads.",
+   "Usage is expensive: the creator estimates a $100 plan would cover only about 5 hours a week of Skydive use.",
+   "In his tests, performance slowed in long sessions and recovered after a fresh restart, which he suspects is context filling up.",
+   "Use it only when no API or CLI exists, such as bulk changes in a UI or downloading reports; use a CLI or connector for spreadsheets and docs."
+  ],
+  "opinion": "Skydive is the most fun he has had with a new AI tool, but he thinks people should reach for it only when there is no API or CLI option.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-jkyNtE7BXlc",
   "kind": "short",
   "title": "Instant Outbound Campaigns That Actually Work (Here's Why...)",

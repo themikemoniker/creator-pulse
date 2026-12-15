@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-4t-PvsRNnhs",
+  "kind": "video",
+  "title": "Software is Dead. Here's what I'm doing to survive.",
+  "url": "https://www.youtube.com/watch?v=4t-PvsRNnhs",
+  "published": "2026-12-15T17:06:21.000Z",
+  "source": "transcript",
+  "summary": "A solo software builder with 15+ apps describes how he is adapting to AI making software cheaper to build. His strategies are strong branding, agent-first design with MCP and API access, making his product open source and self-hostable, and building broad feature sets that are costly to rebuild. The video also promotes a sponsored Logitech MX Keypad he uses to monitor and control multiple AI coding agents.",
+  "points": [
+   "Building is getting cheap, so software may follow e-commerce, where brand is what wins.",
+   "Launch with MCP and API access so external agents can use the product, citing Postwise and Buffer as examples of agent-first growth.",
+   "Make the product open source and easy to self-host, accepting lower margins and aiming for many small tools that earn a few thousand dollars a month.",
+   "Target non-technical creators rather than developers, since B2B software built in-house with AI is increasingly at risk."
+  ],
+  "opinion": "Software is in a scary place and may be dying, so he is betting on small, diversified, open source tools with strong brands and agent-friendly design rather than one large software business.",
+  "tags": []
+ },
+ {
   "id": "yt-2wq4faMntiY",
   "kind": "short",
   "title": "4 ways I use AI agents but each one gets more diabolical #ai",

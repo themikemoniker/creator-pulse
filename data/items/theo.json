@@ -1,5 +1,37 @@
 [
  {
+  "id": "yt-F-gYdGez1_M",
+  "kind": "short",
+  "title": "Model \"Coherency\" Is Super Important",
+  "url": "https://www.youtube.com/shorts/F-gYdGez1_M",
+  "published": "2026-12-15T13:00:38.000Z",
+  "source": "transcript",
+  "summary": "The speaker says a model feels more coherent: easier to read, better at staying on task, understanding the user, completing work, and keeping track during long-running tasks. He presents this as more than just pleasant conversation.",
+  "points": [],
+  "opinion": "Model coherence matters for real work, especially on long tasks, not just for pleasant conversation.",
+  "tags": []
+ },
+ {
+  "id": "yt-UJMrCTgJi0I",
+  "kind": "video",
+  "title": "This Might Change Computers Forever",
+  "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I",
+  "published": "2026-12-15T13:00:20.000Z",
+  "source": "transcript",
+  "summary": "The creator demos OpenAI's Skydive, a voice- and text-controlled computer-use feature in the ChatGPT Mac desktop app that performs actions on the screen in real time. Across live tasks like browsing, drawing in Excalidraw, playing a racing game, and organizing projects, it was fast and useful but made mistakes, and the creator says it may change how people use computers.",
+  "points": [
+   "Mac-only, and only inside the ChatGPT desktop app; the Codex app with these computer-use features is not open source, even though the Codex CLI is.",
+   "Usage counts against the regular weekly limit rather than a separate quota; the creator estimated the whole demo used about 3% of a week.",
+   "Speed is impressive, but it is error-prone: it failed a racing game at 90% and played tic-tac-toe poorly.",
+   "Voice control could help people with limited hand dexterity, and the creator also suggests dedicated push-to-talk hotkeys like dictation tools have."
+  ],
+  "opinion": "He believes Skydive is a taste of the future that could change how people use computers, and he is excited about where it leads.",
+  "tags": [
+   "harnesses",
+   "speech"
+  ]
+ },
+ {
   "id": "yt-DvNdeyHjQAs",
   "kind": "video",
   "title": "Codex is so back (and I am too)",

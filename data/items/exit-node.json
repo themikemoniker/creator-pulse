@@ -1,5 +1,40 @@
 [
  {
+  "id": "yt--U9JJHgKG-I",
+  "kind": "video",
+  "title": "Stop Letting Claude Tell You Your Code Works",
+  "url": "https://www.youtube.com/watch?v=-U9JJHgKG-I",
+  "published": "2026-12-15T15:33:38.000Z",
+  "source": "transcript",
+  "summary": "A principal software engineer argues that people either trust LLM output too much or too little, and that the goal is a middle ground built on automated guardrails. He describes his setup: a concise system prompt, repository-level skills and guidance files, command-blocking rules in the harness config, and linter or compiler static checks. He suggests splitting projects into automatically reviewed parts and human-verified parts, with a human signing off on the final delivery.",
+  "points": [
+   "Keep system prompts and repo guidance short and non-contradictory, since long or conflicting instructions lead to guessing; he also caps auto-compaction around 400,000 tokens.",
+   "Use harness config rules to block risky commands before they run, and use hooks or linters for hard checks, so the model gets course-corrected just in time.",
+   "Match verification to failure tolerance: near-zero-tolerance areas need a human in the loop, while low-tolerance areas can rely on automated checks.",
+   "Review PRs often to build pattern recognition, then encode those patterns as rules the LLM must follow."
+  ],
+  "opinion": "Confidence in LLM output should come from automated checks and an enforced pipeline rather than the model's word, and a human should still verify the final delivery.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
+  "id": "yt-tv1I1XIlSjU",
+  "kind": "short",
+  "title": "AI Experts? We're All Figuring This Out.",
+  "url": "https://www.youtube.com/shorts/tv1I1XIlSjU",
+  "published": "2026-12-15T15:00:24.000Z",
+  "source": "transcript",
+  "summary": "The speaker says nobody fully understands AI yet and that everyone is figuring it out by guessing, getting corrected, and improving. He claims his advantage is experience and recording himself, and encourages viewers to start practicing now.",
+  "points": [
+   "Much of AI practice involves guessing, being wrong, and iterating.",
+   "Experience since ChatGPT's release is his main edge.",
+   "Anyone can improve by starting and practicing consistently."
+  ],
+  "opinion": "Nobody fully understands AI yet, and anyone who starts practicing today can get better at it.",
+  "tags": []
+ },
+ {
   "id": "yt-7030LRh3thU",
   "kind": "short",
   "title": "Bad AI Architecture Makes Every Optimization Break Something Else",

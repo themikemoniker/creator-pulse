@@ -1,5 +1,39 @@
 [
  {
+  "id": "yt-Qx7F-rJjvUc",
+  "kind": "short",
+  "title": "Most AI Agent Problems Were Already Solved in the 1970s",
+  "url": "https://www.youtube.com/shorts/Qx7F-rJjvUc",
+  "published": "2026-12-15T17:04:26.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that problems like user management, write timing, access controls, and when a system should read data were already solved in the 1970s by Unix. He prefers building on that existing layer of files and folders rather than inventing a new system, since people already understand them.",
+  "points": [
+   "Unix already solved many agent-related problems such as permissions and access control.",
+   "Reusing an existing abstraction beats rebuilding ontologies from scratch.",
+   "Files and folders are a widely understood model that people can build on."
+  ],
+  "opinion": "Building on proven, widely understood systems like files and folders is better than creating new ones.",
+  "tags": []
+ },
+ {
+  "id": "yt-0t00plYFMdg",
+  "kind": "short",
+  "title": "Every skill you write is a small programming language",
+  "url": "https://www.youtube.com/shorts/0t00plYFMdg",
+  "published": "2026-12-15T15:06:27.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that every skill or ICM an author writes is a small domain-specific programming language, with the AI acting as the operating system or compiler. Because such a language is portable, any AI pointed at the right folder can run it, much as Python runs on any computer.",
+  "points": [
+   "Writing a skill is like defining a miniature domain-specific language.",
+   "The AI plays the role of the operating system or compiler that executes it.",
+   "Portable skill folders let any compatible AI run the same process."
+  ],
+  "opinion": "Skills and ICMs should be treated as small programming languages, an opinionated view the speaker admits is debatable.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-WvBtBy011Ww",
   "kind": "video",
   "title": "Your AI Doesn't Need More Agents. It Needs 1970s Unix",

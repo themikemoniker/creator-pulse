@@ -1,5 +1,21 @@
 [
  {
+  "id": "yt-HkMpyMJgKM4",
+  "kind": "short",
+  "title": "Query Transformation Can Massively Improve RAG",
+  "url": "https://www.youtube.com/shorts/HkMpyMJgKM4",
+  "published": "2026-12-15T13:30:25.000Z",
+  "source": "transcript",
+  "summary": "The video shows query transformation for RAG: an LLM rewrites a conversational follow-up, using chat history, into a standalone question before embedding. In the example, the rewritten query retrieves the correct answer about laptop replacement cycles where the raw follow-up did not.",
+  "points": [
+   "Raw follow-up questions like 'how often is it replaced' embed poorly without context.",
+   "An LLM call can rewrite the last user message as a standalone question using history.",
+   "The rewritten query retrieved the correct policy: laptops are replaced every three years."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-pqfEYdY6Ono",
   "kind": "video",
   "title": "You Already Have Free GPUs With Your Google AI Subscription",

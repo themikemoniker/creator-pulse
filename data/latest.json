@@ -1,7 +1,138 @@
 {
- "generatedAt": "2026-12-15T15:20:14.299Z",
+ "generatedAt": "2026-12-15T18:22:26.433Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-4t-PvsRNnhs",
+   "creator": "Your Average Tech Bro",
+   "kind": "video",
+   "title": "Software is Dead. Here's what I'm doing to survive.",
+   "url": "https://www.youtube.com/watch?v=4t-PvsRNnhs",
+   "published": "2026-12-15T17:06:21.000Z",
+   "summary": "A solo software builder with 15+ apps describes how he is adapting to AI making software cheaper to build. His strategies are strong branding, agent-first design with MCP and API access, making his product open source and self-hostable, and building broad feature sets that are costly to rebuild. The video also promotes a sponsored Logitech MX Keypad he uses to monitor and control multiple AI coding agents.",
+   "tags": []
+  },
+  {
+   "id": "yt-Qx7F-rJjvUc",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "Most AI Agent Problems Were Already Solved in the 1970s",
+   "url": "https://www.youtube.com/shorts/Qx7F-rJjvUc",
+   "published": "2026-12-15T17:04:26.000Z",
+   "summary": "The speaker argues that problems like user management, write timing, access controls, and when a system should read data were already solved in the 1970s by Unix. He prefers building on that existing layer of files and folders rather than inventing a new system, since people already understand them.",
+   "tags": []
+  },
+  {
+   "id": "yt-bFMO3rmdIxA",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "You can stick your hand in the timeline and change it #shorts",
+   "url": "https://www.youtube.com/shorts/bFMO3rmdIxA",
+   "published": "2026-12-15T16:34:22.000Z",
+   "summary": "A motivational short says people often feel like passive observers of their lives, but they can take control and change their path. It urges viewers to actively work toward their goals.",
+   "tags": []
+  },
+  {
+   "id": "yt-eDxivJuAP6k",
+   "creator": "Nate Herk",
+   "kind": "video",
+   "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
+   "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
+   "published": "2026-12-15T15:57:46.000Z",
+   "summary": "The creator tests ChatGPT's Skydive, a Mac-only voice-and-screen agent that works inside or alongside the Codex app. He has it run computer-use tasks such as a calendar invite, a YouTube packaging analysis in Google Sheets, a Canva painting, a tiny city game built in Codex, and a 7-day challenge review. He concludes it is fun and fast for real-time, multi-app tasks but costly, degrades in long sessions, and is a poor fit for work that an API or CLI can do.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt--U9JJHgKG-I",
+   "creator": "exit node",
+   "kind": "video",
+   "title": "Stop Letting Claude Tell You Your Code Works",
+   "url": "https://www.youtube.com/watch?v=-U9JJHgKG-I",
+   "published": "2026-12-15T15:33:38.000Z",
+   "summary": "A principal software engineer argues that people either trust LLM output too much or too little, and that the goal is a middle ground built on automated guardrails. He describes his setup: a concise system prompt, repository-level skills and guidance files, command-blocking rules in the harness config, and linter or compiler static checks. He suggests splitting projects into automatically reviewed parts and human-verified parts, with a human signing off on the final delivery.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-WdXYtU0VXVU",
+   "creator": "Dietcode",
+   "kind": "short",
+   "title": "4 RAG Chunking Strategies Every AI Engineer Must Know #shorts",
+   "url": "https://www.youtube.com/shorts/WdXYtU0VXVU",
+   "published": "2026-12-15T15:10:44.000Z",
+   "summary": "This short explains four RAG chunking strategies: fixed-size with overlap, recursive splitting by newline then full stop, document structure such as HTML divs or markdown headings, and semantic chunking based on cosine similarity between consecutive lines.",
+   "tags": []
+  },
+  {
+   "id": "yt-0t00plYFMdg",
+   "creator": "Jake Van Clief",
+   "kind": "short",
+   "title": "Every skill you write is a small programming language",
+   "url": "https://www.youtube.com/shorts/0t00plYFMdg",
+   "published": "2026-12-15T15:06:27.000Z",
+   "summary": "The speaker argues that every skill or ICM an author writes is a small domain-specific programming language, with the AI acting as the operating system or compiler. Because such a language is portable, any AI pointed at the right folder can run it, much as Python runs on any computer.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-tv1I1XIlSjU",
+   "creator": "exit node",
+   "kind": "short",
+   "title": "AI Experts? We're All Figuring This Out.",
+   "url": "https://www.youtube.com/shorts/tv1I1XIlSjU",
+   "published": "2026-12-15T15:00:24.000Z",
+   "summary": "The speaker says nobody fully understands AI yet and that everyone is figuring it out by guessing, getting corrected, and improving. He claims his advantage is experience and recording himself, and encourages viewers to start practicing now.",
+   "tags": []
+  },
+  {
+   "id": "yt-wowLtZcHH3Y",
+   "creator": "Sam Witteveen",
+   "kind": "short",
+   "title": "MiniCPM5-15B-A2.5B",
+   "url": "https://www.youtube.com/shorts/wowLtZcHH3Y",
+   "published": "2026-12-15T14:15:29.000Z",
+   "summary": "The speaker tests MiniCPM5-15B-A2.5B, a mixture-of-experts model with 15B total parameters and about 2.5B active per token. It runs over 300 tokens per second on one stream and scored 15/15 on his test, matching Nanbeige's accuracy while answering faster.",
+   "tags": [
+    "m1-max"
+   ]
+  },
+  {
+   "id": "yt-HkMpyMJgKM4",
+   "creator": "NeuralNine",
+   "kind": "short",
+   "title": "Query Transformation Can Massively Improve RAG",
+   "url": "https://www.youtube.com/shorts/HkMpyMJgKM4",
+   "published": "2026-12-15T13:30:25.000Z",
+   "summary": "The video shows query transformation for RAG: an LLM rewrites a conversational follow-up, using chat history, into a standalone question before embedding. In the example, the rewritten query retrieves the correct answer about laptop replacement cycles where the raw follow-up did not.",
+   "tags": []
+  },
+  {
+   "id": "yt-F-gYdGez1_M",
+   "creator": "Theo (t3.gg)",
+   "kind": "short",
+   "title": "Model \"Coherency\" Is Super Important",
+   "url": "https://www.youtube.com/shorts/F-gYdGez1_M",
+   "published": "2026-12-15T13:00:38.000Z",
+   "summary": "The speaker says a model feels more coherent: easier to read, better at staying on task, understanding the user, completing work, and keeping track during long-running tasks. He presents this as more than just pleasant conversation.",
+   "tags": []
+  },
+  {
+   "id": "yt-UJMrCTgJi0I",
+   "creator": "Theo (t3.gg)",
+   "kind": "video",
+   "title": "This Might Change Computers Forever",
+   "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I",
+   "published": "2026-12-15T13:00:20.000Z",
+   "summary": "The creator demos OpenAI's Skydive, a voice- and text-controlled computer-use feature in the ChatGPT Mac desktop app that performs actions on the screen in real time. Across live tasks like browsing, drawing in Excalidraw, playing a racing game, and organizing projects, it was fast and useful but made mistakes, and the creator says it may change how people use computers.",
+   "tags": [
+    "harnesses",
+    "speech"
+   ]
+  },
   {
    "id": "yt-7030LRh3thU",
    "creator": "exit node",
@@ -394,16 +525,6 @@
    "url": "https://www.youtube.com/shorts/UWA0XyIICrA",
    "published": "2026-12-13T20:39:12.000Z",
    "summary": "A short clip with a dramatic line, \"You are biologically incapable of defeating me,\" followed by a reaction. It has no substantive content.",
-   "tags": []
-  },
-  {
-   "id": "yt-fkAeR8ieK8Y",
-   "creator": "Tim Chao",
-   "kind": "short",
-   "title": "Private room only. Swear I'm too Hollywood now #shorts",
-   "url": "https://www.youtube.com/shorts/fkAeR8ieK8Y",
-   "published": "2026-12-13T16:39:33.000Z",
-   "summary": "A very short YouTube Short with a joking, rap-style clip about being kicked out of places and feeling too Hollywood. The transcript is mostly lyrics-like lines with music interruptions and nothing about AI or building with AI.",
    "tags": []
   }
  ]
