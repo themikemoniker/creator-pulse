@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-15T03:20:51.990Z",
+ "generatedAt": "2026-12-15T06:20:18.102Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-JUIIuGw3VTs",
+   "creator": "George Wang (snackoverflowgeorge)",
+   "kind": "short",
+   "title": "Your AI use is tracked",
+   "url": "https://www.youtube.com/shorts/JUIIuGw3VTs",
+   "published": "2026-12-15T06:12:44.000Z",
+   "summary": "The speaker, a senior FANG software engineer, argues that everyone should understand how AI works because it will affect taxes, government regulation, and careers. He expects companies to start measuring individual AI usage, pointing to Shopify's AI baseline memo, Duolingo's AI push, Meta's token-based measurement, and manager dashboards in tools like Cursor and Claude Code. He also flags AI routing gateways and usage data collection as important, and offers to share his predictions about future AI roles in the comments.",
+   "tags": []
+  },
   {
    "id": "yt-WvBtBy011Ww",
    "creator": "Jake Van Clief",

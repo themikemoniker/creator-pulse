@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-JUIIuGw3VTs",
+  "kind": "short",
+  "title": "Your AI use is tracked",
+  "url": "https://www.youtube.com/shorts/JUIIuGw3VTs",
+  "published": "2026-12-15T06:12:44.000Z",
+  "source": "transcript",
+  "summary": "The speaker, a senior FANG software engineer, argues that everyone should understand how AI works because it will affect taxes, government regulation, and careers. He expects companies to start measuring individual AI usage, pointing to Shopify's AI baseline memo, Duolingo's AI push, Meta's token-based measurement, and manager dashboards in tools like Cursor and Claude Code. He also flags AI routing gateways and usage data collection as important, and offers to share his predictions about future AI roles in the comments.",
+  "points": [
+   "Individual income tax brings in far more federal revenue than corporate tax, so if AI displaces workers, the tax base could shrink and need rethinking.",
+   "Charging for agents is tricky because agents are ultimately API calls.",
+   "Companies are likely to measure AI usage at the individual level, and Meta has already tried token-based metrics and found them imperfect.",
+   "AI routing gateways and the usage data they collect are an important and under-discussed area."
+  ],
+  "opinion": "Understanding how AI works is absolutely crucial for anyone who wants to do great work, even if they don't enjoy it or use it in their job.",
+  "tags": []
+ },
+ {
   "id": "yt-nqxZ_QeqRK4",
   "kind": "short",
   "title": "Astra 6.3 launched: models are splitting",
