@@ -1,7 +1,79 @@
 {
- "generatedAt": "2026-12-14T21:20:48.683Z",
+ "generatedAt": "2026-12-15T00:21:02.280Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "web-365b56319311",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "published": "2026-12-14T23:52:55.000Z",
+   "summary": "Simon Willison announces an unreleased Datasette feature, \"extract columns,\" that adds a UI for normalizing a denormalized table by moving one or more columns into a separate foreign-key table. It is a UI over the sqlite-utils extract mechanism. The post is part of his Datasette Advent series.",
+   "tags": []
+  },
+  {
+   "id": "yt-9UJ3jWKkaK4",
+   "creator": "Jake Van Clief",
+   "kind": "video",
+   "title": "Your Team's AI Second Brain Is Just a Folder",
+   "url": "https://www.youtube.com/watch?v=9UJ3jWKkaK4",
+   "published": "2026-12-14T23:07:11.000Z",
+   "summary": "The speaker argues that a team's AI \"second brain\" can be just a well-structured shared folder that a single AI model can navigate, with markdown files describing purpose, decisions, templates, and brand assets. He demonstrates this using Adobe Wire, a hosted chat platform, and says the same approach works with Google Drive, OneDrive, or a GitHub repo plus Claude or Codex. The video is largely a product pitch for Adobe Wire, which he presents as enterprise-ready.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "web-028845f08757",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "Quoting Sarah Drasner",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "published": "2026-12-14T23:01:10.000Z",
+   "summary": "Sarah Drasner's quoted post argues that AI has reduced toolchain and binding friction for WebAssembly and created a larger need for fast, portable sandboxes. She says the cost-benefit of WASM has shifted for plugin systems, edge compute, shared client logic, and sandboxing agent-generated code.",
+   "tags": []
+  },
+  {
+   "id": "yt-bK3jAYddKYw",
+   "creator": "Momus Digital",
+   "kind": "short",
+   "title": "Fully destructible Fallout New Vegas #claude #fallout #Modding #falloutnewvegas #ai",
+   "url": "https://www.youtube.com/shorts/bK3jAYddKYw",
+   "published": "2026-12-14T23:00:15.000Z",
+   "summary": "The creator describes a Fallout New Vegas mod, built by Claude in about a day from a community decompilation, that makes any object break apart when shot. It also changes enemy AI so they will shoot through cover when their bullets could pass through it.",
+   "tags": []
+  },
+  {
+   "id": "yt-WidnHJ6gfOM",
+   "creator": "Jake Van Clief",
+   "kind": "video",
+   "title": "Why I Tell People NOT to Use My AI Platform (Live Q&A)",
+   "url": "https://www.youtube.com/watch?v=WidnHJ6gfOM",
+   "published": "2026-12-14T22:51:11.000Z",
+   "summary": "In this live Q&A, the speaker explains how the platform (spelled Duboware or Aduba in the transcript) is meant for small teams to share AI workspaces built from folder structures, rather than for solo use. They cover building workspaces from scratch through guided questions, exporting files, inviting users, connecting Claude or ChatGPT through an MCP server, and storing API keys as secrets without exposing them to the AI.",
+   "tags": []
+  },
+  {
+   "id": "web-6d941193a2c2",
+   "creator": "Simon Willison",
+   "kind": "post",
+   "title": "sqlite-utils 4.4",
+   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "published": "2026-12-14T22:41:58.000Z",
+   "summary": "sqlite-utils 4.4 adds a before_swap= callback to table.transform() and table.extract(). The callback lets users inspect or modify the replacement table after rows are copied but before it replaces the original.",
+   "tags": []
+  },
+  {
+   "id": "yt-DvNdeyHjQAs",
+   "creator": "Theo (t3.gg)",
+   "kind": "video",
+   "title": "Codex is so back (and I am too)",
+   "url": "https://www.youtube.com/watch?v=DvNdeyHjQAs",
+   "published": "2026-12-14T22:10:24.000Z",
+   "summary": "A short post titled \"Codex is so back (and I am too)\" that says the creator has been away for a while. The description gives no details about Codex.",
+   "tags": []
+  },
   {
    "id": "yt-H2-qWMaNCCI",
    "creator": "exit node",
@@ -344,46 +416,6 @@
    "url": "https://www.youtube.com/shorts/IUXILzKClno",
    "published": "2026-12-13T09:00:32.000Z",
    "summary": "The speaker says he hires almost every engineer he meets who has a home lab, because that is rare among candidates. He recommends cheap Lenovo compact desktops, which offer strong compute (over 10 cores on some models) and are often sold secondhand on eBay. He notes prices have risen from under $100 to roughly $100–200 as bulk resellers sell them off.",
-   "tags": []
-  },
-  {
-   "id": "web-f2c1fc701501",
-   "creator": "Armin Ronacher",
-   "kind": "post",
-   "title": "A Language For Nobody",
-   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-   "published": "2026-12-13T00:00:00.000Z",
-   "summary": "The author argues that agents are now building programming languages for other agents, not just humans designing languages for agents. He points to Anthropic moving services to Rust, a wave of Rust compiler forks aimed at faster builds, and Anomaly's Blood language built largely by agents. He closes by questioning what happens to human language communities when code is written mainly for machines.",
-   "tags": []
-  },
-  {
-   "id": "web-ebe3f0e51b86",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-   "published": "2026-12-12T23:54:53.000Z",
-   "summary": "This post introduces datasette-auth-atproto, a new Datasette plugin that adds \"Sign in with Bluesky\" or any other AT Protocol identity to a Datasette instance. It is presented alongside an overview of Datasette's authentication and permissions approach.",
-   "tags": []
-  },
-  {
-   "id": "web-3f095e39711b",
-   "creator": "Simon Willison",
-   "kind": "post",
-   "title": "datasette-auth-atproto 0.1",
-   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-   "published": "2026-12-12T23:35:39.000Z",
-   "summary": "datasette-auth-atproto 0.1 is a new Datasette plugin that lets users sign in to any Datasette instance with a Bluesky account or other AT Protocol identifier. The sign-in flow uses a handle-style identifier, such as a domain name, to start authentication. The author highlights that it needs no provider-side setup, unlike OAuth with GitHub or Google.",
-   "tags": []
-  },
-  {
-   "id": "yt-LL_knmVcNTs",
-   "creator": "Jake Van Clief",
-   "kind": "short",
-   "title": "December 12, 2026",
-   "url": "https://www.youtube.com/shorts/LL_knmVcNTs",
-   "published": "2026-12-12T22:01:33.000Z",
-   "summary": "A creator responds to critics who ask why he posts free videos when he already earns money. He argues that free teaching on YouTube and Instagram is advertising that reaches large audiences cheaply and converts viewers into customers.",
    "tags": []
   }
  ]

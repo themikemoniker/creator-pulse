@@ -1,5 +1,22 @@
 [
  {
+  "id": "yt-bK3jAYddKYw",
+  "kind": "short",
+  "title": "Fully destructible Fallout New Vegas #claude #fallout #Modding #falloutnewvegas #ai",
+  "url": "https://www.youtube.com/shorts/bK3jAYddKYw",
+  "published": "2026-12-14T23:00:15.000Z",
+  "source": "transcript",
+  "summary": "The creator describes a Fallout New Vegas mod, built by Claude in about a day from a community decompilation, that makes any object break apart when shot. It also changes enemy AI so they will shoot through cover when their bullets could pass through it.",
+  "points": [
+   "Base-game walls, barricades, rocks, and most cars are not flagged as breakable, so bullets that hit them are ignored; the mod intercepts those hits.",
+   "Claude's first plan was to pre-cut every hole for every object, so the creator steered it toward a reusable chunk-based approach.",
+   "The mod cuts and rebuilds the model on the spot using the game's existing shape and collision tools.",
+   "Enemies previously refused to shoot if a line trace to the player was blocked; the mod now lets them fire when they can shoot through the obstacle."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "yt-gfbB9Sl8huE",
   "kind": "video",
   "title": "I Added Destructible Environments to Fallout: New Vegas With AI",

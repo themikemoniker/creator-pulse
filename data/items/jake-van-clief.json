@@ -1,5 +1,41 @@
 [
  {
+  "id": "yt-9UJ3jWKkaK4",
+  "kind": "video",
+  "title": "Your Team's AI Second Brain Is Just a Folder",
+  "url": "https://www.youtube.com/watch?v=9UJ3jWKkaK4",
+  "published": "2026-12-14T23:07:11.000Z",
+  "source": "transcript",
+  "summary": "The speaker argues that a team's AI \"second brain\" can be just a well-structured shared folder that a single AI model can navigate, with markdown files describing purpose, decisions, templates, and brand assets. He demonstrates this using Adobe Wire, a hosted chat platform, and says the same approach works with Google Drive, OneDrive, or a GitHub repo plus Claude or Codex. The video is largely a product pitch for Adobe Wire, which he presents as enterprise-ready.",
+  "points": [
+   "Organize the folder by deliverable type (client work, branding, operations) and add a markdown file that explains what each folder is for, who it serves, and why.",
+   "Keep the team's decisions and opinions in markdown so the AI follows the team's reasoning rather than making its own choices.",
+   "Shared chat over one folder lets several people add to it, and the folder updates as they work, so updates do not need to be emailed or pushed.",
+   "The approach is tool-agnostic in principle, but the demo and pricing pitch center on Adobe Wire, so the claims are the speaker's own and not independently verified."
+  ],
+  "opinion": "A good folder structure that one capable model can navigate is enough for a team's AI knowledge base, and it does not need a lot of custom software.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
+  "id": "yt-WidnHJ6gfOM",
+  "kind": "video",
+  "title": "Why I Tell People NOT to Use My AI Platform (Live Q&A)",
+  "url": "https://www.youtube.com/watch?v=WidnHJ6gfOM",
+  "published": "2026-12-14T22:51:11.000Z",
+  "source": "transcript",
+  "summary": "In this live Q&A, the speaker explains how the platform (spelled Duboware or Aduba in the transcript) is meant for small teams to share AI workspaces built from folder structures, rather than for solo use. They cover building workspaces from scratch through guided questions, exporting files, inviting users, connecting Claude or ChatGPT through an MCP server, and storing API keys as secrets without exposing them to the AI.",
+  "points": [
+   "Workspaces can be built from a zip or folder, or created from scratch with a guided question flow that uses voice input and generates a folder structure.",
+   "Admins can export workspaces as zips, and the platform says it does not train on user data.",
+   "Users connect Claude or ChatGPT to the platform through a custom MCP connector, and API keys are stored as named secrets the AI can use without seeing them.",
+   "Shared Gmail or calendar access is planned: global MCPs for the whole workspace and per-user connections within a workbench."
+  ],
+  "opinion": "The speaker thinks the platform is for teams sharing one AI space rather than another personal AI tool, and that it means people no longer need custom software for each smart deployment.",
+  "tags": []
+ },
+ {
   "id": "yt-6RyMZ5Zo7DA",
   "kind": "short",
   "title": "They would have gotten away with it too if it wasn't for these sneaky files and folders",

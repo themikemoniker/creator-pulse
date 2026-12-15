@@ -1,5 +1,54 @@
 [
  {
+  "id": "web-365b56319311",
+  "kind": "post",
+  "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+  "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+  "published": "2026-12-14T23:52:55.000Z",
+  "source": "article",
+  "summary": "Simon Willison announces an unreleased Datasette feature, \"extract columns,\" that adds a UI for normalizing a denormalized table by moving one or more columns into a separate foreign-key table. It is a UI over the sqlite-utils extract mechanism. The post is part of his Datasette Advent series.",
+  "points": [
+   "Lets users pull columns out of a denormalized table into a linked foreign-key table from the Datasette UI.",
+   "The feature has landed as a PR but is not yet in an alpha or release.",
+   "It wraps the sqlite-utils extract function, which Simon notes is becoming a common pattern for new Datasette features.",
+   "Part of a broader effort to add data-cleaning features to Datasette."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
+  "id": "web-028845f08757",
+  "kind": "post",
+  "title": "Quoting Sarah Drasner",
+  "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+  "published": "2026-12-14T23:01:10.000Z",
+  "source": "article",
+  "summary": "Sarah Drasner's quoted post argues that AI has reduced toolchain and binding friction for WebAssembly and created a larger need for fast, portable sandboxes. She says the cost-benefit of WASM has shifted for plugin systems, edge compute, shared client logic, and sandboxing agent-generated code.",
+  "points": [
+   "AI tooling absorbs much of the toolchain and FFI friction that previously kept teams from targeting WASM.",
+   "There is a growing need for fast, portable sandboxes, including for agent-generated code.",
+   "Smaller teams can now benefit from WASM without a large platform team.",
+   "Use cases include plugin systems, edge compute, and multi-client shared logic."
+  ],
+  "opinion": "AI has changed the WebAssembly calculus, so developers who wrote it off a couple of years ago should take a fresh look.",
+  "tags": []
+ },
+ {
+  "id": "web-6d941193a2c2",
+  "kind": "post",
+  "title": "sqlite-utils 4.4",
+  "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+  "published": "2026-12-14T22:41:58.000Z",
+  "source": "article",
+  "summary": "sqlite-utils 4.4 adds a before_swap= callback to table.transform() and table.extract(). The callback lets users inspect or modify the replacement table after rows are copied but before it replaces the original.",
+  "points": [
+   "The new before_swap= callback runs after rows are copied and before the replacement table takes the original's place.",
+   "The feature was suggested by GPT-6.3 Astra to fix an edge case in Datasette's column extraction."
+  ],
+  "opinion": "",
+  "tags": []
+ },
+ {
   "id": "web-01e948f56401",
   "kind": "post",
   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
