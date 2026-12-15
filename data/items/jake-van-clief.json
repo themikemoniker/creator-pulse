@@ -1,5 +1,24 @@
 [
  {
+  "id": "yt-WvBtBy011Ww",
+  "kind": "video",
+  "title": "Your AI Doesn't Need More Agents. It Needs 1970s Unix",
+  "url": "https://www.youtube.com/watch?v=WvBtBy011Ww",
+  "published": "2026-12-15T02:16:47.000Z",
+  "source": "transcript",
+  "summary": "The creator explains the origins of his ICM (Interpretable Context Methodology) architect repo, a set of markdown and folder conventions that lets any language model build or audit a knowledge-graph-style folder structure. He traces it to his psychometric bias research at Edinburgh and to his animated-video workflow, arguing that folders, files, and Unix-style separation of concerns can replace custom agent harnesses.",
+  "points": [
+   "Structure work as folders and markdown files so a model reads only the context needed at each step, using progressive disclosure instead of RAG pipelines or bespoke agent code.",
+   "Treat each folder as a job with an entry markdown file that acts as a map, with numbered stages and a check at the end of each stage so models can be swapped mid-workflow.",
+   "Keep a human checkpoint between automated stages so the person can inject opinion before errors compound.",
+   "Pave the paths people already take: the repo's categories (pipelines, record libraries, knowledge bundles, context maps, system maps) came from patterns the community converged on."
+  ],
+  "opinion": "He believes the AI is often very capable but poor at abstract structural decisions, so humans should invest in understanding and designing their folder structures and workflows.",
+  "tags": [
+   "harnesses"
+  ]
+ },
+ {
   "id": "yt-9UJ3jWKkaK4",
   "kind": "video",
   "title": "Your Team's AI Second Brain Is Just a Folder",

@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-15T00:21:02.280Z",
+ "generatedAt": "2026-12-15T03:20:51.990Z",
  "windowHours": 48,
  "items": [
+  {
+   "id": "yt-WvBtBy011Ww",
+   "creator": "Jake Van Clief",
+   "kind": "video",
+   "title": "Your AI Doesn't Need More Agents. It Needs 1970s Unix",
+   "url": "https://www.youtube.com/watch?v=WvBtBy011Ww",
+   "published": "2026-12-15T02:16:47.000Z",
+   "summary": "The creator explains the origins of his ICM (Interpretable Context Methodology) architect repo, a set of markdown and folder conventions that lets any language model build or audit a knowledge-graph-style folder structure. He traces it to his psychometric bias research at Edinburgh and to his animated-video workflow, arguing that folders, files, and Unix-style separation of concerns can replace custom agent harnesses.",
+   "tags": [
+    "harnesses"
+   ]
+  },
+  {
+   "id": "yt-VWTFAzWhzlA",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Did it in 4 months. Thank you for 10k subs #shorts",
+   "url": "https://www.youtube.com/shorts/VWTFAzWhzlA",
+   "published": "2026-12-15T01:11:36.000Z",
+   "summary": "A very short Shorts clip where the creator thanks viewers for reaching 10k subscribers, saying it took about four months.",
+   "tags": []
+  },
+  {
+   "id": "yt-_o2iqXLtKRw",
+   "creator": "Tim Chao",
+   "kind": "short",
+   "title": "Fight unfair and play to your strengths #shorts",
+   "url": "https://www.youtube.com/shorts/_o2iqXLtKRw",
+   "published": "2026-12-15T00:40:50.000Z",
+   "summary": "The creator argues that people should find and lean into their unfair advantages, using their own neuroscience background and stem cell research experience as an example. He suggests targeting a high-compliance niche like stem cell clinics, where the barrier to entry is high, to build a blue ocean market.",
+   "tags": []
+  },
   {
    "id": "web-365b56319311",
    "creator": "Simon Willison",

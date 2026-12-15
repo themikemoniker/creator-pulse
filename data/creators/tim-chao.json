@@ -1,67 +1,71 @@
 {
- "overview": "Tim Chao's recent Shorts treat AI mainly as a business opportunity. He argues that the window is open now, that people who were sidelined can get in because AI lets non-developers build, and that selling custom AI solutions to businesses is where the money is. Much of the feed is promotional, and it mixes sales pitches, lifestyle clips, and jokes, so the opinions are stated more often than they are explained.",
+ "overview": "Tim Chao is strongly bullish on AI as a business opportunity, especially in sales and custom AI agency work. He frames AI as a land grab where a small team with leverage can win big, and he credits it with leveling the playing field for people who were sidelined. Most items are short promos built around self-reported earnings and personal stories, so the claims are his own and largely unverified. Several items are lifestyle or comedy clips with no AI content.",
  "opinions": [
   {
-   "text": "AI is a land grab: early movers who take aggressive action and sell custom AI solutions to businesses can earn very large sums, and mindset matters more than technical skill.",
+   "text": "AI is a land grab, and early movers who sell custom AI solutions to businesses can earn very large sums. He treats the window as urgent.",
    "ids": [
     "yt-tQ3w1Q_Urv4",
-    "yt-ysOB0AcDkWQ"
+    "yt-ysOB0AcDkWQ",
+    "yt-5EoO41EAMO0"
    ]
   },
   {
-   "text": "AI leaves no middle ground: people either get replaced by AI or use it to do the replacing, and few people understand how urgent this is.",
+   "text": "AI is a binary choice: you either get replaced or you do the replacing. He says few people understand how urgent that is.",
    "ids": [
     "yt-ysOB0AcDkWQ"
    ]
   },
   {
-   "text": "The playing field has been leveled. People who were sidelined can now build things like MCP tools without being developers, so this is a good time to start.",
+   "text": "Big risks and big swings are necessary to succeed, and playing small is a mistake. He ties this mindset to how he scaled his business.",
    "ids": [
-    "yt-VxhLW7LaigU"
+    "yt-X3MH7k3TfmM",
+    "yt-5EoO41EAMO0"
    ]
   },
   {
-   "text": "Basic skills are rare, so the competition is weaker than people assume.",
+   "text": "AI levels the playing field, so people without developer backgrounds can build things like MCPs. Mindset and action matter more than technical skill.",
    "ids": [
-    "yt-7Us-S4qoEUA"
+    "yt-VxhLW7LaigU",
+    "yt-tQ3w1Q_Urv4"
    ]
   },
   {
-   "text": "He prefers Grok Bot to Claude and other tools, and trusts SpaceX to deliver results quickly. He recommends setting it up by asking it to brain-dump what it needs.",
+   "text": "People should find and lean into their unfair advantages and pick high-compliance niches with high barriers to entry, which leaves less competition. He also argues that basic skills are rare, so the competition is weaker than people assume.",
+   "ids": [
+    "yt-_o2iqXLtKRw",
+    "yt-7Us-S4qoEUA",
+    "yt-4G--BNJoHeo"
+   ]
+  },
+  {
+   "text": "He prefers Grok Bot to Claude and other tools, trusting SpaceX to deliver fast results.",
    "ids": [
     "yt-jbRNp5rDCAI"
-   ]
-  },
-  {
-   "text": "In sales, he favors a casual 'operator in the trenches' persona over a polished suit look, and he benefits from people assuming he is a developer.",
-   "ids": [
-    "yt-4G--BNJoHeo",
-    "yt-UtNWeeW5OzM"
    ]
   }
  ],
  "highlights": [
   {
-   "text": "Setup tip for Grok Bot: ask it to brain-dump what it needs. It then spawns sub-agents and requests credentials, and can be configured to notify or call you about results.",
-   "id": "yt-jbRNp5rDCAI"
-  },
-  {
-   "text": "Promotional content claims custom AI agent deals of $50K to $500K can be won by early movers who subcontract developers, and cites about $1.8M in closed deals within four months.",
+   "text": "He says early movers can win $50K–$500K custom AI agent deals by subcontracting developers, and pitches a community and coaching as the way in. The earnings figures are his own promotional claims.",
    "id": "yt-tQ3w1Q_Urv4"
   },
   {
-   "text": "The speaker says AI now lets people without developer skills build things like MCP integrations, leveling the playing field for those previously sidelined.",
-   "id": "yt-VxhLW7LaigU"
+   "text": "Target high-compliance niches such as stem cell clinics, where the barrier to entry is high, to find a blue ocean market with less competition.",
+   "id": "yt-_o2iqXLtKRw"
   },
   {
-   "text": "A sales professional describes deliberately playing up an 'operator in the trenches' persona and using people's assumption that he is a developer to his advantage.",
+   "text": "Practical Grok Bot setup tip: ask it to brain-dump what it needs, then it spawns sub-agents, and you can set it to notify you of updates or call or text you about results.",
+   "id": "yt-jbRNp5rDCAI"
+  },
+  {
+   "text": "Sales tip: adopt an 'operator in the trenches' persona and use the fact that people assume you're a developer, instead of copying a polished suit-and-mic-arm look.",
    "id": "yt-4G--BNJoHeo"
   },
   {
-   "text": "The creator plans weekly videos with a videographer, covering a lifestyle channel alongside business content such as client interviews and AI courses.",
-   "id": "yt-HtCq8qE1y4I"
+   "text": "He describes using GPT-6.3 Astra to build things like an MCP without a developer, which he presents as evidence that AI has leveled the playing field for people who were sidelined.",
+   "id": "yt-VxhLW7LaigU"
   }
  ],
- "itemCount": 12,
- "builtAt": "2026-12-12T03:21:15.116Z"
+ "itemCount": 25,
+ "builtAt": "2026-12-15T03:20:51.987Z"
 }
