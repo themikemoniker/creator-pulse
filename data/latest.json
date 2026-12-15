@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:20:40.985Z",
+ "generatedAt": "2026-12-15T12:20:05.414Z",
  "windowHours": 48,
  "items": [
   {
@@ -458,16 +458,6 @@
    "url": "https://www.youtube.com/shorts/v7-h4rIkcig",
    "published": "2026-12-13T13:13:20.000Z",
    "summary": "A short proof-of-concept explains retrieval augmented generation (RAG) using a small list of facts. Documents and a question are embedded into vectors, the closest match is found by dot-product similarity, and that match is passed to the LLM as context to answer the question.",
-   "tags": []
-  },
-  {
-   "id": "yt-pNEE7dxdBm4",
-   "creator": "Dietcode",
-   "kind": "short",
-   "title": "The Problem Attention Solves in LLMs #shorts",
-   "url": "https://www.youtube.com/shorts/pNEE7dxdBm4",
-   "published": "2026-12-13T10:32:02.000Z",
-   "summary": "A short video uses the sentence \"Aryan gave Irshad his laptop because his laptop was broken\" to show why ambiguous pronouns are hard for language models. It argues that older RNN-style models struggled with this, and that attention scores solve it by giving each word a weighted list of the other words it depends on.",
    "tags": []
   }
  ]
